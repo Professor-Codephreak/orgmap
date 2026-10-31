@@ -44,7 +44,7 @@ Published screens, explained in [the walkthrough](https://github.com/blockwhispe
   blockwhisper organization profile
 - **[blockchain.communication](https://github.com/blockwhisper/blockchain.communication)** · [Python](https://github.com/orgs/blockwhisper/repositories?language=python) · [code](https://github.com/blockwhisper/blockchain.communication/tree/main)
   The working record of blockchain.communication: chatter3 · chattchain · web3comm · blktalk. Start with CONTINUATION.md
-- **[blockwhisper](https://github.com/blockwhisper/blockwhisper)** 🔒 A whisper is a message only its parties can read, that anyone can verify was signed. cryptoSSH… · `github.com/blockwhisper/blockwhisper`
+- **[blockwhisper](https://github.com/blockwhisper/blockwhisper)** 🔒 Whispers (sealed, signed files), cryptoSSH keyrings (pmVPN v1), a FireFTP-style p2p dapp and a CLI · `github.com/blockwhisper/blockwhisper`
 
 ## Research forks (0)
 
