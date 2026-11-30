@@ -25,12 +25,13 @@ def run(kind, login):
         if not r['pageInfo']['hasNextPage']: return out
         after = r['pageInfo']['endCursor']
 
-d = json.load(open('data.json'))
-detail = {}
-for grp, kind in (('users', 'user'), ('orgs', 'organization'), ('related', 'organization')):
-    for login in d.get(grp, {}):
-        nodes = run(kind, login)
-        if grp == 'related': nodes = [n for n in nodes if not n['isPrivate']]
-        detail[login] = {n['name']: n for n in nodes}
-        print(login, len(nodes), flush=True)
-json.dump(detail, open('detail.json', 'w'))
+if __name__ == '__main__':   # importable: fetch_add.py reuses the functions above
+    d = json.load(open('data.json'))
+    detail = {}
+    for grp, kind in (('users', 'user'), ('orgs', 'organization'), ('related', 'organization')):
+        for login in d.get(grp, {}):
+            nodes = run(kind, login)
+            if grp == 'related': nodes = [n for n in nodes if not n['isPrivate']]
+            detail[login] = {n['name']: n for n in nodes}
+            print(login, len(nodes), flush=True)
+    json.dump(detail, open('detail.json', 'w'))

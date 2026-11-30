@@ -1,65 +1,267 @@
 {
-  "_note": "Concept domains of the archive. Each organization is filed under exactly one domain. Edit freely; generate.py reads this file. Optional per domain: name (the dotted concept name) and reference (the organizations that define the concept, each with its role), roles (the other organizations in the domain, each with its role) and descriptions (the map's own one-line description for an organization whose GitHub description is empty or only a motto; the GitHub description stays on its map page) and logos (an organization's official logo: src, the image the map shows; svg, its source; branding, its branding guide; an organization without one is shown with its GitHub avatar) and screenshots (an organization's published screens: gallery, the page that explains them; images, each with src and caption).",
-  "domains": [
-    {"key": "ml", "title": "Machine learning and local language models",
-     "concept": "Models that run where the user is: local and miniature language models, training, and machine-learning reference code.",
-     "orgs": ["pythaiml", "DeltaVML", "webmindml", "minaiml", "mlodels", "openmindx", "AUTOMINDx", "Jaimla", "trainair", "augml", "llamagi", "AIMLdr", "BRUHAI", "BROBOTBRAI"]},
-    {"key": "agi", "title": "Autonomous agents, AGI and retrieval",
-     "concept": "From aGLM to mindX: autonomous general learning machines, retrieval augmented generation, agent orchestration and the agent marketplace.",
-     "orgs": ["mastermindML", "GATERAGE", "MMRAIMRAI", "easyGLM", "autoGLM", "easyAGI", "modusAGI", "newagi", "polyglotAGI", "cryptoAGI", "AgenticPlace", "autonomos-agent", "abaracadabra", "AIONMCP", "AION-NET", "cyberpunk2051", "aiterm", "gpt4plugins", "xtends"]},
-    {"key": "ui", "title": "Interfaces, web3D and the expressive web",
-     "concept": "How intelligence and chains are seen and touched: UI/UX extensions, faces, 3D engines and client-side JavaScript.",
-     "orgs": ["UIUXt", "Faicey", "mlodular", "gnugui", "DeltaVD", "dddcyborgd", "webthreejs", "web3Dai", "javascriptit", "ramziosta-code"]},
-    {"key": "dao", "title": "DeltaVerse and DAO governance",
-     "concept": "The DeltaVerse metaDAO and the Decentralized Autonomous Intelligent Organization: inception contracts, governance patterns and experiments.",
-     "orgs": ["deltav-deltaverse", "DeltaVerseDAO", "DAONOW", "DAOcommunity", "researchsolution", "w3DAIO", "mldaio", "DeltaLabratory", "web3buysell"]},
-    {"key": "chain", "title": "Chains, layers and interoperability",
-     "concept": "Building and joining blockchains: the THRUST/TNT chains, layer 3 deployment kits, bridges and per-chain exploration.",
-     "orgs": ["deltavchain", "THCHAIN", "THRUSTCHAIN", "TNTbkc", "thTNT", "thTNT2", "LAIR3", "daisychn", "openbdk", "rustchain", "deltabridge", "deltamoonbeam", "deltalgorand", "ailgo", "deltastorage", "mbGLMR"]},
-    {"key": "contracts", "title": "Smart contracts and EVM tooling",
-     "concept": "Contract programming and the tools around the Ethereum Virtual Machine, including machine intelligence applied to Solidity.",
-     "orgs": ["pyeth", "solidml", "S-M-A-I-R-T"]},
-    {"key": "defi", "title": "DeFi, stable value and trading",
-     "concept": "Value and its movement: flash loans, pegged assets, DAI, limit orders, DEX middleware, trading research and the LUV and BANKON tokens.",
-     "orgs": ["deltaloans", "tethercoin", "dairef", "limitorder", "spintrade", "cryptotraderagi", "SHAMBA-LUV", "BANKONPYTHAI", "thrustdrop"]},
-    {"key": "nft", "title": "NFTs and digital assets",
-     "concept": "Ownership of digital things: NFT creation, royalties, marketplaces, programmable keys and Bitcoin ordinals.",
-     "orgs": ["DeltaVThrust-NFT", "NFTdr", "NFTmr", "ipNFTfs", "pkNFTapi", "satoshigen"]},
-    {"key": "custody", "title": "Wallets, identity and sovereignty",
-     "concept": "Keys are identity: wallets, account abstraction, identity management, vaults, MetaMask extensions, private networking and the cypherpunk standard.",
-     "orgs": ["parsec-wallet", "abstractionwallet", "idmanagement", "bankonvault", "smartmetamask", "metasnaps", "bankonme", "bankonmecoin", "cryptocurrent", "cypherpunk2048", "cypherpunk4096", "poormanvpn"]},
-    {"key": "storage", "title": "Storage and the decentralized web",
-     "concept": "Permanence and distribution: IPFS, decentralized front ends and storage.",
-     "orgs": ["interplanetaryfilesystem", "IPFSdapps", "STORAGESTAR"]},
-    {"key": "comm", "title": "Communication", "name": "blockchain.communication",
-     "concept": "Token, talk and transaction: wallet-to-wallet messaging and blockchain communication systems, where a message is trusted because its signature verifies.",
-     "reference": {
-       "chatter3": "the forum: signature-verified conversation for people and agents, built to cypherpunk4096 with cryptoAGI agents as participants; research into XMTP, WalletConnect sign-in, libp2p and mesh transport",
-       "chattchain": "the chain: messages and identity carried on chain; research into on-chain conversation (conversation-contract), the XMTP node (xmtpd), ERC-1056 DIDs (ethr-did-registry), encrypted ERC-20 memos (recibo), Internet Computer canisters (motoko) and Arweave hosting (ar-io-deploy)"},
-     "roles": {
-       "web3comm": "the environment: Token · Talk · Transaction, everything a wallet needs to talk to another wallet; research into ENS names, sign-in and key infrastructure (Web3Auth, SIWE), Lit Protocol gated access, XMTP messaging, the Cryptoverse line (tokntalk, ethmail.cc, calleth.me), Telegram/XMPP/Twitter bridges, value in the message (DeChat, Unlock) and agent skills",
-       "blktalk": "the systems layer: wallet-signature communication and what it stands on; research into Proof (zero knowledge: zk-kit, privacy-ethereum), Place (IPC subnets: consensus-shipyard), Passage (AggLayer and zkEVM bridges), Person (did:ethr, UNS, sign-in), plus XMTP, Lit Protocol and dyne.org social wallets",
-       "blockwhisper": "the continuation: the record of blockchain.communication across chatter3, chattchain, web3comm and blktalk, and the next work; named for Whisper, the messaging protocol of the original web3 trio"},
-     "descriptions": {
-       "chatter3": "blockchain.communication — the forum: signature-verified conversation for people and agents",
-       "chattchain": "blockchain.communication — the chain: messages and identity carried on chain, verified by signature",
-       "blockwhisper": "blockchain.communication — carried forward: the continuation of the forum, the chain, the environment and the systems layer"},
-     "logos": {
-       "chatter3": {"src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/chatter3.png"},
-       "chattchain": {"src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/chattchain.jpg"},
-       "web3comm": {"src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/web3comm.png"},
-       "blktalk": {"src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/blktalk.jpg"},
-       "blockwhisper": {"src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/blockwhisper.png", "svg": "https://github.com/blockwhisper/blockchain.communication/blob/main/logos/blockwhisper.svg", "branding": "https://github.com/blockwhisper/blockchain.communication/blob/main/BRANDING.md"}},
-     "screenshots": {
-       "blockwhisper": {"gallery": "https://github.com/blockwhisper/blockchain.communication/tree/main/screenshots", "images": [
-         {"src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/screenshots/files-receiver.jpg", "caption": "Files: two wallets connected and verified; local and remote panes, received files, the log"},
-         {"src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/screenshots/files-sender.jpg", "caption": "The other wallet: what it shared, what it was asked for, what it received; its log is the protocol in order"},
-         {"src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/screenshots/cryptossh.jpg", "caption": "cryptoSSH: one signature bound to one SSH host becomes eight Ed25519 keys (pmVPN keyring v1)"},
-         {"src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/screenshots/how-it-works.jpg", "caption": "How it works: whisper key, card, relay, peer check, every file a whisper; smart accounts (ERC-1271, ERC-6492)"},
-         {"src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/screenshots/stored-key.jpg", "caption": "A stored whisper key for passkey wallets: create with a passphrase-encrypted backup, or restore"}]}},
-     "orgs": ["chatter3", "chattchain", "web3comm", "blktalk", "blockwhisper"]},
-    {"key": "theory", "title": "Oracles, theory and the living world",
-     "concept": "The questions behind the work: the Pythia oracle, prediction, a grand unified theory, the mind as a chain, and water as life.",
-     "orgs": ["PYTHIAMYSTIC", "MYSTICALPYTHIA", "GrandUnifiedTheoryOfEverything", "BRAINCHN", "SaveGlaciers"]}
-  ]
+ "_note": "Concept domains of the archive. Each organization is filed under exactly one domain. Edit freely; generate.py reads this file. Optional per domain: name (the dotted concept name) and reference (the organizations that define the concept, each with its role), roles (the other organizations in the domain, each with its role) and descriptions (the map's own one-line description for an organization whose GitHub description is empty or only a motto; the GitHub description stays on its map page) and logos (an organization's official logo: src, the image the map shows; svg, its source; branding, its branding guide; an organization without one is shown with its GitHub avatar) and screenshots (an organization's published screens: gallery, the page that explains them; images, each with src and caption).",
+ "domains": [
+  {
+   "key": "ml",
+   "title": "Machine learning and local language models",
+   "concept": "Models that run where the user is: local and miniature language models, training, and machine-learning reference code.",
+   "orgs": [
+    "pythaiml",
+    "DeltaVML",
+    "webmindml",
+    "minaiml",
+    "mlodels",
+    "openmindx",
+    "AUTOMINDx",
+    "Jaimla",
+    "trainair",
+    "augml",
+    "llamagi",
+    "AIMLdr",
+    "BRUHAI",
+    "BROBOTBRAI",
+    "browseML",
+    "bankmlos"
+   ],
+   "descriptions": {
+    "browseML": "bankML in the browser: 1-bit and ternary inference on the visitor's own machine, with WebAssembly SIMD and WebGPU kernels held bit for bit to bankML, in-browser search, personas and voices",
+    "bankmlos": "bankML for the operating system: the bankonOSML edition (bankonOS with bankML built in); no repositories yet"
+   }
+  },
+  {
+   "key": "agi",
+   "title": "Autonomous agents, AGI and retrieval",
+   "concept": "From aGLM to mindX: autonomous general learning machines, retrieval augmented generation, agent orchestration and the agent marketplace.",
+   "orgs": [
+    "mastermindML",
+    "GATERAGE",
+    "MMRAIMRAI",
+    "easyGLM",
+    "autoGLM",
+    "easyAGI",
+    "modusAGI",
+    "newagi",
+    "polyglotAGI",
+    "cryptoAGI",
+    "AgenticPlace",
+    "autonomos-agent",
+    "abaracadabra",
+    "AIONMCP",
+    "AION-NET",
+    "cyberpunk2051",
+    "aiterm",
+    "gpt4plugins",
+    "xtends"
+   ]
+  },
+  {
+   "key": "ui",
+   "title": "Interfaces, web3D and the expressive web",
+   "concept": "How intelligence and chains are seen and touched: UI/UX extensions, faces, 3D engines and client-side JavaScript.",
+   "orgs": [
+    "UIUXt",
+    "Faicey",
+    "mlodular",
+    "gnugui",
+    "DeltaVD",
+    "dddcyborgd",
+    "webthreejs",
+    "web3Dai",
+    "javascriptit",
+    "ramziosta-code"
+   ]
+  },
+  {
+   "key": "dao",
+   "title": "DeltaVerse and DAO governance",
+   "concept": "The DeltaVerse metaDAO and the Decentralized Autonomous Intelligent Organization: inception contracts, governance patterns and experiments.",
+   "orgs": [
+    "deltav-deltaverse",
+    "DeltaVerseDAO",
+    "DAONOW",
+    "DAOcommunity",
+    "researchsolution",
+    "w3DAIO",
+    "mldaio",
+    "DeltaLabratory",
+    "web3buysell"
+   ]
+  },
+  {
+   "key": "chain",
+   "title": "Chains, layers and interoperability",
+   "concept": "Building and joining blockchains: the THRUST/TNT chains, layer 3 deployment kits, bridges and per-chain exploration.",
+   "orgs": [
+    "deltavchain",
+    "THCHAIN",
+    "THRUSTCHAIN",
+    "TNTbkc",
+    "thTNT",
+    "thTNT2",
+    "LAIR3",
+    "daisychn",
+    "openbdk",
+    "rustchain",
+    "deltabridge",
+    "deltamoonbeam",
+    "deltalgorand",
+    "ailgo",
+    "deltastorage",
+    "mbGLMR"
+   ]
+  },
+  {
+   "key": "contracts",
+   "title": "Smart contracts and EVM tooling",
+   "concept": "Contract programming and the tools around the Ethereum Virtual Machine, including machine intelligence applied to Solidity.",
+   "orgs": [
+    "pyeth",
+    "solidml",
+    "S-M-A-I-R-T"
+   ]
+  },
+  {
+   "key": "defi",
+   "title": "DeFi, stable value and trading",
+   "concept": "Value and its movement: flash loans, pegged assets, DAI, limit orders, DEX middleware, trading research and the LUV and BANKON tokens.",
+   "orgs": [
+    "deltaloans",
+    "tethercoin",
+    "dairef",
+    "limitorder",
+    "spintrade",
+    "cryptotraderagi",
+    "SHAMBA-LUV",
+    "BANKONPYTHAI",
+    "thrustdrop"
+   ]
+  },
+  {
+   "key": "nft",
+   "title": "NFTs and digital assets",
+   "concept": "Ownership of digital things: NFT creation, royalties, marketplaces, programmable keys and Bitcoin ordinals.",
+   "orgs": [
+    "DeltaVThrust-NFT",
+    "NFTdr",
+    "NFTmr",
+    "ipNFTfs",
+    "pkNFTapi",
+    "satoshigen"
+   ]
+  },
+  {
+   "key": "custody",
+   "title": "Wallets, identity and sovereignty",
+   "concept": "Keys are identity: wallets, account abstraction, identity management, vaults, MetaMask extensions, private networking and the cypherpunk standard.",
+   "orgs": [
+    "parsec-wallet",
+    "abstractionwallet",
+    "idmanagement",
+    "bankonvault",
+    "smartmetamask",
+    "metasnaps",
+    "bankonme",
+    "bankonmecoin",
+    "cryptocurrent",
+    "cypherpunk2048",
+    "cypherpunk4096",
+    "poormanvpn"
+   ]
+  },
+  {
+   "key": "storage",
+   "title": "Storage and the decentralized web",
+   "concept": "Permanence and distribution: IPFS, decentralized front ends and storage.",
+   "orgs": [
+    "interplanetaryfilesystem",
+    "IPFSdapps",
+    "STORAGESTAR"
+   ]
+  },
+  {
+   "key": "comm",
+   "title": "Communication",
+   "name": "blockchain.communication",
+   "concept": "Token, talk and transaction: wallet-to-wallet messaging and blockchain communication systems, where a message is trusted because its signature verifies.",
+   "reference": {
+    "chatter3": "the forum: signature-verified conversation for people and agents, built to cypherpunk4096 with cryptoAGI agents as participants; research into XMTP, WalletConnect sign-in, libp2p and mesh transport",
+    "chattchain": "the chain: messages and identity carried on chain; research into on-chain conversation (conversation-contract), the XMTP node (xmtpd), ERC-1056 DIDs (ethr-did-registry), encrypted ERC-20 memos (recibo), Internet Computer canisters (motoko) and Arweave hosting (ar-io-deploy)"
+   },
+   "roles": {
+    "web3comm": "the environment: Token · Talk · Transaction, everything a wallet needs to talk to another wallet; research into ENS names, sign-in and key infrastructure (Web3Auth, SIWE), Lit Protocol gated access, XMTP messaging, the Cryptoverse line (tokntalk, ethmail.cc, calleth.me), Telegram/XMPP/Twitter bridges, value in the message (DeChat, Unlock) and agent skills",
+    "blktalk": "the systems layer: wallet-signature communication and what it stands on; research into Proof (zero knowledge: zk-kit, privacy-ethereum), Place (IPC subnets: consensus-shipyard), Passage (AggLayer and zkEVM bridges), Person (did:ethr, UNS, sign-in), plus XMTP, Lit Protocol and dyne.org social wallets",
+    "blockwhisper": "the continuation: the record of blockchain.communication across chatter3, chattchain, web3comm and blktalk, and the next work; named for Whisper, the messaging protocol of the original web3 trio"
+   },
+   "descriptions": {
+    "chatter3": "blockchain.communication — the forum: signature-verified conversation for people and agents",
+    "chattchain": "blockchain.communication — the chain: messages and identity carried on chain, verified by signature",
+    "blockwhisper": "blockchain.communication — carried forward: the continuation of the forum, the chain, the environment and the systems layer"
+   },
+   "logos": {
+    "chatter3": {
+     "src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/chatter3.png"
+    },
+    "chattchain": {
+     "src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/chattchain.jpg"
+    },
+    "web3comm": {
+     "src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/web3comm.png"
+    },
+    "blktalk": {
+     "src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/blktalk.jpg"
+    },
+    "blockwhisper": {
+     "src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/blockwhisper.png",
+     "svg": "https://github.com/blockwhisper/blockchain.communication/blob/main/logos/blockwhisper.svg",
+     "branding": "https://github.com/blockwhisper/blockchain.communication/blob/main/BRANDING.md"
+    }
+   },
+   "screenshots": {
+    "blockwhisper": {
+     "gallery": "https://github.com/blockwhisper/blockchain.communication/tree/main/screenshots",
+     "images": [
+      {
+       "src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/screenshots/files-receiver.jpg",
+       "caption": "Files: two wallets connected and verified; local and remote panes, received files, the log"
+      },
+      {
+       "src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/screenshots/files-sender.jpg",
+       "caption": "The other wallet: what it shared, what it was asked for, what it received; its log is the protocol in order"
+      },
+      {
+       "src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/screenshots/cryptossh.jpg",
+       "caption": "cryptoSSH: one signature bound to one SSH host becomes eight Ed25519 keys (pmVPN keyring v1)"
+      },
+      {
+       "src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/screenshots/how-it-works.jpg",
+       "caption": "How it works: whisper key, card, relay, peer check, every file a whisper; smart accounts (ERC-1271, ERC-6492)"
+      },
+      {
+       "src": "https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/screenshots/stored-key.jpg",
+       "caption": "A stored whisper key for passkey wallets: create with a passphrase-encrypted backup, or restore"
+      }
+     ]
+    }
+   },
+   "orgs": [
+    "chatter3",
+    "chattchain",
+    "web3comm",
+    "blktalk",
+    "blockwhisper"
+   ]
+  },
+  {
+   "key": "theory",
+   "title": "Oracles, theory and the living world",
+   "concept": "The questions behind the work: the Pythia oracle, prediction, a grand unified theory, the mind as a chain, and water as life.",
+   "orgs": [
+    "PYTHIAMYSTIC",
+    "MYSTICALPYTHIA",
+    "GrandUnifiedTheoryOfEverything",
+    "BRAINCHN",
+    "SaveGlaciers"
+   ]
+  }
+ ]
 }

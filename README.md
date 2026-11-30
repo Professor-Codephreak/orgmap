@@ -4,7 +4,7 @@
 
 > The organizations and repositories of **[Professor Codephreak](https://github.com/Professor-Codephreak)**, Software Engineer and Platform Architect, mapped from the GitHub API. Each organization is an archive of one concept, holding original works and research forks of the upstream projects it studies.
 
-**100 organizations** · **4 accounts** · **4,991 repositories** · **11 related organizations** · updated 2026-10-31
+**102 organizations** · **4 accounts** · **4,999 repositories** · **11 related organizations** · updated 2026-11-30
 
 **Contents:** [At a glance](#at-a-glance) · [Concept domains](#concept-domains) · [How to read this map](#how-to-read-this-map) · [Sites](#sites) · [Accounts](#accounts) · [Organizations](#organizations) · [Related organizations](#related-organizations) · [Recently active](#recently-active) · [For agents](#for-agents) · [Regenerate](#regenerate)
 
@@ -12,18 +12,18 @@
 
 | | Count |
 |---|--:|
-| Organizations (on the Professor-Codephreak account) | 100 |
+| Organizations (on the Professor-Codephreak account) | 102 |
 | Accounts | 4 |
-| Repositories | 4,991 |
-| &nbsp;&nbsp;original | 576 |
+| Repositories | 4,999 |
+| &nbsp;&nbsp;original | 584 |
 | &nbsp;&nbsp;research forks | 4,415 |
-| &nbsp;&nbsp;private 🔒 | 200 |
+| &nbsp;&nbsp;private 🔒 | 202 |
 | Related organizations (held by other accounts) | 11 |
 | &nbsp;&nbsp;their public repositories | 1,492 |
 
 Forks are research: each one studies the work of its upstream project, and together they form the research library behind the original work.
 
-**Top languages** (public original repos): Python 54 · JavaScript 31 · TypeScript 27 · Solidity 26 · Shell 13 · HTML 8 · C 3 · C++ 3 · CSS 2 · PHP 2
+**Top languages** (public original repos): Python 54 · JavaScript 34 · TypeScript 28 · Solidity 26 · Shell 13 · HTML 8 · C 3 · Rust 3 · C++ 3 · CSS 2
 
 **Most original work:** [AgenticPlace](map/agenticplace.md) 63 · [cryptoAGI](map/cryptoagi.md) 46 · [SHAMBA-LUV](map/shamba-luv.md) 17 · [GATERAGE](map/gaterage.md) 15 · [cypherpunk4096](map/cypherpunk4096.md) 15 · [pkNFTapi](map/pknftapi.md) 11 · [AIMLdr](map/aimldr.md) 11 · [researchsolution](map/researchsolution.md) 10 · [DeltaVThrust-NFT](map/deltavthrust-nft.md) 9 · [IPFSdapps](map/ipfsdapps.md) 9
 
@@ -33,7 +33,7 @@ The organizations fall into 12 concept domains. The full [concept archive](ARCHI
 
 | Domain | Concept | Organizations | Original works | Research forks |
 |---|---|--:|--:|--:|
-| [Machine learning and local language models](ARCHIVE.md#ml) | Models that run where the user is: local and miniature language models, training, and machine-learning reference code. | 14 | 48 | 736 |
+| [Machine learning and local language models](ARCHIVE.md#ml) | Models that run where the user is: local and miniature language models, training, and machine-learning reference code. | 16 | 56 | 736 |
 | [Autonomous agents, AGI and retrieval](ARCHIVE.md#agi) | From aGLM to mindX: autonomous general learning machines, retrieval augmented generation, agent orchestration and the agent marketplace. | 19 | 177 | 465 |
 | [Interfaces, web3D and the expressive web](ARCHIVE.md#ui) | How intelligence and chains are seen and touched: UI/UX extensions, faces, 3D engines and client-side JavaScript. | 10 | 18 | 629 |
 | [DeltaVerse and DAO governance](ARCHIVE.md#dao) | The DeltaVerse metaDAO and the Decentralized Autonomous Intelligent Organization: inception contracts, governance patterns and experiments. | 9 | 41 | 621 |
@@ -91,7 +91,7 @@ On each `map/` page, repositories are sorted with original work first, then by s
 
 ## Organizations
 
-100 organizations, A to Z. Jump: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [G](#g) · [I](#i) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [W](#w) · [X](#x)
+102 organizations, A to Z. Jump: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [G](#g) · [I](#i) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [W](#w) · [X](#x)
 
 ### A
 
@@ -113,12 +113,14 @@ On each `map/` page, repositories are sorted with original work first, then by s
 
 | Organization | Description | Website | Repos | Original | 🔒 | Map |
 |---|---|---|--:|--:|--:|---|
+| <img src="https://github.com/bankmlos.png?size=400" width="20" alt=""> [bankmlos](https://github.com/bankmlos) | — | — | [0](https://github.com/orgs/bankmlos/repositories) | 0 | — | [map](map/bankmlos.md) |
 | <img src="https://github.com/BANKONPYTHAI.png?size=400" width="20" alt=""> [BANKONPYTHAI](https://github.com/BANKONPYTHAI) | fixed-supply Qubic quantum price oracle | — | [23](https://github.com/orgs/BANKONPYTHAI/repositories) | 8 | 3 | [map](map/bankonpythai.md) |
 | <img src="https://github.com/bankonvault.png?size=400" width="20" alt=""> [bankonvault](https://github.com/bankonvault) | client to data storage facilitation | — | [92](https://github.com/orgs/bankonvault/repositories) | 2 | — | [map](map/bankonvault.md) |
 | <img src="https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/blktalk.jpg" width="20" alt=""> [blktalk](https://github.com/blktalk) | blockchain communication system | — | [49](https://github.com/orgs/blktalk/repositories) | 1 | — | [map](map/blktalk.md) |
 | <img src="https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/blockwhisper.png" width="20" alt=""> [blockwhisper](https://github.com/blockwhisper) | — | — | [3](https://github.com/orgs/blockwhisper/repositories) | 3 | 1 | [map](map/blockwhisper.md) |
 | <img src="https://github.com/BRAINCHN.png?size=400" width="20" alt=""> [BRAINCHN](https://github.com/BRAINCHN) | BRAINCHAIN  blockchain for the exchange of mental activity idenfified as BRAIN CHN | — | [49](https://github.com/orgs/BRAINCHN/repositories) | 7 | 4 | [map](map/brainchn.md) |
 | <img src="https://github.com/BROBOTBRAI.png?size=400" width="20" alt=""> [BROBOTBRAI](https://github.com/BROBOTBRAI) | BROBOT BRAI cryptocurrency adoption AI tool | [brobot.dmg.finance](https://brobot.dmg.finance) | [3](https://github.com/orgs/BROBOTBRAI/repositories) | 1 | — | [map](map/brobotbrai.md) |
+| <img src="https://github.com/browseML.png?size=400" width="20" alt=""> [browseML](https://github.com/browseML) | — | — | [8](https://github.com/orgs/browseML/repositories) | 8 | 2 | [map](map/browseml.md) |
 | <img src="https://github.com/BRUHAI.png?size=400" width="20" alt=""> [BRUHAI](https://github.com/BRUHAI) | collection of machine learning augmented intelligence source code for research and development | [deltavthrust.com](https://deltavthrust.com) | [4](https://github.com/orgs/BRUHAI/repositories) | 1 | — | [map](map/bruhai.md) |
 
 ### C
@@ -309,6 +311,12 @@ The 15 public original repositories pushed most recently.
 |---|---|---|---|
 | [blockwhisper/blockchain.communication](https://github.com/blockwhisper/blockchain.communication) | The working record of blockchain.communication: chatter3 · chattchain · web3comm ·… | Python | 2026-10-31 |
 | [blockwhisper/.github](https://github.com/blockwhisper/.github) | blockwhisper organization profile | — | 2026-10-31 |
+| [browseML/browseML](https://github.com/browseML/browseML) | browseML: bankML in the browser — verified 1-bit inference on the visitor's CPU, compiled… | TypeScript | 2026-10-21 |
+| [browseML/webgpu](https://github.com/browseML/webgpu) | browseML on the GPU: exact WebGPU (WGSL) kernels held bit for bit to bankML's reference,… | JavaScript | 2026-10-14 |
+| [browseML/embeddings](https://github.com/browseML/embeddings) | browseML's search in the browser: BM25 as bankML's Savante scores it, reciprocal rank… | Rust | 2026-10-13 |
+| [browseML/.github](https://github.com/browseML/.github) | browseML organization profile | — | 2026-10-13 |
+| [browseML/persona](https://github.com/browseML/persona) | browseML's personas: who it is and the facts it answers from, short and checked (bankML… | JavaScript | 2026-10-13 |
+| [browseML/models](https://github.com/browseML/models) | browseML's models: verified copies (Git LFS), pins, and the scripts that check them — a… | JavaScript | 2026-10-13 |
 | [cryptoAGI/bankml](https://github.com/cryptoAGI/bankml) | Verified low-bit inference for the CPU you already have — a zero-dependency Rust runtime… | Rust | 2026-09-29 |
 | [GATERAGE/enlightenment-rage](https://github.com/GATERAGE/enlightenment-rage) | Import of Enlightenment's Rage video/audio player (EFL, BSD-2-Clause) with EXPLANATION,… | C | 2026-09-26 |
 | [openbdk/galileo-alpine](https://github.com/openbdk/galileo-alpine) | Galileo Alpine — RAM-only Alpine ISO for the Open Blockchain Development Kit (bankonOS… | Shell | 2026-09-26 |
@@ -316,12 +324,6 @@ The 15 public original repositories pushed most recently.
 | [SHAMBA-LUV/LUV](https://github.com/SHAMBA-LUV/LUV) | SHAMBA LUV — emotonomics. reflection token + signature-gated airdrop + self-hosted… | JavaScript | 2026-09-26 |
 | [cypherpunk4096/scientific](https://github.com/cypherpunk4096/scientific) | SCIEN·TIFIC — the scientific-maximum ERC-20 (2^256-1), deterministic on every chain at… | TypeScript | 2026-09-26 |
 | [cypherpunk2048/chronos.oracle](https://github.com/cypherpunk2048/chronos.oracle) | chronos.oracle — time-truth instruments for block-denominated measurement. Blocktime as… | JavaScript | 2026-09-26 |
-| [cryptoAGI/sagi](https://github.com/cryptoAGI/sagi) | sAGI — the engine: objective-truth review as installable machinery. Charter template +… | — | 2026-09-26 |
-| [Professor-Codephreak/Professor-Codephreak](https://github.com/Professor-Codephreak/Professor-Codephreak) | Config files for my GitHub profile. | — | 2026-09-26 |
-| [cryptoAGI/.github](https://github.com/cryptoAGI/.github) | cryptoAGI organization profile | — | 2026-09-26 |
-| [cryptoAGI/voaice](https://github.com/cryptoAGI/voaice) | What a voice is, written down: .voaice identities for NEURAL and JAIMLA, an 18-decimal… | JavaScript | 2026-09-24 |
-| [dddcyborgd/cyborg-shell](https://github.com/dddcyborgd/cyborg-shell) | The Tauri v2 client delivery of the DeltaVerse — one shell, two lanes (app · dapp), every… | Rust | 2026-09-24 |
-| [dddcyborgd/dvengine](https://github.com/dddcyborgd/dvengine) | dvengine — the DeltaVerse 3D participant engine (three.js), refined from oncyberio awe… | TypeScript | 2026-09-24 |
 
 ## For agents
 
@@ -335,6 +337,7 @@ The 15 public original repositories pushed most recently.
 ```sh
 python3 fetch.py          # data.json: orgs and repos; needs an authenticated gh
 python3 fetch_detail.py   # detail.json: upstream of each research fork, topics, licences
+python3 fetch_add.py <org> …   # or: add only new organizations, without re-reading the account
 python3 fetch_readme.py   # readme.json: README summaries where a description is missing
 python3 generate.py   # writes README.md, map/, orgmap.json, llms.txt, llm.txt
 ```

@@ -1,6 +1,6 @@
 # orgmap
 
-> Map of the 100 GitHub organizations, 4 accounts and 4,991 repositories (576 original, 4,415 research forks, 200 private) of Professor Codephreak, plus 11 related organizations held by other accounts. Generated 2026-10-31 from the GitHub API. This is the master archivist's file mapping: each organization is an archive of one concept, holding original works and research forks of the upstream projects it studies.
+> Map of the 102 GitHub organizations, 4 accounts and 4,999 repositories (584 original, 4,415 research forks, 202 private) of Professor Codephreak, plus 11 related organizations held by other accounts. Generated 2026-11-30 from the GitHub API. This is the master archivist's file mapping: each organization is an archive of one concept, holding original works and research forks of the upstream projects it studies.
 
 Rules for reading it:
 - Private repositories are listed by name, brief description and address only, until release. Do not infer more about them.
@@ -52,6 +52,8 @@ Models that run where the user is: local and miniature language models, training
 - [AIMLdr](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/aimldr.md): machine learning healthcare consultation (11 original, 3 research)
 - [BRUHAI](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/bruhai.md): collection of machine learning augmented intelligence source code for research and development (1 original, 3 research)
 - [BROBOTBRAI](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/brobotbrai.md): BROBOT BRAI cryptocurrency adoption AI tool (1 original, 2 research)
+- [browseML](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/browseml.md): bankML in the browser: 1-bit and ternary inference on the visitor's own machine, with WebAssembly SIMD and WebGPU kernels held bit for bit to bankML, in-browser search, personas and voices (8 original, 0 research)
+- [bankmlos](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/bankmlos.md): bankML for the operating system: the bankonOSML edition (bankonOS with bankML built in); no repositories yet (0 original, 0 research)
 
 ## Autonomous agents, AGI and retrieval
 

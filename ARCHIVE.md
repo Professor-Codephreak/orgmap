@@ -2,7 +2,7 @@
 
 Part of the master archivist's file mapping. [← master index](README.md)
 
-The 111 organizations are filed in 12 concept domains. Each organization holds one concept: its **original works** express it, and its **research forks** study the upstream projects it learns from. The domains below are read from that structure: the organization descriptions, the work, and what the research studies.
+The 113 organizations are filed in 12 concept domains. Each organization holds one concept: its **original works** express it, and its **research forks** study the upstream projects it learns from. The domains below are read from that structure: the organization descriptions, the work, and what the research studies.
 
 Domains: [Machine learning and local language models](#ml) · [Autonomous agents, AGI and retrieval](#agi) · [Interfaces, web3D and the expressive web](#ui) · [DeltaVerse and DAO governance](#dao) · [Chains, layers and interoperability](#chain) · [Smart contracts and EVM tooling](#contracts) · [DeFi, stable value and trading](#defi) · [NFTs and digital assets](#nft) · [Wallets, identity and sovereignty](#custody) · [Storage and the decentralized web](#storage) · [Communication](#comm) · [Oracles, theory and the living world](#theory)
 
@@ -12,11 +12,12 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 > Models that run where the user is: local and miniature language models, training, and machine-learning reference code.
 
-**14** organizations · **48** original works · **736** research forks
+**16** organizations · **56** original works · **736** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
 | <img src="https://github.com/AIMLdr.png?size=400" width="20" alt=""> [AIMLdr](map/aimldr.md) | machine learning healthcare consultation | 11 | 3 | [GLambard](https://github.com/GLambard), [streamlit](https://github.com/streamlit), [Web3dGuy](https://github.com/Web3dGuy) |
+| <img src="https://github.com/browseML.png?size=400" width="20" alt=""> [browseML](map/browseml.md) | bankML in the browser: 1-bit and ternary inference on the visitor's own machine, with WebAssembly SIMD and WebGPU kernels held bit for bit to bankML, in-browser search, personas and voices | 8 | 0 | — |
 | <img src="https://github.com/openmindx.png?size=400" width="20" alt=""> [openmindx](map/openmindx.md) | open source machine learning source code | 8 | 46 | [AUTOMINDx](https://github.com/AUTOMINDx), [obsidianmd](https://github.com/obsidianmd), [Jaimla](https://github.com/Jaimla) |
 | <img src="https://github.com/webmindml.png?size=400" width="20" alt=""> [webmindml](map/webmindml.md) | distributed l client side local language model development zone | 6 | 43 | [elastic](https://github.com/elastic), [AIML-Foundation](https://github.com/AIML-Foundation), [ramonclaudio](https://github.com/ramonclaudio) |
 | <img src="https://github.com/AUTOMINDx.png?size=400" width="20" alt=""> [AUTOMINDx](map/automindx.md) _(related)_ | AIML Automated Intelligent Machine Learning AIMLx | 5 | 23 | [DeltaVML](https://github.com/DeltaVML), [unconv](https://github.com/unconv), [abetlen](https://github.com/abetlen) |
@@ -29,6 +30,7 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 | <img src="https://github.com/BRUHAI.png?size=400" width="20" alt=""> [BRUHAI](map/bruhai.md) | collection of machine learning augmented intelligence source code for research and development | 1 | 3 | [exitatmosphere](https://github.com/exitatmosphere), [neonlabsorg](https://github.com/neonlabsorg), [otter-sec](https://github.com/otter-sec) |
 | <img src="https://github.com/Jaimla.png?size=400" width="20" alt=""> [Jaimla](map/jaimla.md) _(related)_ | I am the machine learning agent | 1 | 22 | [DeltaVML](https://github.com/DeltaVML), [lablab-ai](https://github.com/lablab-ai), [AUTOMINDx](https://github.com/AUTOMINDx) |
 | <img src="https://github.com/trainair.png?size=400" width="20" alt=""> [trainair](map/trainair.md) | trainAIr is the model trainer | 1 | 10 | [google-research](https://github.com/google-research), [GoogleCloudPlatform](https://github.com/GoogleCloudPlatform), [mrdoob](https://github.com/mrdoob) |
+| <img src="https://github.com/bankmlos.png?size=400" width="20" alt=""> [bankmlos](map/bankmlos.md) | bankML for the operating system: the bankonOSML edition (bankonOS with bankML built in); no repositories yet | 0 | 0 | — |
 | <img src="https://github.com/mlodels.png?size=400" width="20" alt=""> [mlodels](map/mlodels.md) _(related)_ | local language machine learning models | 0 | 50 | [DeltaVML](https://github.com/DeltaVML), [exa-labs](https://github.com/exa-labs), [oobabooga](https://github.com/oobabooga) |
 
 **Notable original works**

@@ -286,6 +286,7 @@ R += ['', '## For agents', '',
       '- Private repositories carry only `name`, `description` and `url`. Do not infer more about them.', '',
       '## Regenerate', '', '```sh', 'python3 fetch.py          # data.json: orgs and repos; needs an authenticated gh',
       'python3 fetch_detail.py   # detail.json: upstream of each research fork, topics, licences',
+      'python3 fetch_add.py <org> …   # or: add only new organizations, without re-reading the account',
       'python3 fetch_readme.py   # readme.json: README summaries where a description is missing', 'python3 generate.py   # writes README.md, map/, orgmap.json, llms.txt, llm.txt', '```', '']
 open('README.md', 'w').write('\n'.join(R))
 

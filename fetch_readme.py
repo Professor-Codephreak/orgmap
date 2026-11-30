@@ -39,14 +39,15 @@ def one(full):
     try: return full, summary(base64.b64decode(p.stdout).decode('utf-8', 'replace'), full.split('/')[1])
     except Exception: return full, ''
 
-detail = json.load(open('detail.json'))
-want = [f"{o}/{n}" for o, rs in detail.items() for n, r in rs.items()
-        if not r['isPrivate'] and (not r['isFork'] or not (r['description'] or (r['parent'] or {}).get('description')))]
-import os
-res = json.load(open('readme.json')) if os.path.exists('readme.json') else {}
-want = [w for w in want if not res.get(w)]
-print(len(want), 'readmes to fetch', flush=True)
-with ThreadPoolExecutor(8) as ex:
-    res.update(dict(ex.map(one, want)))
-json.dump(res, open('readme.json', 'w'), indent=0)
-print('with summary', sum(bool(v) for v in res.values()))
+if __name__ == '__main__':   # importable: fetch_add.py reuses the functions above
+    detail = json.load(open('detail.json'))
+    want = [f"{o}/{n}" for o, rs in detail.items() for n, r in rs.items()
+            if not r['isPrivate'] and (not r['isFork'] or not (r['description'] or (r['parent'] or {}).get('description')))]
+    import os
+    res = json.load(open('readme.json')) if os.path.exists('readme.json') else {}
+    want = [w for w in want if not res.get(w)]
+    print(len(want), 'readmes to fetch', flush=True)
+    with ThreadPoolExecutor(8) as ex:
+        res.update(dict(ex.map(one, want)))
+    json.dump(res, open('readme.json', 'w'), indent=0)
+    print('with summary', sum(bool(v) for v in res.values()))
