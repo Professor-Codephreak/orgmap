@@ -1,6 +1,6 @@
 # [Professor-Codephreak](https://github.com/Professor-Codephreak)
 
-[← master index](../README.md) · [profile](https://github.com/Professor-Codephreak) · [repositories](https://github.com/Professor-Codephreak?tab=repositories)
+[← master index](../README.md) · [profile](https://github.com/Professor-Codephreak) · [repositories](https://github.com/Professor-Codephreak?tab=repositories) · [repository map by category](https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md)
 
 **134** repos · **60** original works · **74** research forks · 27 private 🔒
 

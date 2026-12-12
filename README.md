@@ -84,7 +84,7 @@ On each `map/` page, repositories are sorted with original work first, then by s
 
 | Account | Repos | Original | Research forks | 🔒 | Map |
 |---|--:|--:|--:|--:|---|
-| [Professor-Codephreak](https://github.com/Professor-Codephreak) | [134](https://github.com/Professor-Codephreak?tab=repositories) | 60 | 74 | 27 | [map](map/professor-codephreak.md) |
+| [Professor-Codephreak](https://github.com/Professor-Codephreak) | [134](https://github.com/Professor-Codephreak?tab=repositories) | 60 | 74 | 27 | [map](map/professor-codephreak.md) · [by category](https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md) |
 | [simplemind](https://github.com/simplemind) | [5](https://github.com/simplemind?tab=repositories) | 4 | 1 | — | [map](map/simplemind.md) |
 | [simplecode](https://github.com/simplecode) | [5](https://github.com/simplecode?tab=repositories) | 3 | 2 | — | [map](map/simplecode.md) |
 | [sAGI](https://github.com/sAGI) | [103](https://github.com/sAGI?tab=repositories) | 21 | 82 | — | [map](map/sagi.md) |

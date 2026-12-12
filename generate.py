@@ -30,6 +30,8 @@ def slug(name):
 DET = json.load(open('detail.json')) if os.path.exists('detail.json') else {}
 RDM = json.load(open('readme.json')) if os.path.exists('readme.json') else {}
 DOM = json.load(open('domains.json'))['domains']
+# maps of an account's public repositories made with repomapper, by login
+REPOMAP = {'Professor-Codephreak': 'https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md'}
 DOMAIN_OF = {o: x for x in DOM for o in x['orgs']}
 
 def odesc(login, meta):
@@ -91,7 +93,8 @@ def page(kind, login, v):
     if ologo(login): L += [f'<p align="center"><a href="{GH}/{login}"><img src="{ologo(login)["src"]}" width="200" alt="{login} logo"></a></p>', '']
     nav = [f"[← master index](../README.md)", f"[concept archive](../ARCHIVE.md#{dom['key']})" if dom else '',
            f"[profile]({GH}/{login})",
-           f"[repositories]({GH}/{login}?tab=repositories)" if kind == 'user' else f"[repositories]({GH}/orgs/{login}/repositories)"]
+           f"[repositories]({GH}/{login}?tab=repositories)" if kind == 'user' else f"[repositories]({GH}/orgs/{login}/repositories)",
+           f"[repository map by category]({REPOMAP[login]})" if login in REPOMAP else '']
     L += [' · '.join(x for x in nav if x), '']
     if m.get('description'): L += [f"> {esc(m['description'])}", '']
     if odesc(login, m) != m.get('description'): L += [f"**Description:** {esc(odesc(login, m))}", '']
@@ -254,7 +257,7 @@ R += ['', '## Accounts', '',
       '| Account | Repos | Original | Research forks | 🔒 | Map |', '|---|--:|--:|--:|--:|---|']
 for login in groups['user']:
     x = S['user'][login]
-    R.append(f"| [{login}]({GH}/{login}) | [{x['repos']}]({GH}/{login}?tab=repositories) | {x['originals']} | {x['forks']} | {x['private'] or '—'} | [map](map/{slug(login)}.md) |")
+    R.append(f"| [{login}]({GH}/{login}) | [{x['repos']}]({GH}/{login}?tab=repositories) | {x['originals']} | {x['forks']} | {x['private'] or '—'} | [map](map/{slug(login)}.md){f' · [by category]({REPOMAP[login]})' if login in REPOMAP else ''} |")
 
 orgs = sorted(groups['org'], key=str.lower)
 letters = sorted({o[0].upper() for o in orgs})
@@ -394,7 +397,7 @@ T = ['# orgmap', '',
      '## Sites', '']
 T += [f'- [{h}](https://{h}): {w}' for h, w in SITES]
 T += ['', '## Accounts', '']
-T += [f"- [{l}]({RAW}/map/{slug(l)}.md): {S['user'][l]['repos']} repos, {S['user'][l]['originals']} original" for l in groups['user']]
+T += [f"- [{l}]({RAW}/map/{slug(l)}.md): {S['user'][l]['repos']} repos, {S['user'][l]['originals']} original" + (f". [Public repositories by category]({REPOMAP[l]}), made with repomapper" if l in REPOMAP else '') for l in groups['user']]
 for x in DOM:
     T += ['', f"## {x['title']}", '', x['concept'] + (f" Concept name: `{x['name']}`." if x.get('name') else ''), '']
     T += [f"- Reference: [{l}]({GH}/{l}): {role}" for l, role in (x.get('reference') or {}).items()]

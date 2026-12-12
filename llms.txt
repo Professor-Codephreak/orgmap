@@ -29,7 +29,7 @@ Rules for reading it:
 
 ## Accounts
 
-- [Professor-Codephreak](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/professor-codephreak.md): 134 repos, 60 original
+- [Professor-Codephreak](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/professor-codephreak.md): 134 repos, 60 original. [Public repositories by category](https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md), made with repomapper
 - [simplemind](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/simplemind.md): 5 repos, 4 original
 - [simplecode](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/simplecode.md): 5 repos, 3 original
 - [sAGI](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/sagi.md): 103 repos, 21 original
