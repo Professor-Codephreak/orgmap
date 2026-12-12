@@ -341,3 +341,8 @@ python3 fetch_add.py <org> …   # or: add only new organizations, without re-re
 python3 fetch_readme.py   # readme.json: README summaries where a description is missing
 python3 generate.py   # writes README.md, map/, orgmap.json, llms.txt, llm.txt
 ```
+
+## License
+
+[BANKON](LICENSE): this map is [MIT](LICENSE.MIT). The BANKON name and marks are reserved. The mapped
+repositories are not covered; each keeps its own licence.

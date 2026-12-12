@@ -290,7 +290,9 @@ R += ['', '## For agents', '',
       '## Regenerate', '', '```sh', 'python3 fetch.py          # data.json: orgs and repos; needs an authenticated gh',
       'python3 fetch_detail.py   # detail.json: upstream of each research fork, topics, licences',
       'python3 fetch_add.py <org> …   # or: add only new organizations, without re-reading the account',
-      'python3 fetch_readme.py   # readme.json: README summaries where a description is missing', 'python3 generate.py   # writes README.md, map/, orgmap.json, llms.txt, llm.txt', '```', '']
+      'python3 fetch_readme.py   # readme.json: README summaries where a description is missing', 'python3 generate.py   # writes README.md, map/, orgmap.json, llms.txt, llm.txt', '```', '',
+      '## License', '', '[BANKON](LICENSE): this map is [MIT](LICENSE.MIT). The BANKON name and marks are reserved. The mapped',
+      'repositories are not covered; each keeps its own licence.', '']
 open('README.md', 'w').write('\n'.join(R))
 
 # ARCHIVE.md: the concept archive, read from the organization of the archives

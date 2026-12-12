@@ -1,0 +1,30 @@
+BANKON — Licensing
+==================
+
+BANKON software is licensed by component. Client-facing encryption software
+(code that generates keys or signs transactions) is GNU GPLv3-or-later;
+everything else is MIT.
+
+This repository holds no keys and signs nothing. Its own work (the scripts,
+the pages, the documents and the arrangement of the map) is:
+
+  MIT  (LICENSE.MIT)
+
+NAMES, MARKS AND MAPPED DATA
+----------------------------
+The licence covers this map. It does not license the BANKON name and marks:
+all rights preserved. Names, descriptions, logos and screenshots of other
+projects belong to their authors. The organizations and repositories in the
+map, public or private, are not covered: each keeps its own licence.
+
+USER SOVEREIGNTY
+----------------
+Neither the license, nor BANKON itself, asserts any control over your machine.
+BANKON preserves your right to OWN YOUR FILESYSTEM and to do to your filesystem
+anything you, as its owner, deem appropriate — install, modify, copy, delete,
+inspect, relocate, or destroy any part of this software or its data. Your keys,
+your device, your data, your rules.
+
+Copyright (c) 2026 BANKON (cypherpunk2048).
+
+All rights preserved (c) 2026 BANKON
