@@ -42,12 +42,12 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [WizardLM](https://github.com/Jaimla/WizardLM) | [DeltaVML/WizardLM](https://github.com/DeltaVML/WizardLM) | WizardLM: Empowering Large Pre-Trained Language Models to Follow Complex Instructions | 0 | Python |
 | [zenml](https://github.com/Jaimla/zenml) | [DeltaVML/zenml](https://github.com/DeltaVML/zenml) | ZenML 🙏: Build portable, production-ready MLOps pipelines. https://zenml.io. | 0 | Python |
 | [zenml-projects](https://github.com/Jaimla/zenml-projects) | [DeltaVML/zenml-projects](https://github.com/DeltaVML/zenml-projects) | A repository for all ZenML projects that are specific production use-cases. | 0 | Python |
-| [h2ogpt](https://github.com/Jaimla/h2ogpt) | [h2oai/h2ogpt](https://github.com/h2oai/h2ogpt) 📦 | Private chat with local GPT with document, images, video, etc. 100% private, Apache 2.0. Supports oLLaMa, Mixtral, llama.cpp, and more. Demo: https://gpt.h2o.ai/ https://gpt-docs.h2o.ai/ | 11,959 | Python |
+| [h2ogpt](https://github.com/Jaimla/h2ogpt) | [h2oai/h2ogpt](https://github.com/h2oai/h2ogpt) 📦 | Private chat with local GPT with document, images, video, etc. 100% private, Apache 2.0. Supports oLLaMa, Mixtral, llama.cpp, and more. Demo: https://gpt.h2o.ai/ https://gpt-docs.h2o.ai/ | 11,915 | Python |
 | [chat-bot-next.js-tailwind-boilerplate](https://github.com/Jaimla/chat-bot-next.js-tailwind-boilerplate) | [lablab-ai/chat-bot-next.js-tailwind-boilerplate](https://github.com/lablab-ai/chat-bot-next.js-tailwind-boilerplate) | Boiler plate of a conversational bot with access to internet | 8 | Python |
 | [chat-nextjs-tailwind-vercel-boilerplate](https://github.com/Jaimla/chat-nextjs-tailwind-vercel-boilerplate) | [lablab-ai/chat-nextjs-tailwind-vercel-boilerplate](https://github.com/lablab-ai/chat-nextjs-tailwind-vercel-boilerplate) | Netxjs boilerplate for a chat application. | 3 | JavaScript |
 | [Mind2Web](https://github.com/Jaimla/Mind2Web) | [mlodels/Mind2Web](https://github.com/mlodels/Mind2Web) | Dataset, code and models for the paper "Mind2Web: Towards a Generalist Agent for the Web". | 0 | Jupyter Notebook |
-| [text-generation-webui-extensions](https://github.com/Jaimla/text-generation-webui-extensions) | [oobabooga/textgen-extensions](https://github.com/oobabooga/textgen-extensions) | text-generation-webui-extension long term memory | 676 | — |
-| [AgentGPT](https://github.com/Jaimla/AgentGPT) | [reworkd/AgentGPT](https://github.com/reworkd/AgentGPT) 📦 | 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser. | 36,297 | TypeScript |
+| [text-generation-webui-extensions](https://github.com/Jaimla/text-generation-webui-extensions) | [oobabooga/textgen-extensions](https://github.com/oobabooga/textgen-extensions) | text-generation-webui-extension long term memory | 677 | — |
+| [AgentGPT](https://github.com/Jaimla/AgentGPT) | [reworkd/AgentGPT](https://github.com/reworkd/AgentGPT) 📦 | 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser. | 36,266 | TypeScript |
 
 ---
 

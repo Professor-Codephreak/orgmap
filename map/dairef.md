@@ -27,27 +27,27 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [interface](https://github.com/dairef/interface) | [aave/interface](https://github.com/aave/interface) | Interface to access the Aave Protocol | 536 | TypeScript |
+| [interface](https://github.com/dairef/interface) | [aave/interface](https://github.com/aave/interface) | Interface to access the Aave Protocol | 540 | TypeScript |
 | [wrapped-assets](https://github.com/dairef/wrapped-assets) | [ava-labs/wrapped-assets](https://github.com/ava-labs/wrapped-assets) | Smart Contract for Wrapped AVAX | 48 | Solidity |
 | [metaplex-program-library](https://github.com/dairef/metaplex-program-library) | [bankonvault/metaplex-program-library](https://github.com/bankonvault/metaplex-program-library) | Smart contracts maintained by the Metaplex team | 0 | Rust |
 | [awesome-bonding](https://github.com/dairef/awesome-bonding) | [BenSchZA/awesome-bonding](https://github.com/BenSchZA/awesome-bonding) | A curated list of token bonding curve code and resources. | 113 | — |
 | [dai-plugin-dcent-web](https://github.com/dairef/dai-plugin-dcent-web) | [DcentWallet/dai-plugin-dcent-web](https://github.com/DcentWallet/dai-plugin-dcent-web) | Plugin for using D'CENT with dai.js in a browser environment. | 1 | JavaScript |
-| [xERC20](https://github.com/dairef/xERC20) | [defi-wonderland/xERC20](https://github.com/defi-wonderland/xERC20) | crosschain erc-20 | 64 | Solidity |
+| [xERC20](https://github.com/dairef/xERC20) | [defi-wonderland/xERC20](https://github.com/defi-wonderland/xERC20) | crosschain erc-20 | 65 | Solidity |
 | [cgt-bridge](https://github.com/dairef/cgt-bridge) | [deltabridge/cgt-bridge](https://github.com/deltabridge/cgt-bridge) | Cache Gold Bridge | 0 | Solidity |
 | [cache-contract](https://github.com/dairef/cache-contract) | [deltaloans/cache-contract](https://github.com/deltaloans/cache-contract) | Smart Contracts for the CACHE Gold Token | 0 | HTML |
 | [cache-crypto-widget](https://github.com/dairef/cache-crypto-widget) | [deltaloans/cache-crypto-widget](https://github.com/deltaloans/cache-crypto-widget) | A widget for buying CGT using any token at chainlink XAU price + margin | 0 | TypeScript |
 | [cache-gold-docs](https://github.com/dairef/cache-gold-docs) | [deltaloans/cache-gold-docs](https://github.com/deltaloans/cache-gold-docs) | CACHE Gold Smart Contract Documentation | 0 | — |
 | [ico](https://github.com/dairef/ico) | [JincorTech/ico](https://github.com/JincorTech/ico) | Jincor ICO smart-contracts | 79 | JavaScript |
-| [delta0mnichain](https://github.com/dairef/delta0mnichain) | [LayerZero-Labs/endpoint-v1-solidity-examples](https://github.com/LayerZero-Labs/endpoint-v1-solidity-examples) 📦 | example contracts | 1,020 | JavaScript |
-| [openzeppelin-contracts](https://github.com/dairef/openzeppelin-contracts) | [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | OpenZeppelin Contracts is a library for secure smart contract development. | 27,256 | Solidity |
-| [dss](https://github.com/dairef/dss) | [sky-ecosystem/dss](https://github.com/sky-ecosystem/dss) | Dai Stablecoin System | 837 | Solidity |
-| [dss-flash](https://github.com/dairef/dss-flash) | [sky-ecosystem/dss-flash](https://github.com/sky-ecosystem/dss-flash) | MakerDAO Flash Mint Module | 49 | Solidity |
-| [dss-proxy](https://github.com/dairef/dss-proxy) | [sky-ecosystem/dss-proxy](https://github.com/sky-ecosystem/dss-proxy) 📦 | proxy implementation of  dai dss | 19 | Solidity |
+| [delta0mnichain](https://github.com/dairef/delta0mnichain) | [LayerZero-Labs/endpoint-v1-solidity-examples](https://github.com/LayerZero-Labs/endpoint-v1-solidity-examples) 📦 | example contracts | 1,016 | JavaScript |
+| [openzeppelin-contracts](https://github.com/dairef/openzeppelin-contracts) | [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | OpenZeppelin Contracts is a library for secure smart contract development. | 27,390 | Solidity |
+| [dss](https://github.com/dairef/dss) | [sky-ecosystem/dss](https://github.com/sky-ecosystem/dss) | Dai Stablecoin System | 840 | Solidity |
+| [dss-flash](https://github.com/dairef/dss-flash) | [sky-ecosystem/dss-flash](https://github.com/sky-ecosystem/dss-flash) | MakerDAO Flash Mint Module | 48 | Solidity |
+| [dss-proxy](https://github.com/dairef/dss-proxy) | [sky-ecosystem/dss-proxy](https://github.com/sky-ecosystem/dss-proxy) 📦 | proxy implementation of  dai dss | 20 | Solidity |
 | [fib](https://github.com/dairef/fib) | [sky-ecosystem/fib](https://github.com/sky-ecosystem/fib) 📦 | Fibonacci sequence implementation in Solidity for FV demonstrations. | 2 | Solidity |
-| [market-maker-keeper](https://github.com/dairef/market-maker-keeper) | [sky-ecosystem/market-maker-keeper](https://github.com/sky-ecosystem/market-maker-keeper) 📦 | Maker Keeper Framework: Market maker keepers for OasisDEX, EtherDelta, 0x (RadarRelay, ERCdEX), Paradex, DDEX, IDEX, Bibox, Ethfinex, GoPax, HitBTC, TheOcean, OKEX and Gate.io. | 494 | Python |
+| [market-maker-keeper](https://github.com/dairef/market-maker-keeper) | [sky-ecosystem/market-maker-keeper](https://github.com/sky-ecosystem/market-maker-keeper) 📦 | Maker Keeper Framework: Market maker keepers for OasisDEX, EtherDelta, 0x (RadarRelay, ERCdEX), Paradex, DDEX, IDEX, Bibox, Ethfinex, GoPax, HitBTC, TheOcean, OKEX and Gate.io. | 491 | Python |
 | [defi-Vault](https://github.com/dairef/defi-Vault) | [tethercoin/defi-Vault](https://github.com/tethercoin/defi-Vault) | decentralized exchange/ deposit wrapped Avax /ETH. supply wrappedEth to Compound | 0 | JavaScript |
 | [synthetix](https://github.com/dairef/synthetix) | [tethercoin/synthetix](https://github.com/tethercoin/synthetix) | Synthetix Solidity smart contracts | 0 | JavaScript |
-| [v3-core](https://github.com/dairef/v3-core) | [Uniswap/v3-core](https://github.com/Uniswap/v3-core) | 🦄 🦄 🦄 Core smart contracts of Uniswap v3 | 5,024 | TypeScript |
+| [v3-core](https://github.com/dairef/v3-core) | [Uniswap/v3-core](https://github.com/Uniswap/v3-core) | 🦄 🦄 🦄 Core smart contracts of Uniswap v3 | 5,074 | TypeScript |
 
 ---
 

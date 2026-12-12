@@ -27,7 +27,7 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [tweetnacl-js](https://github.com/STORAGESTAR/tweetnacl-js) | [dchest/tweetnacl-js](https://github.com/dchest/tweetnacl-js) | Port of TweetNaCl cryptographic library to JavaScript | 1,923 | JavaScript |
+| [tweetnacl-js](https://github.com/STORAGESTAR/tweetnacl-js) | [dchest/tweetnacl-js](https://github.com/dchest/tweetnacl-js) | Port of TweetNaCl cryptographic library to JavaScript | 1,924 | JavaScript |
 
 ---
 

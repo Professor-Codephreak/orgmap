@@ -47,7 +47,7 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
 | [template](https://github.com/AIMLdr/template) | [GLambard/MDxApp](https://github.com/GLambard/MDxApp) | A ChatGPT-powered Medical Diagnosis Assistant Experience | 35 | Python |
-| [examplemvp](https://github.com/AIMLdr/examplemvp) | [streamlit/llm-examples](https://github.com/streamlit/llm-examples) | Streamlit LLM app examples for getting started | 933 | Python |
+| [examplemvp](https://github.com/AIMLdr/examplemvp) | [streamlit/llm-examples](https://github.com/streamlit/llm-examples) | Streamlit LLM app examples for getting started | 959 | Python |
 | [md-embed](https://github.com/AIMLdr/md-embed) | [Web3dGuy/md-embed](https://github.com/Web3dGuy/md-embed) | md-embed processes markdown files, cleans and prepares the data, splits the text into manageable chunks, and creates embeddings for use in vector databases (specifically ChromaDB). It supports multiple input methods and… | 1 | Python |
 
 ---

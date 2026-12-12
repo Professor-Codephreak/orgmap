@@ -26,9 +26,9 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [Solana-Token-Creator](https://github.com/BRUHAI/Solana-Token-Creator) | [exitatmosphere/Solana-Token-Creator](https://github.com/exitatmosphere/Solana-Token-Creator) | Web interface for token creation on solana blockchain step-by-step | 57 | TypeScript |
+| [Solana-Token-Creator](https://github.com/BRUHAI/Solana-Token-Creator) | [exitatmosphere/Solana-Token-Creator](https://github.com/exitatmosphere/Solana-Token-Creator) | Web interface for token creation on solana blockchain step-by-step | 56 | TypeScript |
 | [neon-evm](https://github.com/BRUHAI/neon-evm) | [neonlabsorg/neon-evm](https://github.com/neonlabsorg/neon-evm) | Interact with Solana using Solidity with neon-evm | 24 | Rust |
-| [anchor](https://github.com/BRUHAI/anchor) | [otter-sec/anchor](https://github.com/otter-sec/anchor) | ⚓ Solana Program Framework | 5,137 | Rust |
+| [anchor](https://github.com/BRUHAI/anchor) | [otter-sec/anchor](https://github.com/otter-sec/anchor) | ⚓ Solana Program Framework | 5,178 | Rust |
 
 ---
 

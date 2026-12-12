@@ -1,6 +1,6 @@
 # orgmap
 
-> Map of the 102 GitHub organizations, 4 accounts and 4,999 repositories (584 original, 4,415 research forks, 202 private) of Professor Codephreak, plus 11 related organizations held by other accounts. Generated 2026-11-30 from the GitHub API. This is the master archivist's file mapping: each organization is an archive of one concept, holding original works and research forks of the upstream projects it studies.
+> Map of the 102 GitHub organizations, 4 accounts and 5,080 repositories (645 original, 4,435 research forks, 245 private) of Professor Codephreak, plus 11 related organizations held by other accounts. Generated 2026-12-12 from the GitHub API. This is the master archivist's file mapping: each organization is an archive of one concept, holding original works and research forks of the upstream projects it studies.
 
 Rules for reading it:
 - Private repositories are listed by name, brief description and address only, until release. Do not infer more about them.
@@ -29,10 +29,10 @@ Rules for reading it:
 
 ## Accounts
 
-- [Professor-Codephreak](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/professor-codephreak.md): 134 repos, 60 original. [Public repositories by category](https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md), made with repomapper
+- [Professor-Codephreak](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/professor-codephreak.md): 139 repos, 64 original. [Public repositories by category](https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md), made with repomapper
 - [simplemind](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/simplemind.md): 5 repos, 4 original
 - [simplecode](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/simplecode.md): 5 repos, 3 original
-- [sAGI](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/sagi.md): 103 repos, 21 original
+- [sAGI](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/sagi.md): 108 repos, 21 original
 
 ## Machine learning and local language models
 
@@ -41,7 +41,7 @@ Models that run where the user is: local and miniature language models, training
 - [pythaiml](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/pythaiml.md): Sovereign intelligence for the open chain — Python Augmented Intelligence Machine Learning · pythai.net (3 original, 41 research)
 - [DeltaVML](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/deltavml.md): machine learning (4 original, 267 research)
 - [webmindml](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/webmindml.md): distributed l client side local language model development zone (6 original, 43 research)
-- [minaiml](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/minaiml.md): min ai ml   language models in miniature (2 original, 78 research)
+- [minaiml](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/minaiml.md): min ai ml   language models in miniature (14 original, 78 research)
 - [mlodels](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/mlodels.md): local language machine learning models (0 original, 50 research) · related, held outside the account
 - [openmindx](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/openmindx.md): open source machine learning source code (8 original, 46 research)
 - [AUTOMINDx](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/automindx.md): AIML Automated Intelligent Machine Learning AIMLx (5 original, 23 research) · related, held outside the account
@@ -60,7 +60,7 @@ Models that run where the user is: local and miniature language models, training
 From aGLM to mindX: autonomous general learning machines, retrieval augmented generation, agent orchestration and the agent marketplace.
 
 - [mastermindML](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/mastermindml.md): mastermind agency controller (7 original, 17 research)
-- [GATERAGE](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/gaterage.md): Retrieval Augmented Generative Engine (15 original, 60 research)
+- [GATERAGE](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/gaterage.md): Retrieval Augmented Generative Engine (18 original, 59 research)
 - [MMRAIMRAI](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/mmraimrai.md): MasterMind Retrieval Augmented Intelligence MemoRAI (2 original, 1 research)
 - [easyGLM](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/easyglm.md): easy General Learning Model (2 original, 6 research)
 - [autoGLM](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/autoglm.md): Autonomous General Learning Machine (5 original, 44 research)
@@ -68,14 +68,14 @@ From aGLM to mindX: autonomous general learning machines, retrieval augmented ge
 - [modusAGI](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/modusagi.md): modular AGI (4 original, 0 research)
 - [newagi](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/newagi.md): neural enhanced wisdom augmented generative intelligence (2 original, 0 research)
 - [polyglotAGI](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/polyglotagi.md): multi-model multi-modal machine generative augmented intelligence (3 original, 0 research)
-- [cryptoAGI](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/cryptoagi.md): cryptoAGI (46 original, 10 research)
-- [AgenticPlace](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/agenticplace.md): distributed THOT transference (63 original, 17 research)
+- [cryptoAGI](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/cryptoagi.md): cryptoAGI (59 original, 11 research)
+- [AgenticPlace](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/agenticplace.md): distributed THOT transference (66 original, 17 research)
 - [autonomos-agent](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/autonomos-agent.md): automatic operating system (1 original, 30 research)
-- [abaracadabra](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/abaracadabra.md): utterance as expression of will (4 original, 7 research)
+- [abaracadabra](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/abaracadabra.md): utterance as expression of will (4 original, 8 research)
 - [AIONMCP](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/aionmcp.md): AION Model Context Protocol summary and links (2 original, 27 research)
 - [AION-NET](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/aion-net.md): aion-net (7 original, 13 research)
 - [cyberpunk2051](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/cyberpunk2051.md): collection of ollama software and blockchain software for an abundant future of collective prosperity (3 original, 13 research)
-- [aiterm](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/aiterm.md): augmented intelligence terminal (2 original, 34 research)
+- [aiterm](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/aiterm.md): augmented intelligence terminal (2 original, 40 research)
 - [gpt4plugins](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/gpt4plugins.md): IAM intellegent augmentation machine (1 original, 72 research)
 - [xtends](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/xtends.md): Professor Codephreak extensions for local language models (3 original, 109 research)
 
@@ -98,8 +98,8 @@ How intelligence and chains are seen and touched: UI/UX extensions, faces, 3D en
 
 The DeltaVerse metaDAO and the Decentralized Autonomous Intelligent Organization: inception contracts, governance patterns and experiments.
 
-- [deltav-deltaverse](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/deltav-deltaverse.md): Decentralised cryptoverse metaDAO (8 original, 119 research)
-- [DeltaVerseDAO](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/deltaversedao.md): deltaverse.dao (2 original, 70 research)
+- [deltav-deltaverse](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/deltav-deltaverse.md): Decentralised cryptoverse metaDAO (8 original, 120 research)
+- [DeltaVerseDAO](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/deltaversedao.md): deltaverse.dao (3 original, 69 research)
 - [DAONOW](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/daonow.md): collection of inception contracts for DAO creation (8 original, 143 research)
 - [DAOcommunity](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/daocommunity.md): no description (3 original, 60 research)
 - [researchsolution](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/researchsolution.md): contract programming Decentralized Autonomous Intelligent Organization (10 original, 108 research)
@@ -114,18 +114,18 @@ Building and joining blockchains: the THRUST/TNT chains, layer 3 deployment kits
 
 - [deltavchain](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/deltavchain.md): DeltaV THRUST interoperable EVM blockchain environment (7 original, 59 research)
 - [THCHAIN](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/thchain.md): no description (1 original, 58 research)
-- [THRUSTCHAIN](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/thrustchain.md): THRUST TNT blockchain development (2 original, 19 research)
+- [THRUSTCHAIN](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/thrustchain.md): DeltaV THRUST: the THRUST bridge, THRUST.oracle, the cockpit and THRUSTswap. 22,000 THRUST = 1 CLAIM. (16 original, 21 research)
 - [TNTbkc](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/tntbkc.md): THRUST TNT contains the tools to deploy THRUST TNT blockchain testnet (1 original, 35 research)
 - [thTNT](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/thtnt.md): THRUST NETWORK TECHNOLOGY blockchain solutions (9 original, 60 research)
-- [thTNT2](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/thtnt2.md): mess of code for hackFS research (3 original, 48 research)
+- [thTNT2](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/thtnt2.md): mess of code for hackFS research (4 original, 47 research)
 - [LAIR3](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/lair3.md): layer 3 Blockchain Deployment Kit  Interplanetary Consensus solutions (8 original, 99 research)
 - [daisychn](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/daisychn.md): layer three agentic blockchain (2 original, 2 research)
 - [openbdk](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/openbdk.md): Open Blockchain Development Kit (5 original, 3 research)
 - [rustchain](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/rustchain.md): collection of tools to support rust blockchains including Partisia, Solana, and Cosm Wasm enhanced by SOLmaster GPT agent (1 original, 21 research)
-- [deltabridge](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/deltabridge.md): deltabridge implementation of the delta algorithm (3 original, 145 research)
+- [deltabridge](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/deltabridge.md): deltabridge implementation of the delta algorithm (3 original, 146 research)
 - [deltamoonbeam](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/deltamoonbeam.md): exploration of DEX on ERC-20 chains (1 original, 7 research)
 - [deltalgorand](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/deltalgorand.md): DeltaVerse cross-bridge web3D resourcecode for Algorand blockchain integration (3 original, 42 research)
-- [ailgo](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/ailgo.md): no description (4 original, 103 research)
+- [ailgo](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/ailgo.md): no description (6 original, 103 research)
 - [deltastorage](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/deltastorage.md): Zilliqa Scilla language exploration (3 original, 55 research)
 - [mbGLMR](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/mbglmr.md): independent work on the decentralised glimmer network (0 original, 0 research)
 
@@ -134,7 +134,7 @@ Building and joining blockchains: the THRUST/TNT chains, layer 3 deployment kits
 Contract programming and the tools around the Ethereum Virtual Machine, including machine intelligence applied to Solidity.
 
 - [pyeth](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/pyeth.md): Ethereum Virtual Machine Python tools (2 original, 81 research)
-- [solidml](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/solidml.md): solidity and machine learning reference zone (4 original, 127 research)
+- [solidml](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/solidml.md): solidity and machine learning reference zone (4 original, 128 research)
 - [S-M-A-I-R-T](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/s-m-a-i-r-t.md): Solidity Machine Augmented Intelligence Responsive Technology (3 original, 24 research)
 
 ## DeFi, stable value and trading
@@ -147,7 +147,7 @@ Value and its movement: flash loans, pegged assets, DAI, limit orders, DEX middl
 - [limitorder](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/limitorder.md): collection of limit order code for the creation of a sane stop loss tool (1 original, 15 research)
 - [spintrade](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/spintrade.md): DEX (3 original, 225 research) · related, held outside the account
 - [cryptotraderagi](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/cryptotraderagi.md): research into trading platforms and machine learning (1 original, 22 research)
-- [SHAMBA-LUV](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/shamba-luv.md): SHAMBA LUV is a digital gesture designed to spread abundance, fun, and community vibe social sharing building an emotional economy (17 original, 2 research)
+- [SHAMBA-LUV](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/shamba-luv.md): SHAMBA LUV is a digital gesture designed to spread abundance, fun, and community vibe social sharing building an emotional economy (18 original, 3 research)
 - [BANKONPYTHAI](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/bankonpythai.md): fixed-supply Qubic quantum price oracle (8 original, 15 research)
 - [thrustdrop](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/thrustdrop.md): research and development into improvements of token and airdrop contracts and interfaces (2 original, 36 research)
 
@@ -166,7 +166,7 @@ Ownership of digital things: NFT creation, royalties, marketplaces, programmable
 
 Keys are identity: wallets, account abstraction, identity management, vaults, MetaMask extensions, private networking and the cypherpunk standard.
 
-- [parsec-wallet](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/parsec-wallet.md): PARSEC cryptocurrency wallet (5 original, 56 research)
+- [parsec-wallet](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/parsec-wallet.md): PARSEC cryptocurrency wallet (6 original, 56 research)
 - [abstractionwallet](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/abstractionwallet.md): research into wallet abstraction alchemy resources general reference guide (4 original, 35 research)
 - [idmanagement](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/idmanagement.md): I am who I am because of who I am (5 original, 210 research)
 - [bankonvault](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/bankonvault.md): client to data storage facilitation (2 original, 90 research)
@@ -175,15 +175,15 @@ Keys are identity: wallets, account abstraction, identity management, vaults, Me
 - [bankonme](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/bankonme.md): bankon.me privacy, integrity and security for your personal banking information (23 original, 429 research) · related, held outside the account
 - [bankonmecoin](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/bankonmecoin.md): An exercise in cryptonote technology (1 original, 30 research) · related, held outside the account
 - [cryptocurrent](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/cryptocurrent.md): A repository to store some of the code to build the bankonmeOS Desktop as a bash shell script. (5 original, 186 research) · related, held outside the account
-- [cypherpunk2048](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/cypherpunk2048.md): standard (8 original, 1 research)
-- [cypherpunk4096](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/cypherpunk4096.md): 2^3==8 (15 original, 1 research)
+- [cypherpunk2048](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/cypherpunk2048.md): standard (9 original, 1 research)
+- [cypherpunk4096](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/cypherpunk4096.md): 2^3==8 (18 original, 1 research)
 - [poormanvpn](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/poormanvpn.md): poor mans VPN client server code (2 original, 4 research)
 
 ## Storage and the decentralized web
 
 Permanence and distribution: IPFS, decentralized front ends and storage.
 
-- [interplanetaryfilesystem](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/interplanetaryfilesystem.md): IPFS development archive (2 original, 73 research)
+- [interplanetaryfilesystem](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/interplanetaryfilesystem.md): IPFS development archive (3 original, 75 research)
 - [IPFSdapps](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/ipfsdapps.md): decentralized front end DAPP development exploration (9 original, 121 research)
 - [STORAGESTAR](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/storagestar.md): Storage Star (2 original, 1 research)
 
@@ -202,7 +202,7 @@ Token, talk and transaction: wallet-to-wallet messaging and blockchain communica
 - Logo: [blktalk](https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/blktalk.jpg)
 - Logo: [blockwhisper](https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/blockwhisper.png), branding: https://github.com/blockwhisper/blockchain.communication/blob/main/BRANDING.md
 - Screenshots: [blockwhisper](https://github.com/blockwhisper/blockchain.communication/tree/main/screenshots): Files: two wallets connected and verified; local and remote panes, received files, the log; The other wallet: what it shared, what it was asked for, what it received; its log is the protocol in order; cryptoSSH: one signature bound to one SSH host becomes eight Ed25519 keys (pmVPN keyring v1); How it works: whisper key, card, relay, peer check, every file a whisper; smart accounts (ERC-1271, ERC-6492); A stored whisper key for passkey wallets: create with a passphrase-encrypted backup, or restore
-- [chatter3](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/chatter3.md): blockchain.communication — the forum: signature-verified conversation for people and agents (2 original, 41 research)
+- [chatter3](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/chatter3.md): blockchain.communication — the forum: signature-verified conversation for people and agents (2 original, 42 research)
 - [chattchain](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/chattchain.md): blockchain.communication — the chain: messages and identity carried on chain, verified by signature (1 original, 19 research)
 - [web3comm](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/web3comm.md): Token Talk Transaction web3 communication environment (2 original, 59 research)
 - [blktalk](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/blktalk.md): blockchain communication system (1 original, 48 research)
@@ -215,8 +215,8 @@ The questions behind the work: the Pythia oracle, prediction, a grand unified th
 - [PYTHIAMYSTIC](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/pythiamystic.md): mystical guidance from PYTHIA MYSTIC oracle of Delphi (8 original, 12 research)
 - [MYSTICALPYTHIA](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/mysticalpythia.md): predictions algorithm (4 original, 0 research)
 - [GrandUnifiedTheoryOfEverything](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/grandunifiedtheoryofeverything.md): Professor Codephreak explores the fourth dimension and posits Smatter (2 original, 0 research)
-- [BRAINCHN](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/brainchn.md): BRAINCHAIN  blockchain for the exchange of mental activity idenfified as BRAIN CHN (7 original, 42 research)
-- [SaveGlaciers](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/saveglaciers.md): Water is Life (1 original, 15 research)
+- [BRAINCHN](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/brainchn.md): BRAINCHAIN  blockchain for the exchange of mental activity idenfified as BRAIN CHN (7 original, 43 research)
+- [SaveGlaciers](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/saveglaciers.md): Water is Life (2 original, 14 research)
 
 ## Optional
 

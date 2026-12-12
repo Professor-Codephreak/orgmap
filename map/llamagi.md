@@ -29,18 +29,18 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
 | [knowledge_llama_api](https://github.com/llamagi/knowledge_llama_api) | [augml/knowledge_llama_api](https://github.com/augml/knowledge_llama_api) | interact with knowledge base | 0 | Python |
-| [llama](https://github.com/llamagi/llama) | [meta-llama/llama](https://github.com/meta-llama/llama) | Inference code for Llama models | 59,624 | Python |
-| [ollama](https://github.com/llamagi/ollama) | [ollama/ollama](https://github.com/ollama/ollama) | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 181,875 | Go |
-| [ollama-js](https://github.com/llamagi/ollama-js) | [ollama/ollama-js](https://github.com/ollama/ollama-js) | Ollama JavaScript library | 4,371 | TypeScript |
-| [ollama-python](https://github.com/llamagi/ollama-python) | [ollama/ollama-python](https://github.com/ollama/ollama-python) | Ollama Python library | 10,561 | Python |
+| [llama](https://github.com/llamagi/llama) | [meta-llama/llama](https://github.com/meta-llama/llama) | Inference code for Llama models | 59,666 | Python |
+| [ollama](https://github.com/llamagi/ollama) | [ollama/ollama](https://github.com/ollama/ollama) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 189,916 | Go |
+| [ollama-js](https://github.com/llamagi/ollama-js) | [ollama/ollama-js](https://github.com/ollama/ollama-js) | Ollama JavaScript library | 4,437 | TypeScript |
+| [ollama-python](https://github.com/llamagi/ollama-python) | [ollama/ollama-python](https://github.com/ollama/ollama-python) | Ollama Python library | 10,799 | Python |
 | [ollama-ui](https://github.com/llamagi/ollama-ui) | [pythaiml/ollama-ui](https://github.com/pythaiml/ollama-ui) | Simple HTML UI for Ollama | 0 | JavaScript |
-| [llama_parse](https://github.com/llamagi/llama_parse) | [run-llama/llama_cloud_services](https://github.com/run-llama/llama_cloud_services) | Knowledge Agents and Management in the Cloud | 4,267 | TypeScript |
-| [llama-agents](https://github.com/llamagi/llama-agents) | [run-llama/llama_deploy](https://github.com/run-llama/llama_deploy) | Deploy your agentic worfklows to production | 2,068 | Python |
-| [llama_deploy](https://github.com/llamagi/llama_deploy) | [run-llama/llama_deploy](https://github.com/run-llama/llama_deploy) | Deploy your agentic worfklows to production | 2,068 | Python |
-| [llama_index](https://github.com/llamagi/llama_index) | [run-llama/llama_index](https://github.com/run-llama/llama_index) | LlamaIndex is the document processing platform for AI | 52,342 | Python |
-| [multi-agent-concierge](https://github.com/llamagi/multi-agent-concierge) | [run-llama/multi-agent-concierge](https://github.com/run-llama/multi-agent-concierge) | An example of multi-agent orchestration with llama-index | 445 | Jupyter Notebook |
-| [multi-agents-workflow](https://github.com/llamagi/multi-agents-workflow) | [run-llama/multi-agents-workflow](https://github.com/run-llama/multi-agents-workflow) | Multi-Agents using Workflows | 60 | Python |
-| [pgvectorscale](https://github.com/llamagi/pgvectorscale) | [timescale/pgvectorscale](https://github.com/timescale/pgvectorscale) | Postgres extension for vector search (DiskANN), complements pgvector for performance and scale. Postgres OSS licensed. | 3,137 | Rust |
+| [llama_parse](https://github.com/llamagi/llama_parse) | [run-llama/llama_cloud_services](https://github.com/run-llama/llama_cloud_services) 📦 | Knowledge Agents and Management in the Cloud | 4,268 | TypeScript |
+| [llama-agents](https://github.com/llamagi/llama-agents) | [run-llama/llama_deploy](https://github.com/run-llama/llama_deploy) 📦 | Deploy your agentic worfklows to production | 2,062 | Python |
+| [llama_deploy](https://github.com/llamagi/llama_deploy) | [run-llama/llama_deploy](https://github.com/run-llama/llama_deploy) 📦 | Deploy your agentic worfklows to production | 2,062 | Python |
+| [llama_index](https://github.com/llamagi/llama_index) | [run-llama/llama_index](https://github.com/run-llama/llama_index) | LlamaIndex is the document processing platform for AI | 53,230 | Python |
+| [multi-agent-concierge](https://github.com/llamagi/multi-agent-concierge) | [run-llama/multi-agent-concierge](https://github.com/run-llama/multi-agent-concierge) 📦 | An example of multi-agent orchestration with llama-index | 446 | Jupyter Notebook |
+| [multi-agents-workflow](https://github.com/llamagi/multi-agents-workflow) | [run-llama/multi-agents-workflow](https://github.com/run-llama/multi-agents-workflow) 📦 | Multi-Agents using Workflows | 59 | Python |
+| [pgvectorscale](https://github.com/llamagi/pgvectorscale) | [timescale/pgvectorscale](https://github.com/timescale/pgvectorscale) | Postgres extension for vector search (DiskANN), complements pgvector for performance and scale. Postgres OSS licensed. | 3,181 | Rust |
 
 ---
 

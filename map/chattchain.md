@@ -26,9 +26,9 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [ar-io-deploy](https://github.com/chattchain/ar-io-deploy) | [ar-io/ar-io-deploy](https://github.com/ar-io/ar-io-deploy) | Deploy any folder to Arweave and point an ArNS name at it. Permanent hosting, one command. CLI + GitHub Action. | 2 | TypeScript |
+| [ar-io-deploy](https://github.com/chattchain/ar-io-deploy) | [ar-io/ar-io-deploy](https://github.com/ar-io/ar-io-deploy) | Deploy any folder to Arweave and point an ArNS name at it. Permanent hosting, one command. CLI + GitHub Action. | 6 | TypeScript |
 | [ethr-did-registry](https://github.com/chattchain/ethr-did-registry) | [bankonvault/ethr-did-registry](https://github.com/bankonvault/ethr-did-registry) | Ethereum registry for ERC-1056 ethr did methods | 0 | TypeScript |
-| [motoko](https://github.com/chattchain/motoko) | [caffeinelabs/motoko](https://github.com/caffeinelabs/motoko) | Simple high-level language for writing Internet Computer canisters | 590 | OCaml |
+| [motoko](https://github.com/chattchain/motoko) | [caffeinelabs/motoko](https://github.com/caffeinelabs/motoko) | Simple high-level language for writing Internet Computer canisters | 594 | OCaml |
 | [motoko-core](https://github.com/chattchain/motoko-core) | [caffeinelabs/motoko-core](https://github.com/caffeinelabs/motoko-core) | The standard library for Motoko. | 17 | Motoko |
 | [chatter3](https://github.com/chattchain/chatter3) | [chatter3/chatter3](https://github.com/chatter3/chatter3) | chatter3 xmtp-web UIUX | 0 | JavaScript |
 | [conversation-contract](https://github.com/chattchain/conversation-contract) | [chatter3/conversation-contract](https://github.com/chatter3/conversation-contract) | Conversation is a contract for sending messages to an inbox.   Each inbox  * is identified by a conversationId.  The conversationId is a hash of the internal id  * known to participants in a group chat.  The internal id… | 0 | Solidity |
@@ -38,8 +38,8 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [recibo](https://github.com/chattchain/recibo) | [circlefin/recibo](https://github.com/circlefin/recibo) | Recibo: encrypted memos for ERC-20 transactions. | 15 | Python |
 | [dappchainkit](https://github.com/chattchain/dappchainkit) | [DAONOW/dappchainkit](https://github.com/DAONOW/dappchainkit) | react components and TypeScript utilities to help you build top-tier onchain dapplications | 0 | TypeScript |
 | [DeltaVerse](https://github.com/chattchain/DeltaVerse) | [deltav-deltaverse/DeltaVerse](https://github.com/deltav-deltaverse/DeltaVerse) | True DELTA VERSE — Self-Verifying NFTs with Three Layers of Truth | 1 | Solidity |
-| [Markdown-Cheatsheet](https://github.com/chattchain/Markdown-Cheatsheet) | [lifeparticle/Markdown-Cheatsheet](https://github.com/lifeparticle/Markdown-Cheatsheet) | 🔖  The Ultimate Markdown Cheatsheet | 840 | Mermaid |
-| [scaffold-eth-2](https://github.com/chattchain/scaffold-eth-2) | [scaffold-eth/scaffold-eth-2](https://github.com/scaffold-eth/scaffold-eth-2) | Open source forkable Ethereum dev stack | 2,052 | TypeScript |
+| [Markdown-Cheatsheet](https://github.com/chattchain/Markdown-Cheatsheet) | [lifeparticle/Markdown-Cheatsheet](https://github.com/lifeparticle/Markdown-Cheatsheet) | 🔖  The Ultimate Markdown Cheatsheet | 848 | Mermaid |
+| [scaffold-eth-2](https://github.com/chattchain/scaffold-eth-2) | [scaffold-eth/scaffold-eth-2](https://github.com/scaffold-eth/scaffold-eth-2) | Open source forkable Ethereum dev stack | 2,070 | TypeScript |
 | [gnu-social](https://github.com/chattchain/gnu-social) | [sekure/gnu-social](https://github.com/sekure/gnu-social) | GNU social is social communication software for both public and private communications. | 0 | PHP |
 | [xmtp-js-content-types](https://github.com/chattchain/xmtp-js-content-types) | [xmtp/xmtp-js-content-types](https://github.com/xmtp/xmtp-js-content-types) 📦 | javascript content types for communication | 8 | TypeScript |
 | [xmtp-message-history-server](https://github.com/chattchain/xmtp-message-history-server) | [xmtp/xmtp-message-history-server](https://github.com/xmtp/xmtp-message-history-server) | Example XMTP Message History Server.  Can be used directly or as a reference to create your own. | 5 | Rust |

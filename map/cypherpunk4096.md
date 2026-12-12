@@ -8,15 +8,15 @@
 
 **Domain:** [Wallets, identity and sovereignty](../ARCHIVE.md#custody) · **Website:** <https://bankon.pythai.net>
 
-**16** repos · **15** original works · **1** research forks · 0 private 🔒
+**19** repos · **18** original works · **1** research forks · 2 private 🔒
 
 ## Concept
 
-- **Original work is written in:** JavaScript (2), HTML (1), Python (1), Shell (1), Solidity (1), TypeScript (1)
+- **Original work is written in:** HTML (2), JavaScript (2), Python (1), Shell (1), Solidity (1), TypeScript (1)
 - **Topics:** `bitcoin`, `bitcoin-core`, `coinpunk`, `cypherpunk4096`, `installer`, `self-hosted`, `wallet`
 - **Research studies the work of:** [bitcoin](https://github.com/bitcoin) (1)
 
-## Original works (15)
+## Original works (18)
 
 - **[BANKONBTCWaaS](https://github.com/cypherpunk4096/BANKONBTCWaaS)** · [Python](https://github.com/orgs/cypherpunk4096/repositories?language=python) · ★ 1 · [code](https://github.com/cypherpunk4096/BANKONBTCWaaS/tree/main)
   BANKON BTC WaaS — diagnostics build, pending cypherpunk audit completion
@@ -28,6 +28,8 @@
 - **[coinpunkwallet](https://github.com/cypherpunk4096/coinpunkwallet)** · [Shell](https://github.com/orgs/cypherpunk4096/repositories?language=shell) · MIT · [code](https://github.com/cypherpunk4096/coinpunkwallet/tree/main)
   Self-hosted bitcoin wallet, installed by a script you can read. The 2014 Coinpunk procedure, made to run again.
   `bitcoin` `bitcoin-core` `installer` `self-hosted` `wallet` `coinpunk` `cypherpunk4096`
+- **[dmnemonic](https://github.com/cypherpunk4096/dmnemonic)** · [HTML](https://github.com/orgs/cypherpunk4096/repositories?language=html) · [code](https://github.com/cypherpunk4096/dmnemonic/tree/main)
+  Algorand keys in two tongues: the standard dmnemonic and the demonic grimoire. Coven (Shamir) sharding and Falcon-1024 post-quantum master phrases.
 - **[emotonomics](https://github.com/cypherpunk4096/emotonomics)** · MIT · [code](https://github.com/cypherpunk4096/emotonomics/tree/main)
   EMOTONOMICS — the field paper: attention as the source of value, emotion as its price signal, distribution by protocol. cypherpunk4096 standard.
 - **[engine](https://github.com/cypherpunk4096/engine)** · MIT · [code](https://github.com/cypherpunk4096/engine/tree/main)
@@ -48,6 +50,8 @@
   cypherpunk4096 — the standard (2¹²). Stands on cypherpunk2048; strict superset. Determinism · zero deps · green-checkmark verification · precision · quantum compliance.
 - **[wei](https://github.com/cypherpunk4096/wei)** · MIT · [code](https://github.com/cypherpunk4096/wei/tree/main)
   THE WEI OF LUV — the arithmetic paper: born at ten wei, the price at full 18-decimal precision, the uint112 seed, the atomic ladder of on-chain money. cypherpunk4096 standard.
+- **[login333](https://github.com/cypherpunk4096/login333)** 🔒 login333 — cypherpunk4096 wallet login and green-checkmark minter, and bankonOS.greeter (graphical… · `github.com/cypherpunk4096/login333`
+- **[login333-standalone](https://github.com/cypherpunk4096/login333-standalone)** 🔒 login333 standalone: minimal web3 login, chains are data, signature schemes are families · `github.com/cypherpunk4096/login333-standalone`
 
 ## Research forks (1)
 
@@ -55,7 +59,7 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [bitcoin](https://github.com/cypherpunk4096/bitcoin) | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree | 90,269 | C++ |
+| [bitcoin](https://github.com/cypherpunk4096/bitcoin) | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree | 92,365 | C++ |
 
 ---
 

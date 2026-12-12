@@ -38,11 +38,11 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [libxmtp](https://github.com/blktalk/libxmtp) | [chatter3/libxmtp](https://github.com/chatter3/libxmtp) | LibXMTP is a shared library encapsulating the core functionality of the XMTP messaging protocol, such as cryptography, networking, and language bindings. | 0 | Rust |
 | [relay](https://github.com/blktalk/relay) | [chatter3/relay](https://github.com/chatter3/relay) | This repository contains the minimal relay server for WalletConnect v2.0 | 0 | TypeScript |
 | [xmtp-web](https://github.com/blktalk/xmtp-web) | [chatter3/xmtp-web](https://github.com/chatter3/xmtp-web) | XMTP web SDKs and examples, including a React SDK and quickstart example app | 0 | TypeScript |
-| [secrets](https://github.com/blktalk/secrets) | [Commonfare-net/secrets](https://github.com/Commonfare-net/secrets) | Simple Secret Sharing Service for social and decentralised management of passwords | 36 | Clojure |
+| [secrets](https://github.com/blktalk/secrets) | [Commonfare-net/secrets](https://github.com/Commonfare-net/secrets) | Simple Secret Sharing Service for social and decentralised management of passwords | 37 | Clojure |
 | [consensus-factory](https://github.com/blktalk/consensus-factory) | [consensus-shipyard/consensus-factory](https://github.com/consensus-shipyard/consensus-factory) 📦 | shipyard consensus-factory | 0 | TypeScript |
 | [icpdocs](https://github.com/blktalk/icpdocs) | [consensus-shipyard/docs](https://github.com/consensus-shipyard/docs) | IPC Documentation Gitbook | 2 | — |
 | [fendermint](https://github.com/blktalk/fendermint) | [consensus-shipyard/fendermint](https://github.com/consensus-shipyard/fendermint) 📦 | IPC implementation atop CometBFT | 17 | Rust |
-| [ipc](https://github.com/blktalk/ipc) | [consensus-shipyard/ipc](https://github.com/consensus-shipyard/ipc) | 🌳 Spawn multi-level trees of customized, scalable, EVM-compatible networks with IPC. L2++ powered by FVM, Wasm, libp2p, IPFS/IPLD, and CometBFT. | 51 | Rust |
+| [ipc](https://github.com/blktalk/ipc) | [consensus-shipyard/ipc](https://github.com/consensus-shipyard/ipc) | 🌳 Spawn multi-level trees of customized, scalable, EVM-compatible networks with IPC. L2++ powered by FVM, Wasm, libp2p, IPFS/IPLD, and CometBFT. | 53 | Rust |
 | [ipc-atomic-execution](https://github.com/blktalk/ipc-atomic-execution) | [consensus-shipyard/ipc-atomic-execution](https://github.com/consensus-shipyard/ipc-atomic-execution) 📦 | This is the repo for atomic execution in IPC | 0 | Rust |
 | [ipc-bridge](https://github.com/blktalk/ipc-bridge) | [consensus-shipyard/ipc-bridge](https://github.com/consensus-shipyard/ipc-bridge) | ipc bridge UI | 1 | TypeScript |
 | [spacenet](https://github.com/blktalk/spacenet) | [consensus-shipyard/spacenet](https://github.com/consensus-shipyard/spacenet) 📦 | Testnet for new generation of Filecoin and Interplanetary Consensus (IPC) | 15 | CSS |
@@ -56,11 +56,11 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [broh5](https://github.com/blktalk/broh5) | [nghia-vo/broh5](https://github.com/nghia-vo/broh5) | Browser-based GUI HDF Viewer https://broh5.readthedocs.io | 5 | Python |
 | [snark-artifacts](https://github.com/blktalk/snark-artifacts) | [privacy-ethereum/snark-artifacts](https://github.com/privacy-ethereum/snark-artifacts) 📦 | A streamlined mechanism for distributing SNARK artifacts. | 5 | TypeScript |
 | [zkevm-docs](https://github.com/blktalk/zkevm-docs) | [privacy-ethereum/zkevm-docs](https://github.com/privacy-ethereum/zkevm-docs) 📦 | AppliedZKP's zkEVM Documentation | 26 | Shell |
-| [zkey-manager](https://github.com/blktalk/zkey-manager) | [privacy-ethereum/zkey-manager](https://github.com/privacy-ethereum/zkey-manager) 📦 | simplifies the process of zkey file management for circuits written in circom | 18 | TypeScript |
+| [zkey-manager](https://github.com/blktalk/zkey-manager) | [privacy-ethereum/zkey-manager](https://github.com/privacy-ethereum/zkey-manager) 📦 | simplifies the process of zkey file management for circuits written in circom | 17 | TypeScript |
 | [zkp-app-boilerplate](https://github.com/blktalk/zkp-app-boilerplate) | [privacy-ethereum/zkp-app-boilerplate](https://github.com/privacy-ethereum/zkp-app-boilerplate) 📦 | Build your zkp app with typescript, hardhat, circom, and snarkjs! | 224 | TypeScript |
 | [uns](https://github.com/blktalk/uns) | [smqik/uns](https://github.com/smqik/uns) | UNS (Unstoppable Naming Service) | 0 | JavaScript |
 | [cryptolot](https://github.com/blktalk/cryptolot) | [SuperHack2024/app](https://github.com/SuperHack2024/app) | crypto lottery creation UI | 1 | TypeScript |
-| [web3auth-web](https://github.com/blktalk/web3auth-web) | [Web3Auth/web3auth-web](https://github.com/Web3Auth/web3auth-web) | Simple infrastructure that enables Web3 wallets and applications to provide seamless user logins for both mainstream and Web3.0 users. | 492 | TypeScript |
+| [web3auth-web](https://github.com/blktalk/web3auth-web) | [Web3Auth/web3auth-web](https://github.com/Web3Auth/web3auth-web) | Simple infrastructure that enables Web3 wallets and applications to provide seamless user logins for both mainstream and Web3.0 users. | 493 | TypeScript |
 | [calleth.me](https://github.com/blktalk/calleth.me) | [web3comm/calleth.me](https://github.com/web3comm/calleth.me) | Communication platform for Ethereum community | 0 | — |
 | [ethmail.cc](https://github.com/blktalk/ethmail.cc) | [web3comm/ethmail.cc](https://github.com/web3comm/ethmail.cc) | ETHMail.cc | 0 | — |
 | [ghostshare-frontend-beta](https://github.com/blktalk/ghostshare-frontend-beta) | [web3comm/ghostshare-frontend-beta](https://github.com/web3comm/ghostshare-frontend-beta) | File sharing service that is serious about privacy | 0 | JavaScript |
@@ -73,8 +73,8 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [web3.storage-lit-sdk](https://github.com/blktalk/web3.storage-lit-sdk) | [web3comm/web3.storage-lit-sdk](https://github.com/web3comm/web3.storage-lit-sdk) | access control for decentralized storage | 1 | TypeScript |
 | [xmtp-inbox-web](https://github.com/blktalk/xmtp-inbox-web) | [web3comm/xmtp-inbox-web](https://github.com/web3comm/xmtp-inbox-web) | XMTP Inbox web chat app | 0 | TypeScript |
 | [xmtp-js](https://github.com/blktalk/xmtp-js) | [web3comm/xmtp-js](https://github.com/web3comm/xmtp-js) | XMTP client SDK for JavaScript applications. | 0 | TypeScript |
-| [zk-kit](https://github.com/blktalk/zk-kit) | [zk-kit/zk-kit](https://github.com/zk-kit/zk-kit) | A monorepo of reusable libraries for zero-knowledge technologies. | 384 | TypeScript |
-| [zk-kit.solidity](https://github.com/blktalk/zk-kit.solidity) | [zk-kit/zk-kit.solidity](https://github.com/zk-kit/zk-kit.solidity) | A monorepo of reusable contracts for zero-knowledge technologies. | 24 | Solidity |
+| [zk-kit](https://github.com/blktalk/zk-kit) | [zk-kit/zk-kit](https://github.com/zk-kit/zk-kit) | A monorepo of reusable libraries for zero-knowledge technologies. | 388 | TypeScript |
+| [zk-kit.solidity](https://github.com/blktalk/zk-kit.solidity) | [zk-kit/zk-kit.solidity](https://github.com/zk-kit/zk-kit.solidity) | A monorepo of reusable contracts for zero-knowledge technologies. | 26 | TypeScript |
 
 ---
 

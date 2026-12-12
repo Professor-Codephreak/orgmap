@@ -33,16 +33,16 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [ethers.js](https://github.com/gnugui/ethers.js) | [ethers-io/ethers.js](https://github.com/ethers-io/ethers.js) | Complete Ethereum library and wallet implementation in JavaScript. | 8,711 | TypeScript |
-| [three.js](https://github.com/gnugui/three.js) | [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library. | 116,037 | JavaScript |
-| [rainbowkit](https://github.com/gnugui/rainbowkit) | [rainbow-me/rainbowkit](https://github.com/rainbow-me/rainbowkit) | The best way to connect a wallet 🌈 🧰 | 2,834 | MDX |
-| [tauri](https://github.com/gnugui/tauri) | [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | 111,464 | Rust |
+| [ethers.js](https://github.com/gnugui/ethers.js) | [ethers-io/ethers.js](https://github.com/ethers-io/ethers.js) | Complete Ethereum library and wallet implementation in JavaScript. | 8,727 | TypeScript |
+| [three.js](https://github.com/gnugui/three.js) | [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library. | 120,918 | JavaScript |
+| [rainbowkit](https://github.com/gnugui/rainbowkit) | [rainbow-me/rainbowkit](https://github.com/rainbow-me/rainbowkit) | The best way to connect a wallet 🌈 🧰 | 2,836 | MDX |
+| [tauri](https://github.com/gnugui/tauri) | [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | 113,559 | Rust |
 | [nicegui-highcharts](https://github.com/gnugui/nicegui-highcharts) | [UIUXt/nicegui-highcharts](https://github.com/UIUXt/nicegui-highcharts) | extension for NiceGUI, an easy-to-use, Python-based UI framework. It provides a highchart element based on Highcharts, the popular JavaScript charting library. | 0 | Python |
-| [web3.js](https://github.com/gnugui/web3.js) | [web3/web3.js](https://github.com/web3/web3.js) 📦 | Collection of comprehensive TypeScript libraries for Interaction with the Ethereum JSON RPC API and utility functions. | 19,913 | TypeScript |
+| [web3.js](https://github.com/gnugui/web3.js) | [web3/web3.js](https://github.com/web3/web3.js) 📦 | Collection of comprehensive TypeScript libraries for Interaction with the Ethereum JSON RPC API and utility functions. | 19,885 | TypeScript |
 | [tauri-theme](https://github.com/gnugui/tauri-theme) | [Web3dGuy/tauri-theme](https://github.com/Web3dGuy/tauri-theme) | 36 tauri UI themes by web3dguy | 1 | TypeScript |
 | [tauri-workflow-template](https://github.com/gnugui/tauri-workflow-template) | [Web3dGuy/tauri-workflow-template](https://github.com/Web3dGuy/tauri-workflow-template) | Ultimate Tauri v2 workflow enhancing template! | 1 | SCSS |
-| [wagmi](https://github.com/gnugui/wagmi) | [wevm/wagmi](https://github.com/wevm/wagmi) | Reactive primitives for Ethereum apps | 6,752 | TypeScript |
-| [nicegui](https://github.com/gnugui/nicegui) | [zauberzeug/nicegui](https://github.com/zauberzeug/nicegui) | Create web-based user interfaces with Python. The nice way. | 16,245 | Python |
+| [wagmi](https://github.com/gnugui/wagmi) | [wevm/wagmi](https://github.com/wevm/wagmi) | Reactive primitives for Ethereum apps | 6,774 | TypeScript |
+| [nicegui](https://github.com/gnugui/nicegui) | [zauberzeug/nicegui](https://github.com/zauberzeug/nicegui) | Create web-based user interfaces with Python. The nice way. | 16,402 | Python |
 
 ---
 

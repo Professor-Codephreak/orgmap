@@ -30,12 +30,12 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [groq-api-cookbook](https://github.com/easyGLM/groq-api-cookbook) | [groq/groq-api-cookbook](https://github.com/groq/groq-api-cookbook) | groq-api-cookbook | 1,429 | Jupyter Notebook |
-| [groq-python](https://github.com/easyGLM/groq-python) | [groq/groq-python](https://github.com/groq/groq-python) | The official Python Library for the Groq API | 621 | Python |
-| [ollama](https://github.com/easyGLM/ollama) | [ollama/ollama](https://github.com/ollama/ollama) | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 181,875 | Go |
-| [chatgpt-retrieval-plugin](https://github.com/easyGLM/chatgpt-retrieval-plugin) | [openai/chatgpt-retrieval-plugin](https://github.com/openai/chatgpt-retrieval-plugin) | The ChatGPT Retrieval Plugin lets you easily find personal or work documents by asking questions in natural language. | 21,252 | Python |
-| [llama-agents](https://github.com/easyGLM/llama-agents) | [run-llama/llama_deploy](https://github.com/run-llama/llama_deploy) | Deploy your agentic worfklows to production | 2,068 | Python |
-| [llama_index](https://github.com/easyGLM/llama_index) | [run-llama/llama_index](https://github.com/run-llama/llama_index) | LlamaIndex is the document processing platform for AI | 52,342 | Python |
+| [groq-api-cookbook](https://github.com/easyGLM/groq-api-cookbook) | [groq/groq-api-cookbook](https://github.com/groq/groq-api-cookbook) | groq-api-cookbook | 1,436 | Jupyter Notebook |
+| [groq-python](https://github.com/easyGLM/groq-python) | [groq/groq-python](https://github.com/groq/groq-python) | The official Python Library for the Groq API | 622 | Python |
+| [ollama](https://github.com/easyGLM/ollama) | [ollama/ollama](https://github.com/ollama/ollama) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 189,916 | Go |
+| [chatgpt-retrieval-plugin](https://github.com/easyGLM/chatgpt-retrieval-plugin) | [openai/chatgpt-retrieval-plugin](https://github.com/openai/chatgpt-retrieval-plugin) 📦 | The ChatGPT Retrieval Plugin lets you easily find personal or work documents by asking questions in natural language. | 21,290 | Python |
+| [llama-agents](https://github.com/easyGLM/llama-agents) | [run-llama/llama_deploy](https://github.com/run-llama/llama_deploy) 📦 | Deploy your agentic worfklows to production | 2,062 | Python |
+| [llama_index](https://github.com/easyGLM/llama_index) | [run-llama/llama_index](https://github.com/run-llama/llama_index) | LlamaIndex is the document processing platform for AI | 53,230 | Python |
 
 ---
 

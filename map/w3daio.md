@@ -29,7 +29,7 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [scaffold-eth-2](https://github.com/w3DAIO/scaffold-eth-2) | [scaffold-eth/scaffold-eth-2](https://github.com/scaffold-eth/scaffold-eth-2) | Open source forkable Ethereum dev stack | 2,052 | TypeScript |
+| [scaffold-eth-2](https://github.com/w3DAIO/scaffold-eth-2) | [scaffold-eth/scaffold-eth-2](https://github.com/scaffold-eth/scaffold-eth-2) | Open source forkable Ethereum dev stack | 2,070 | TypeScript |
 
 ---
 

@@ -41,14 +41,14 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [mcp-servers](https://github.com/AION-NET/mcp-servers) | [augml/mcp-servers](https://github.com/augml/mcp-servers) | Model Context Protocol Servers | 0 | JavaScript |
 | [mcp-typescript-sdk](https://github.com/AION-NET/mcp-typescript-sdk) | [augml/mcp-typescript-sdk](https://github.com/augml/mcp-typescript-sdk) | The official Typescript SDK for Model Context Protocol servers and clients | 1 | TypeScript |
 | [opencode](https://github.com/AION-NET/opencode) | [augml/opencode](https://github.com/augml/opencode) | The open source coding agent for augmented machine learning | 1 | TypeScript |
-| [cline](https://github.com/AION-NET/cline) | [cline/cline](https://github.com/cline/cline) | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. | 69,506 | TypeScript |
-| [SEAL](https://github.com/AION-NET/SEAL) | [Continual-Intelligence/SEAL](https://github.com/Continual-Intelligence/SEAL) | Self-Adapting Language Models | 1,863 | Python |
-| [continue](https://github.com/AION-NET/continue) | [continuedev/continue](https://github.com/continuedev/continue) | open-source coding agent | 36,052 | TypeScript |
-| [gemini-cli](https://github.com/AION-NET/gemini-cli) | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | An open-source AI agent that brings the power of Gemini directly into your terminal. | 107,180 | TypeScript |
-| [adk-python](https://github.com/AION-NET/adk-python) | [google/adk-python](https://github.com/google/adk-python) | An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | 21,671 | Python |
-| [gcloud-build-samples](https://github.com/AION-NET/gcloud-build-samples) | [GoogleCloudPlatform/cloud-build-samples](https://github.com/GoogleCloudPlatform/cloud-build-samples) | Code snippets used in Cloud Build documentation | 205 | Java |
+| [cline](https://github.com/AION-NET/cline) | [cline/cline](https://github.com/cline/cline) | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. | 72,191 | TypeScript |
+| [SEAL](https://github.com/AION-NET/SEAL) | [Continual-Intelligence/SEAL](https://github.com/Continual-Intelligence/SEAL) | Self-Adapting Language Models | 1,901 | Python |
+| [continue](https://github.com/AION-NET/continue) | [continuedev/continue](https://github.com/continuedev/continue) | open-source coding agent | 36,656 | TypeScript |
+| [gemini-cli](https://github.com/AION-NET/gemini-cli) | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | An open-source AI agent that brings the power of Gemini directly into your terminal. | 109,914 | TypeScript |
+| [adk-python](https://github.com/AION-NET/adk-python) | [google/adk-python](https://github.com/google/adk-python) | An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | 22,626 | Python |
+| [gcloud-build-samples](https://github.com/AION-NET/gcloud-build-samples) | [GoogleCloudPlatform/cloud-build-samples](https://github.com/GoogleCloudPlatform/cloud-build-samples) | Code snippets used in Cloud Build documentation | 204 | Java |
 | [alpine-chroot-install](https://github.com/AION-NET/alpine-chroot-install) | [LAIR3/alpine-chroot-install](https://github.com/LAIR3/alpine-chroot-install) | Install Alpine Linux in chroot with a breeze. Build ARM on Travis CI or any other x86_64 CI. | 0 | Shell |
-| [md-scrape](https://github.com/AION-NET/md-scrape) | [Web3dGuy/md-scrape](https://github.com/Web3dGuy/md-scrape) | Download Entire websites or web documentation to a markdown library. Compatable with obsidian or others. | 13 | Python |
+| [md-scrape](https://github.com/AION-NET/md-scrape) | [Web3dGuy/md-scrape](https://github.com/Web3dGuy/md-scrape) | Download Entire websites or web documentation to a markdown library. Compatable with obsidian or others. | 15 | Python |
 
 ---
 

@@ -12,10 +12,11 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 > Models that run where the user is: local and miniature language models, training, and machine-learning reference code.
 
-**16** organizations · **56** original works · **736** research forks
+**16** organizations · **68** original works · **736** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
+| <img src="https://github.com/minaiml.png?size=400" width="20" alt=""> [minaiml](map/minaiml.md) | min ai ml   language models in miniature | 14 | 78 | [webmindml](https://github.com/webmindml), [google-ai-edge](https://github.com/google-ai-edge), [huggingface](https://github.com/huggingface) |
 | <img src="https://github.com/AIMLdr.png?size=400" width="20" alt=""> [AIMLdr](map/aimldr.md) | machine learning healthcare consultation | 11 | 3 | [GLambard](https://github.com/GLambard), [streamlit](https://github.com/streamlit), [Web3dGuy](https://github.com/Web3dGuy) |
 | <img src="https://github.com/browseML.png?size=400" width="20" alt=""> [browseML](map/browseml.md) | bankML in the browser: 1-bit and ternary inference on the visitor's own machine, with WebAssembly SIMD and WebGPU kernels held bit for bit to bankML, in-browser search, personas and voices | 8 | 0 | — |
 | <img src="https://github.com/openmindx.png?size=400" width="20" alt=""> [openmindx](map/openmindx.md) | open source machine learning source code | 8 | 46 | [AUTOMINDx](https://github.com/AUTOMINDx), [obsidianmd](https://github.com/obsidianmd), [Jaimla](https://github.com/Jaimla) |
@@ -25,7 +26,6 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 | <img src="https://github.com/augml.png?size=400" width="20" alt=""> [augml](map/augml.md) | augmentation machine learning | 3 | 135 | [GoogleCloudPlatform](https://github.com/GoogleCloudPlatform), [Lilypad-Tech](https://github.com/Lilypad-Tech), [unclecode](https://github.com/unclecode) |
 | <img src="https://github.com/pythaiml.png?size=400" width="20" alt=""> [pythaiml](map/pythaiml.md) | Sovereign intelligence for the open chain — Python Augmented Intelligence Machine Learning · pythai.net | 3 | 41 | [DeltaVML](https://github.com/DeltaVML), [Jaimla](https://github.com/Jaimla), [aindilis](https://github.com/aindilis) |
 | <img src="https://github.com/llamagi.png?size=400" width="20" alt=""> [llamagi](map/llamagi.md) | local language model augmented generative intelligence | 2 | 13 | [run-llama](https://github.com/run-llama), [ollama](https://github.com/ollama), [augml](https://github.com/augml) |
-| <img src="https://github.com/minaiml.png?size=400" width="20" alt=""> [minaiml](map/minaiml.md) | min ai ml   language models in miniature | 2 | 78 | [webmindml](https://github.com/webmindml), [google-ai-edge](https://github.com/google-ai-edge), [huggingface](https://github.com/huggingface) |
 | <img src="https://github.com/BROBOTBRAI.png?size=400" width="20" alt=""> [BROBOTBRAI](map/brobotbrai.md) | BROBOT BRAI cryptocurrency adoption AI tool | 1 | 2 | [BRUHAI](https://github.com/BRUHAI) |
 | <img src="https://github.com/BRUHAI.png?size=400" width="20" alt=""> [BRUHAI](map/bruhai.md) | collection of machine learning augmented intelligence source code for research and development | 1 | 3 | [exitatmosphere](https://github.com/exitatmosphere), [neonlabsorg](https://github.com/neonlabsorg), [otter-sec](https://github.com/otter-sec) |
 | <img src="https://github.com/Jaimla.png?size=400" width="20" alt=""> [Jaimla](map/jaimla.md) _(related)_ | I am the machine learning agent | 1 | 22 | [DeltaVML](https://github.com/DeltaVML), [lablab-ai](https://github.com/lablab-ai), [AUTOMINDx](https://github.com/AUTOMINDx) |
@@ -52,24 +52,24 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 > From aGLM to mindX: autonomous general learning machines, retrieval augmented generation, agent orchestration and the agent marketplace.
 
-**19** organizations · **177** original works · **465** research forks
+**19** organizations · **196** original works · **472** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
-| <img src="https://github.com/AgenticPlace.png?size=400" width="20" alt=""> [AgenticPlace](map/agenticplace.md) | distributed THOT transference | 63 | 17 | [a2aproject](https://github.com/a2aproject), [abaracadabra](https://github.com/abaracadabra), [aiming-lab](https://github.com/aiming-lab) |
-| <img src="https://github.com/cryptoAGI.png?size=400" width="20" alt=""> [cryptoAGI](map/cryptoagi.md) | cryptoAGI | 46 | 10 | [marketcalls](https://github.com/marketcalls), [Web3dGuy](https://github.com/Web3dGuy), [openpgpjs](https://github.com/openpgpjs) |
-| <img src="https://github.com/GATERAGE.png?size=400" width="20" alt=""> [GATERAGE](map/gaterage.md) | Retrieval Augmented Generative Engine | 15 | 60 | [vectara](https://github.com/vectara), [augml](https://github.com/augml), [DeltaVML](https://github.com/DeltaVML) |
+| <img src="https://github.com/AgenticPlace.png?size=400" width="20" alt=""> [AgenticPlace](map/agenticplace.md) | distributed THOT transference | 66 | 17 | [a2aproject](https://github.com/a2aproject), [abaracadabra](https://github.com/abaracadabra), [aiming-lab](https://github.com/aiming-lab) |
+| <img src="https://github.com/cryptoAGI.png?size=400" width="20" alt=""> [cryptoAGI](map/cryptoagi.md) | cryptoAGI | 59 | 11 | [marketcalls](https://github.com/marketcalls), [Web3dGuy](https://github.com/Web3dGuy), [NVIDIA](https://github.com/NVIDIA) |
+| <img src="https://github.com/GATERAGE.png?size=400" width="20" alt=""> [GATERAGE](map/gaterage.md) | Retrieval Augmented Generative Engine | 18 | 59 | [augml](https://github.com/augml), [DeltaVML](https://github.com/DeltaVML), [UIUXt](https://github.com/UIUXt) |
 | <img src="https://github.com/AION-NET.png?size=400" width="20" alt=""> [AION-NET](map/aion-net.md) | aion-net | 7 | 13 | [augml](https://github.com/augml), [cline](https://github.com/cline), [Continual-Intelligence](https://github.com/Continual-Intelligence) |
 | <img src="https://github.com/mastermindML.png?size=400" width="20" alt=""> [mastermindML](map/mastermindml.md) | mastermind agency controller | 7 | 17 | [obsidianmd](https://github.com/obsidianmd), [run-llama](https://github.com/run-llama), [abetlen](https://github.com/abetlen) |
 | <img src="https://github.com/autoGLM.png?size=400" width="20" alt=""> [autoGLM](map/autoglm.md) | Autonomous General Learning Machine | 5 | 44 | [pythaiml](https://github.com/pythaiml), [GATERAGE](https://github.com/GATERAGE), [mastermindML](https://github.com/mastermindML) |
 | <img src="https://github.com/easyAGI.png?size=400" width="20" alt=""> [easyAGI](map/easyagi.md) | easy Augmented Generative Intelligence | 5 | 5 | [autoGLM](https://github.com/autoGLM), [llamagi](https://github.com/llamagi), [mastermindML](https://github.com/mastermindML) |
-| <img src="https://github.com/abaracadabra.png?size=400" width="20" alt=""> [abaracadabra](map/abaracadabra.md) | utterance as expression of will | 4 | 7 | [Crossmint](https://github.com/Crossmint), [openmindx](https://github.com/openmindx), [Coral-Protocol](https://github.com/Coral-Protocol) |
+| <img src="https://github.com/abaracadabra.png?size=400" width="20" alt=""> [abaracadabra](map/abaracadabra.md) | utterance as expression of will | 4 | 8 | [Crossmint](https://github.com/Crossmint), [openmindx](https://github.com/openmindx), [Coral-Protocol](https://github.com/Coral-Protocol) |
 | <img src="https://github.com/modusAGI.png?size=400" width="20" alt=""> [modusAGI](map/modusagi.md) | modular AGI | 4 | 0 | — |
-| <img src="https://github.com/cyberpunk2051.png?size=400" width="20" alt=""> [cyberpunk2051](map/cyberpunk2051.md) | collection of ollama software and blockchain software for an abundant future of collective prosperity | 3 | 13 | [kapa-ai](https://github.com/kapa-ai), [0xPolygon](https://github.com/0xPolygon), [algorand-devrel](https://github.com/algorand-devrel) |
+| <img src="https://github.com/cyberpunk2051.png?size=400" width="20" alt=""> [cyberpunk2051](map/cyberpunk2051.md) | collection of ollama software and blockchain software for an abundant future of collective prosperity | 3 | 13 | [kapa-ai](https://github.com/kapa-ai), [0xPolygon](https://github.com/0xPolygon), [algorandfoundation](https://github.com/algorandfoundation) |
 | <img src="https://github.com/polyglotAGI.png?size=400" width="20" alt=""> [polyglotAGI](map/polyglotagi.md) | multi-model multi-modal machine generative augmented intelligence | 3 | 0 | — |
 | <img src="https://github.com/xtends.png?size=400" width="20" alt=""> [xtends](map/xtends.md) | Professor Codephreak extensions for local language models | 3 | 109 | [compiz-reloaded](https://github.com/compiz-reloaded), [gpt4plugins](https://github.com/gpt4plugins), [Faicey](https://github.com/Faicey) |
 | <img src="https://github.com/AIONMCP.png?size=400" width="20" alt=""> [AIONMCP](map/aionmcp.md) | AION Model Context Protocol summary and links | 2 | 27 | [modelcontextprotocol](https://github.com/modelcontextprotocol), [bhancockio](https://github.com/bhancockio), [jennyzzt](https://github.com/jennyzzt) |
-| <img src="https://github.com/aiterm.png?size=400" width="20" alt=""> [aiterm](map/aiterm.md) | augmented intelligence terminal | 2 | 34 | [sekure](https://github.com/sekure), [0015](https://github.com/0015), [Aider-AI](https://github.com/Aider-AI) |
+| <img src="https://github.com/aiterm.png?size=400" width="20" alt=""> [aiterm](map/aiterm.md) | augmented intelligence terminal | 2 | 40 | [sekure](https://github.com/sekure), [termux](https://github.com/termux), [0015](https://github.com/0015) |
 | <img src="https://github.com/easyGLM.png?size=400" width="20" alt=""> [easyGLM](map/easyglm.md) | easy General Learning Model | 2 | 6 | [groq](https://github.com/groq), [run-llama](https://github.com/run-llama), [ollama](https://github.com/ollama) |
 | <img src="https://github.com/MMRAIMRAI.png?size=400" width="20" alt=""> [MMRAIMRAI](map/mmraimrai.md) | MasterMind Retrieval Augmented Intelligence MemoRAI | 2 | 1 | [thTNT](https://github.com/thTNT) |
 | <img src="https://github.com/newagi.png?size=400" width="20" alt=""> [newagi](map/newagi.md) | neural enhanced wisdom augmented generative intelligence | 2 | 0 | — |
@@ -84,8 +84,8 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 - [AgenticPlace/mindXalpha](https://github.com/AgenticPlace/mindXalpha) · ★ 2: self healing mindX augmentic deployment of Darwin Godel autonomous agency self building architecture
 - [mastermindML/mastermind](https://github.com/mastermindML/mastermind) · ★ 2: MASTERMIND agent creation for controlled agency using aGLM BDI and RAGE
 - [autoGLM/easyAGI](https://github.com/autoGLM/easyAGI) · ★ 2: Autonomous General Learning Model framework not integrated version of modules
+- [cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) · ★ 1: Frozen map of all 452 github.com/bankonme repositories (2014–2022) · bankon.me — privacy, integrity and security for your personal banking information
 - [cryptoAGI/savante](https://github.com/cryptoAGI/savante) · ★ 1: SAVANTE — the prototype sAGI. Objective-truth reviewer: charter + /sagi skill for Claude Code, duplicable as Savante-as-a-Service. Savante knows.
-- [abaracadabra/mindX](https://github.com/abaracadabra/mindX) · ★ 1: mindX augmentic intelligence
 
 **The research studies:** [openai](https://github.com/openai) (22), [pythaiml](https://github.com/pythaiml) (18), [mlodels](https://github.com/mlodels) (13), [augml](https://github.com/augml) (12), [compiz-reloaded](https://github.com/compiz-reloaded) (11), [GATERAGE](https://github.com/GATERAGE) (10), [gpt4plugins](https://github.com/gpt4plugins) (10), [bhancockio](https://github.com/bhancockio) (9), [modelcontextprotocol](https://github.com/modelcontextprotocol) (9), [ollama](https://github.com/ollama) (9), [run-llama](https://github.com/run-llama) (9), [microsoft](https://github.com/microsoft) (7)
 
@@ -129,17 +129,17 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 > The DeltaVerse metaDAO and the Decentralized Autonomous Intelligent Organization: inception contracts, governance patterns and experiments.
 
-**9** organizations · **41** original works · **621** research forks
+**9** organizations · **42** original works · **621** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
 | <img src="https://github.com/researchsolution.png?size=400" width="20" alt=""> [researchsolution](map/researchsolution.md) | contract programming Decentralized Autonomous Intelligent Organization | 10 | 108 | [anyswap](https://github.com/anyswap), [DAOcommunity](https://github.com/DAOcommunity), [alchemyplatform](https://github.com/alchemyplatform) |
 | <img src="https://github.com/DAONOW.png?size=400" width="20" alt=""> [DAONOW](map/daonow.md) | collection of inception contracts for DAO creation | 8 | 143 | [cryptoboml](https://github.com/cryptoboml), [daostack](https://github.com/daostack), [sky-ecosystem](https://github.com/sky-ecosystem) |
-| <img src="https://github.com/deltav-deltaverse.png?size=400" width="20" alt=""> [deltav-deltaverse](map/deltav-deltaverse.md) | Decentralised cryptoverse metaDAO | 8 | 119 | [fetchai](https://github.com/fetchai), [Zilliqa](https://github.com/Zilliqa), [alturanft](https://github.com/alturanft) |
+| <img src="https://github.com/deltav-deltaverse.png?size=400" width="20" alt=""> [deltav-deltaverse](map/deltav-deltaverse.md) | Decentralised cryptoverse metaDAO | 8 | 120 | [fetchai](https://github.com/fetchai), [Zilliqa](https://github.com/Zilliqa), [alturanft](https://github.com/alturanft) |
 | <img src="https://github.com/w3DAIO.png?size=400" width="20" alt=""> [w3DAIO](map/w3daio.md) | Decentralized Autonomous Intelligent Organization | 4 | 1 | [scaffold-eth](https://github.com/scaffold-eth) |
 | <img src="https://github.com/DAOcommunity.png?size=400" width="20" alt=""> [DAOcommunity](map/daocommunity.md) | — | 3 | 60 | [DAONOW](https://github.com/DAONOW), [sky-ecosystem](https://github.com/sky-ecosystem), [ArweaveTeam](https://github.com/ArweaveTeam) |
 | <img src="https://github.com/DeltaLabratory.png?size=400" width="20" alt=""> [DeltaLabratory](map/deltalabratory.md) | Experimental Zone enter at own risk | 3 | 90 | [deltav-deltaverse](https://github.com/deltav-deltaverse), [itoonx](https://github.com/itoonx), [freeciv](https://github.com/freeciv) |
-| <img src="https://github.com/DeltaVerseDAO.png?size=400" width="20" alt=""> [DeltaVerseDAO](map/deltaversedao.md) | deltaverse.dao | 2 | 70 | [DAONOW](https://github.com/DAONOW), [stargate-protocol](https://github.com/stargate-protocol), [decentdao](https://github.com/decentdao) |
+| <img src="https://github.com/DeltaVerseDAO.png?size=400" width="20" alt=""> [DeltaVerseDAO](map/deltaversedao.md) | deltaverse.dao | 3 | 69 | [DAONOW](https://github.com/DAONOW), [stargate-protocol](https://github.com/stargate-protocol), [decentdao](https://github.com/decentdao) |
 | <img src="https://github.com/mldaio.png?size=400" width="20" alt=""> [mldaio](map/mldaio.md) | machine learning decentralised autonomous organisation | 2 | 0 | — |
 | <img src="https://github.com/web3buysell.png?size=400" width="20" alt=""> [web3buysell](map/web3buysell.md) | DAO of buy and sel | 1 | 30 | [OpenBazaar](https://github.com/OpenBazaar), [bitpay](https://github.com/bitpay), [DcentWallet](https://github.com/DcentWallet) |
 
@@ -162,23 +162,23 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 > Building and joining blockchains: the THRUST/TNT chains, layer 3 deployment kits, bridges and per-chain exploration.
 
-**16** organizations · **53** original works · **756** research forks
+**16** organizations · **70** original works · **758** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
+| <img src="https://github.com/THRUSTCHAIN.png?size=400" width="20" alt=""> [THRUSTCHAIN](map/thrustchain.md) | DeltaV THRUST: the THRUST bridge, THRUST.oracle, the cockpit and THRUSTswap. 22,000 THRUST = 1 CLAIM. | 16 | 21 | [ava-labs](https://github.com/ava-labs), [ar-io](https://github.com/ar-io), [BLASTchain](https://github.com/BLASTchain) |
 | <img src="https://github.com/thTNT.png?size=400" width="20" alt=""> [thTNT](map/thtnt.md) | THRUST NETWORK TECHNOLOGY blockchain solutions | 9 | 60 | [0xPolygon](https://github.com/0xPolygon), [ChainSafe](https://github.com/ChainSafe), [BuildOnPolygon](https://github.com/BuildOnPolygon) |
 | <img src="https://github.com/LAIR3.png?size=400" width="20" alt=""> [LAIR3](map/lair3.md) | layer 3 Blockchain Deployment Kit  Interplanetary Consensus solutions | 8 | 99 | [0xPolygon](https://github.com/0xPolygon), [alpinelinux](https://github.com/alpinelinux), [agglayer](https://github.com/agglayer) |
 | <img src="https://github.com/deltavchain.png?size=400" width="20" alt=""> [deltavchain](map/deltavchain.md) | DeltaV THRUST interoperable EVM blockchain environment | 7 | 59 | [cosmos](https://github.com/cosmos), [TotlePlatform](https://github.com/TotlePlatform), [EmerisHQ](https://github.com/EmerisHQ) |
+| <img src="https://github.com/ailgo.png?size=400" width="20" alt=""> [ailgo](map/ailgo.md) | — | 6 | 103 | [algorandfoundation](https://github.com/algorandfoundation), [algorand-devrel](https://github.com/algorand-devrel), [TxnLab](https://github.com/TxnLab) |
 | <img src="https://github.com/openbdk.png?size=400" width="20" alt=""> [openbdk](map/openbdk.md) | Open Blockchain Development Kit | 5 | 3 | [blockscout](https://github.com/blockscout), [LAIR3](https://github.com/LAIR3), [Zilliqa](https://github.com/Zilliqa) |
-| <img src="https://github.com/ailgo.png?size=400" width="20" alt=""> [ailgo](map/ailgo.md) | — | 4 | 103 | [algorandfoundation](https://github.com/algorandfoundation), [algorand-devrel](https://github.com/algorand-devrel), [TxnLab](https://github.com/TxnLab) |
-| <img src="https://github.com/deltabridge.png?size=400" width="20" alt=""> [deltabridge](map/deltabridge.md) | deltabridge implementation of the delta algorithm | 3 | 145 | [renproject](https://github.com/renproject), [omni](https://github.com/omni), [THRUSTDeltaV](https://github.com/THRUSTDeltaV) |
+| <img src="https://github.com/thTNT2.png?size=400" width="20" alt=""> [thTNT2](map/thtnt2.md) | mess of code for hackFS research | 4 | 47 | [ChainSafe](https://github.com/ChainSafe), [orbs-network](https://github.com/orbs-network), [IPFSdapps](https://github.com/IPFSdapps) |
+| <img src="https://github.com/deltabridge.png?size=400" width="20" alt=""> [deltabridge](map/deltabridge.md) | deltabridge implementation of the delta algorithm | 3 | 146 | [renproject](https://github.com/renproject), [omni](https://github.com/omni), [THRUSTDeltaV](https://github.com/THRUSTDeltaV) |
 | <img src="https://github.com/deltalgorand.png?size=400" width="20" alt=""> [deltalgorand](map/deltalgorand.md) | DeltaVerse cross-bridge web3D resourcecode for Algorand blockchain integration | 3 | 42 | [algorand](https://github.com/algorand), [ObsidianLabs](https://github.com/ObsidianLabs), [LoafPickleWW](https://github.com/LoafPickleWW) |
 | <img src="https://github.com/deltastorage.png?size=400" width="20" alt=""> [deltastorage](map/deltastorage.md) | Zilliqa Scilla language exploration | 3 | 55 | [Zilliqa](https://github.com/Zilliqa), [unstoppabledomains](https://github.com/unstoppabledomains), [ipfs-search](https://github.com/ipfs-search) |
-| <img src="https://github.com/thTNT2.png?size=400" width="20" alt=""> [thTNT2](map/thtnt2.md) | mess of code for hackFS research | 3 | 48 | [ChainSafe](https://github.com/ChainSafe), [orbs-network](https://github.com/orbs-network), [IPFSdapps](https://github.com/IPFSdapps) |
 | <img src="https://github.com/daisychn.png?size=400" width="20" alt=""> [daisychn](map/daisychn.md) | layer three agentic blockchain | 2 | 2 | [solana-foundation](https://github.com/solana-foundation), [sramos30](https://github.com/sramos30) |
-| <img src="https://github.com/THRUSTCHAIN.png?size=400" width="20" alt=""> [THRUSTCHAIN](map/thrustchain.md) | THRUST TNT blockchain development | 2 | 19 | [ava-labs](https://github.com/ava-labs), [BLASTchain](https://github.com/BLASTchain), [ethereum-optimism](https://github.com/ethereum-optimism) |
 | <img src="https://github.com/deltamoonbeam.png?size=400" width="20" alt=""> [deltamoonbeam](map/deltamoonbeam.md) | exploration of DEX on ERC-20 chains | 1 | 7 | [stellaswap](https://github.com/stellaswap), [DefiLlama](https://github.com/DefiLlama), [ObsidianLabs](https://github.com/ObsidianLabs) |
-| <img src="https://github.com/rustchain.png?size=400" width="20" alt=""> [rustchain](map/rustchain.md) | collection of tools to support rust blockchains including Partisia, Solana, and Cosm Wasm enhanced by SOLmaster GPT agent | 1 | 21 | [matter-labs](https://github.com/matter-labs), [solidquant](https://github.com/solidquant), [xmtp](https://github.com/xmtp) |
+| <img src="https://github.com/rustchain.png?size=400" width="20" alt=""> [rustchain](map/rustchain.md) | collection of tools to support rust blockchains including Partisia, Solana, and Cosm Wasm enhanced by SOLmaster GPT agent | 1 | 21 | [matter-labs-archive](https://github.com/matter-labs-archive), [solidquant](https://github.com/solidquant), [xmtp](https://github.com/xmtp) |
 | <img src="https://github.com/THCHAIN.png?size=400" width="20" alt=""> [THCHAIN](map/thchain.md) | — | 1 | 58 | [ava-labs](https://github.com/ava-labs), [skalenetwork](https://github.com/skalenetwork), [cosmos](https://github.com/cosmos) |
 | <img src="https://github.com/TNTbkc.png?size=400" width="20" alt=""> [TNTbkc](map/tntbkc.md) | THRUST TNT contains the tools to deploy THRUST TNT blockchain testnet | 1 | 35 | [ava-labs](https://github.com/ava-labs), [IPFSdapps](https://github.com/IPFSdapps), [ChainSafe](https://github.com/ChainSafe) |
 | <img src="https://github.com/mbGLMR.png?size=400" width="20" alt=""> [mbGLMR](map/mbglmr.md) | independent work on the decentralised glimmer network | 0 | 0 | — |
@@ -187,14 +187,14 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 - [rustchain/.github](https://github.com/rustchain/.github) · ★ 2: rustchain organization profile
 - [LAIR3/BDK5](https://github.com/LAIR3/BDK5) · ★ 1: layer3 Blockchain Deployment Kit v5 TNT legacy-working-devnet #1
+- [ailgo/algorand.contract.builder](https://github.com/ailgo/algorand.contract.builder): Write, compile, prove and deploy Algorand contracts from a form: contract.builder joined to puya-sol. Applications and logic signatures from Solidity, ASAs,…
+- [THRUSTCHAIN/.github](https://github.com/THRUSTCHAIN/.github): THRUSTCHAIN organization profile
 - [openbdk/galileo-alpine](https://github.com/openbdk/galileo-alpine): Galileo Alpine — RAM-only Alpine ISO for the Open Blockchain Development Kit (bankonOS Build G on Alpine). Built with aports mkimage; boots offline, amnesic,…
 - [openbdk/algorandscout](https://github.com/openbdk/algorandscout): Blockscout-shaped read API for Algorand. Separable module of the Open Blockchain Development Kit — no Blockscout source, no EVM pretence. BANKON licensed.
 - [openbdk/whitepaper](https://github.com/openbdk/whitepaper): Open Blockchain Development Kit
 - [deltabridge/.github](https://github.com/deltabridge/.github): deltabridge organization profile
-- [deltastorage/.github](https://github.com/deltastorage/.github): deltastorage organization profile
-- [deltavchain/.github](https://github.com/deltavchain/.github): deltavchain organization profile
 
-**The research studies:** [ava-labs](https://github.com/ava-labs) (44), [ChainSafe](https://github.com/ChainSafe) (38), [0xPolygon](https://github.com/0xPolygon) (35), [cosmos](https://github.com/cosmos) (30), [Zilliqa](https://github.com/Zilliqa) (30), [algorandfoundation](https://github.com/algorandfoundation) (19), [algorand-devrel](https://github.com/algorand-devrel) (15), [algorand](https://github.com/algorand) (14), [renproject](https://github.com/renproject) (14), [orbs-network](https://github.com/orbs-network) (13), [matter-labs](https://github.com/matter-labs) (12), [THRUSTDeltaV](https://github.com/THRUSTDeltaV) (10)
+**The research studies:** [ava-labs](https://github.com/ava-labs) (44), [ChainSafe](https://github.com/ChainSafe) (38), [0xPolygon](https://github.com/0xPolygon) (35), [Zilliqa](https://github.com/Zilliqa) (30), [cosmos](https://github.com/cosmos) (27), [algorandfoundation](https://github.com/algorandfoundation) (21), [algorand](https://github.com/algorand) (14), [algorand-devrel](https://github.com/algorand-devrel) (14), [renproject](https://github.com/renproject) (14), [orbs-network](https://github.com/orbs-network) (11), [THRUSTDeltaV](https://github.com/THRUSTDeltaV) (10), [TxnLab](https://github.com/TxnLab) (10)
 
 <a id="contracts"></a>
 
@@ -202,11 +202,11 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 > Contract programming and the tools around the Ethereum Virtual Machine, including machine intelligence applied to Solidity.
 
-**3** organizations · **9** original works · **232** research forks
+**3** organizations · **9** original works · **233** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
-| <img src="https://github.com/solidml.png?size=400" width="20" alt=""> [solidml](map/solidml.md) | solidity and machine learning reference zone | 4 | 127 | [BuildOnBeam](https://github.com/BuildOnBeam), [gnosisguild](https://github.com/gnosisguild), [IPFSdapps](https://github.com/IPFSdapps) |
+| <img src="https://github.com/solidml.png?size=400" width="20" alt=""> [solidml](map/solidml.md) | solidity and machine learning reference zone | 4 | 128 | [BuildOnBeam](https://github.com/BuildOnBeam), [IPFSdapps](https://github.com/IPFSdapps), [zodiaceco](https://github.com/zodiaceco) |
 | <img src="https://github.com/S-M-A-I-R-T.png?size=400" width="20" alt=""> [S-M-A-I-R-T](map/s-m-a-i-r-t.md) | Solidity Machine Augmented Intelligence Responsive Technology | 3 | 24 | — |
 | <img src="https://github.com/pyeth.png?size=400" width="20" alt=""> [pyeth](map/pyeth.md) | Ethereum Virtual Machine Python tools | 2 | 81 | [ethereum](https://github.com/ethereum), [ApeWorX](https://github.com/ApeWorX), [remix-project-org](https://github.com/remix-project-org) |
 
@@ -219,7 +219,7 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 - [solidml/example-generative-nft-minter](https://github.com/solidml/example-generative-nft-minter): Generative AI NFT minter example dApp, built with Galadriel.
 - [solidml/beam-node](https://github.com/solidml/beam-node): Node SDK for Beam
 
-**The research studies:** [ethereum](https://github.com/ethereum) (48), [ApeWorX](https://github.com/ApeWorX) (11), [BuildOnBeam](https://github.com/BuildOnBeam) (9), [gnosisguild](https://github.com/gnosisguild) (7), [IPFSdapps](https://github.com/IPFSdapps) (7), [bankonvault](https://github.com/bankonvault) (5), [remix-project-org](https://github.com/remix-project-org) (5), [withtally](https://github.com/withtally) (4), [ChainGPT-org](https://github.com/ChainGPT-org) (3), [galadriel-ai](https://github.com/galadriel-ai) (3), [orbs-network](https://github.com/orbs-network) (3), [SekerDAO](https://github.com/SekerDAO) (3)
+**The research studies:** [ethereum](https://github.com/ethereum) (48), [ApeWorX](https://github.com/ApeWorX) (11), [BuildOnBeam](https://github.com/BuildOnBeam) (9), [IPFSdapps](https://github.com/IPFSdapps) (7), [zodiaceco](https://github.com/zodiaceco) (6), [bankonvault](https://github.com/bankonvault) (5), [remix-project-org](https://github.com/remix-project-org) (5), [withtally](https://github.com/withtally) (4), [ChainGPT-org](https://github.com/ChainGPT-org) (3), [galadriel-archive](https://github.com/galadriel-archive) (3), [orbs-network](https://github.com/orbs-network) (3), [SekerDAO](https://github.com/SekerDAO) (3)
 
 <a id="defi"></a>
 
@@ -227,11 +227,11 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 > Value and its movement: flash loans, pegged assets, DAI, limit orders, DEX middleware, trading research and the LUV and BANKON tokens.
 
-**9** organizations · **43** original works · **433** research forks
+**9** organizations · **44** original works · **434** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
-| <img src="https://github.com/SHAMBA-LUV.png?size=400" width="20" alt=""> [SHAMBA-LUV](map/shamba-luv.md) | SHAMBA LUV is a digital gesture designed to spread abundance, fun, and community vibe social sharing building an emotional economy | 17 | 2 | [thirdweb-dev](https://github.com/thirdweb-dev), [web3](https://github.com/web3) |
+| <img src="https://github.com/SHAMBA-LUV.png?size=400" width="20" alt=""> [SHAMBA-LUV](map/shamba-luv.md) | SHAMBA LUV is a digital gesture designed to spread abundance, fun, and community vibe social sharing building an emotional economy | 18 | 3 | [numpy](https://github.com/numpy), [thirdweb-dev](https://github.com/thirdweb-dev), [web3](https://github.com/web3) |
 | <img src="https://github.com/BANKONPYTHAI.png?size=400" width="20" alt=""> [BANKONPYTHAI](map/bankonpythai.md) | fixed-supply Qubic quantum price oracle | 8 | 15 | [qubic](https://github.com/qubic), [secretkeylabs](https://github.com/secretkeylabs), [stx-labs](https://github.com/stx-labs) |
 | <img src="https://github.com/tethercoin.png?size=400" width="20" alt=""> [tethercoin](map/tethercoin.md) | research and development into pegged cryptocurrency assets | 8 | 50 | [sky-ecosystem](https://github.com/sky-ecosystem), [paxosglobal](https://github.com/paxosglobal), [curvefi](https://github.com/curvefi) |
 | <img src="https://github.com/spintrade.png?size=400" width="20" alt=""> [spintrade](map/spintrade.md) _(related)_ | DEX | 3 | 225 | [1inch](https://github.com/1inch), [Switcheo](https://github.com/Switcheo), [smartspintrade](https://github.com/smartspintrade) |
@@ -250,7 +250,7 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 - [SHAMBA-LUV/liq-locker](https://github.com/SHAMBA-LUV/liq-locker) · ★ 1: Ownerless ERC-20 timelock — extend-only, TIME and BLOCK gates, no owner ever. LIVE at 0x111111f70cb3469B5285862d7a4e7Cb53d04f502 holding 100% of circulating…
 - [BANKONPYTHAI/testnet-contracts](https://github.com/BANKONPYTHAI/testnet-contracts) · ★ 1: protocol contracts for the qubic testnet. use at own risk
 - [SHAMBA-LUV/LUV](https://github.com/SHAMBA-LUV/LUV): SHAMBA LUV — emotonomics. reflection token + signature-gated airdrop + self-hosted social-login 1T-LUV gesture. Hold LUV, earn LUV.
-- [SHAMBA-LUV/luv-site-archive](https://github.com/SHAMBA-LUV/luv-site-archive): The complete first luv.pythai.net, frozen 2026-09-05 and mapped (MAP.md) before the rebuild. Docroot + infra, secrets redacted.
+- [SHAMBA-LUV/luv-locker](https://github.com/SHAMBA-LUV/luv-locker): The reflection vault, rewritten — LUV on an extend-only timer, reflections harvestable as interest. Two horizons: luv_locker (10 years) and luv_locker_200y…
 
 **The research studies:** [sky-ecosystem](https://github.com/sky-ecosystem) (23), [1inch](https://github.com/1inch) (17), [marketcalls](https://github.com/marketcalls) (17), [Switcheo](https://github.com/Switcheo) (13), [DeltaVThrust-NFT](https://github.com/DeltaVThrust-NFT) (11), [smartspintrade](https://github.com/smartspintrade) (10), [Atomicwallet](https://github.com/Atomicwallet) (9), [orionprotocol](https://github.com/orionprotocol) (9), [aave](https://github.com/aave) (8), [curvefi](https://github.com/curvefi) (7), [litentry](https://github.com/litentry) (7), [polynetwork](https://github.com/polynetwork) (7)
 
@@ -275,12 +275,12 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 - [DeltaVThrust-NFT/DynamicAvatar](https://github.com/DeltaVThrust-NFT/DynamicAvatar) · ★ 2: NFT generative dynamic avatar
 - [pkNFTapi/README.md](https://github.com/pkNFTapi/README.md) · ★ 1: programmable knowledge private key
+- [pkNFTapi/ROYALNFT](https://github.com/pkNFTapi/ROYALNFT): immutable NFT creator royalty broker with built in marketplace as sale price
 - [DeltaVThrust-NFT/.github](https://github.com/DeltaVThrust-NFT/.github): deltavthrust.nft organization profile
 - [NFTdr/.github](https://github.com/NFTdr/.github): NFTdr organization profile
 - [NFTmr/.github](https://github.com/NFTmr/.github): NFTmr organization profile
 - [ipNFTfs/.github](https://github.com/ipNFTfs/.github): ipNFTfs organization profile
 - [pkNFTapi/.github](https://github.com/pkNFTapi/.github): pkNFTapi organization profile
-- [satoshigen/.github](https://github.com/satoshigen/.github): satoshigen organization profile
 
 **The research studies:** [DeltaVThrust-NFT](https://github.com/DeltaVThrust-NFT) (34), [thirdweb-example](https://github.com/thirdweb-example) (28), [interplanetaryfilesystem](https://github.com/interplanetaryfilesystem) (23), [deltav-deltaverse](https://github.com/deltav-deltaverse) (8), [karangoraniya](https://github.com/karangoraniya) (7), [pabloruiz55](https://github.com/pabloruiz55) (6), [thirdweb-dev](https://github.com/thirdweb-dev) (6), [alchemyplatform](https://github.com/alchemyplatform) (5), [unisat-wallet](https://github.com/unisat-wallet) (5), [nftstorage](https://github.com/nftstorage) (4), [ourzora](https://github.com/ourzora) (4), [ProjectOpenSea](https://github.com/ProjectOpenSea) (4)
 
@@ -290,16 +290,16 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 > Keys are identity: wallets, account abstraction, identity management, vaults, MetaMask extensions, private networking and the cypherpunk standard.
 
-**12** organizations · **71** original works · **1161** research forks
+**12** organizations · **76** original works · **1161** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
 | <img src="https://github.com/bankonme.png?size=400" width="20" alt=""> [bankonme](map/bankonme.md) _(related)_ | bankon.me privacy, integrity and security for your personal banking information | 23 | 429 | [bitpay](https://github.com/bitpay), [ripple](https://github.com/ripple), [ripple-unmaintained](https://github.com/ripple-unmaintained) |
-| <img src="https://github.com/cypherpunk4096.png?size=400" width="20" alt=""> [cypherpunk4096](map/cypherpunk4096.md) | 2^3==8 | 15 | 1 | [bitcoin](https://github.com/bitcoin) |
-| <img src="https://github.com/cypherpunk2048.png?size=400" width="20" alt=""> [cypherpunk2048](map/cypherpunk2048.md) | standard | 8 | 1 | [stacks-network](https://github.com/stacks-network) |
+| <img src="https://github.com/cypherpunk4096.png?size=400" width="20" alt=""> [cypherpunk4096](map/cypherpunk4096.md) | 2^3==8 | 18 | 1 | [bitcoin](https://github.com/bitcoin) |
+| <img src="https://github.com/cypherpunk2048.png?size=400" width="20" alt=""> [cypherpunk2048](map/cypherpunk2048.md) | standard | 9 | 1 | [stacks-network](https://github.com/stacks-network) |
+| <img src="https://github.com/parsec-wallet.png?size=400" width="20" alt=""> [parsec-wallet](map/parsec-wallet.md) | PARSEC cryptocurrency wallet | 6 | 56 | [MetaMask](https://github.com/MetaMask), [bitpay](https://github.com/bitpay), [DcentWallet](https://github.com/DcentWallet) |
 | <img src="https://github.com/cryptocurrent.png?size=400" width="20" alt=""> [cryptocurrent](map/cryptocurrent.md) _(related)_ | A repository to store some of the code to build the bankonmeOS Desktop as a bash shell script. | 5 | 186 | [bankonme](https://github.com/bankonme), [ethereum](https://github.com/ethereum), [javascriptit](https://github.com/javascriptit) |
 | <img src="https://github.com/idmanagement.png?size=400" width="20" alt=""> [idmanagement](map/idmanagement.md) | I am who I am because of who I am | 5 | 210 | [MetaMask](https://github.com/MetaMask), [CryptoverseCC](https://github.com/CryptoverseCC), [thirdweb-example](https://github.com/thirdweb-example) |
-| <img src="https://github.com/parsec-wallet.png?size=400" width="20" alt=""> [parsec-wallet](map/parsec-wallet.md) | PARSEC cryptocurrency wallet | 5 | 56 | [MetaMask](https://github.com/MetaMask), [bitpay](https://github.com/bitpay), [DcentWallet](https://github.com/DcentWallet) |
 | <img src="https://github.com/abstractionwallet.png?size=400" width="20" alt=""> [abstractionwallet](map/abstractionwallet.md) | research into wallet abstraction alchemy resources general reference guide | 4 | 35 | [alchemyplatform](https://github.com/alchemyplatform), [qubic](https://github.com/qubic), [Web3dGuy](https://github.com/Web3dGuy) |
 | <img src="https://github.com/bankonvault.png?size=400" width="20" alt=""> [bankonvault](map/bankonvault.md) | client to data storage facilitation | 2 | 90 | [bankonme](https://github.com/bankonme), [safe-global](https://github.com/safe-global), [decenterland](https://github.com/decenterland) |
 | <img src="https://github.com/poormanvpn.png?size=400" width="20" alt=""> [poormanvpn](map/poormanvpn.md) | poor mans VPN client server code | 2 | 4 | [aiterm](https://github.com/aiterm), [mscdex](https://github.com/mscdex), [paramiko](https://github.com/paramiko) |
@@ -309,14 +309,14 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 **Notable original works**
 
-- [bankonme/cold-storage](https://github.com/bankonme/cold-storage) · ★ 4: A collection of scripts to safely store bitcoin offline
-- [cypherpunk4096/scientific](https://github.com/cypherpunk4096/scientific) · ★ 1: SCIEN·TIFIC — the scientific-maximum ERC-20 (2^256-1), deterministic on every chain at 0x99999923…Bea79. Built to cypherpunk4096.
-- [idmanagement/parsec](https://github.com/idmanagement/parsec) · ★ 1: BANKON PARSEC WaaS Wallet as a Service WaaS
+- [bankonme/cold-storage](https://github.com/bankonme/cold-storage) · ★ 3: A collection of scripts to safely store bitcoin offline
 - [cypherpunk4096/BANKONBTCWaaS](https://github.com/cypherpunk4096/BANKONBTCWaaS) · ★ 1: BANKON BTC WaaS — diagnostics build, pending cypherpunk audit completion
 - [poormanvpn/pmVPN](https://github.com/poormanvpn/pmVPN) · ★ 1: Poor Man's VPN — Wallet-authenticated SSH infrastructure with integrated VPN tunneling. Eight ports. One wallet.
+- [cypherpunk4096/scientific](https://github.com/cypherpunk4096/scientific) · ★ 1: SCIEN·TIFIC — the scientific-maximum ERC-20 (2^256-1), deterministic on every chain at 0x99999923…Bea79. Built to cypherpunk4096.
+- [idmanagement/parsec](https://github.com/idmanagement/parsec) · ★ 1: BANKON PARSEC WaaS Wallet as a Service WaaS
+- [metasnaps/.github](https://github.com/metasnaps/.github) · ★ 1: metamask snap extenstions for deltaverse
 - [idmanagement/pkp-walletconnect](https://github.com/idmanagement/pkp-walletconnect) · ★ 1: vercel LIT PKP wallet-connect
 - [bankonme/blockchain-resolver](https://github.com/bankonme/blockchain-resolver) · ★ 1: Resolve DNS Entries from Blockchain-based Domains
-- [cypherpunk2048/chronos.oracle](https://github.com/cypherpunk2048/chronos.oracle): chronos.oracle — time-truth instruments for block-denominated measurement. Blocktime as the shared clock, measured average blocktime, sentiment.shift,…
 
 **The research studies:** [bankonme](https://github.com/bankonme) (85), [MetaMask](https://github.com/MetaMask) (58), [bitpay](https://github.com/bitpay) (44), [alchemyplatform](https://github.com/alchemyplatform) (25), [CryptoverseCC](https://github.com/CryptoverseCC) (23), [eXcomm](https://github.com/eXcomm) (17), [ripple](https://github.com/ripple) (17), [smartBNBmetrics](https://github.com/smartBNBmetrics) (16), [ripple-unmaintained](https://github.com/ripple-unmaintained) (14), [thirdweb-example](https://github.com/thirdweb-example) (13), [javascriptit](https://github.com/javascriptit) (11), [phpsource](https://github.com/phpsource) (10)
 
@@ -326,12 +326,12 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 > Permanence and distribution: IPFS, decentralized front ends and storage.
 
-**3** organizations · **13** original works · **195** research forks
+**3** organizations · **14** original works · **197** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
 | <img src="https://github.com/IPFSdapps.png?size=400" width="20" alt=""> [IPFSdapps](map/ipfsdapps.md) | decentralized front end DAPP development exploration | 9 | 121 | [deltastorage](https://github.com/deltastorage), [DeltaVML](https://github.com/DeltaVML), [DeltaVThrust-NFT](https://github.com/DeltaVThrust-NFT) |
-| <img src="https://github.com/interplanetaryfilesystem.png?size=400" width="20" alt=""> [interplanetaryfilesystem](map/interplanetaryfilesystem.md) | IPFS development archive | 2 | 73 | [ipfs](https://github.com/ipfs), [nftstorage](https://github.com/nftstorage), [ipld](https://github.com/ipld) |
+| <img src="https://github.com/interplanetaryfilesystem.png?size=400" width="20" alt=""> [interplanetaryfilesystem](map/interplanetaryfilesystem.md) | IPFS development archive | 3 | 75 | [ipfs](https://github.com/ipfs), [nftstorage](https://github.com/nftstorage), [ipld](https://github.com/ipld) |
 | <img src="https://github.com/STORAGESTAR.png?size=400" width="20" alt=""> [STORAGESTAR](map/storagestar.md) | Storage Star | 2 | 1 | [dchest](https://github.com/dchest) |
 
 **Notable original works**
@@ -368,22 +368,22 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 **Screenshots**: [blockwhisper](https://github.com/blockwhisper/blockchain.communication/tree/main/screenshots) (5 screens)
 
-**5** organizations · **9** original works · **167** research forks
+**5** organizations · **9** original works · **168** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
 | <img src="https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/blockwhisper.png" width="20" alt=""> [blockwhisper](map/blockwhisper.md) | blockchain.communication — carried forward: the continuation of the forum, the chain, the environment and the systems layer | 3 | 0 | — |
-| <img src="https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/chatter3.png" width="20" alt=""> [chatter3](map/chatter3.md) | blockchain.communication — the forum: signature-verified conversation for people and agents | 2 | 41 | [xmtp](https://github.com/xmtp), [WalletConnect](https://github.com/WalletConnect), [reown-com](https://github.com/reown-com) |
+| <img src="https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/chatter3.png" width="20" alt=""> [chatter3](map/chatter3.md) | blockchain.communication — the forum: signature-verified conversation for people and agents | 2 | 42 | [xmtp](https://github.com/xmtp), [WalletConnect](https://github.com/WalletConnect), [reown-com](https://github.com/reown-com) |
 | <img src="https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/web3comm.png" width="20" alt=""> [web3comm](map/web3comm.md) | Token Talk Transaction web3 communication environment | 2 | 59 | [Web3Auth](https://github.com/Web3Auth), [idmanagement](https://github.com/idmanagement), [webthreejs](https://github.com/webthreejs) |
 | <img src="https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/blktalk.jpg" width="20" alt=""> [blktalk](map/blktalk.md) | blockchain communication system | 1 | 48 | [web3comm](https://github.com/web3comm), [consensus-shipyard](https://github.com/consensus-shipyard), [dyne](https://github.com/dyne) |
 | <img src="https://raw.githubusercontent.com/blockwhisper/blockchain.communication/main/logos/chattchain.jpg" width="20" alt=""> [chattchain](map/chattchain.md) | blockchain.communication — the chain: messages and identity carried on chain, verified by signature | 1 | 19 | [chatter3](https://github.com/chatter3), [xmtp](https://github.com/xmtp), [caffeinelabs](https://github.com/caffeinelabs) |
 
 **Notable original works**
 
-- [blockwhisper/.github](https://github.com/blockwhisper/.github): blockwhisper organization profile
 - [blockwhisper/blockchain.communication](https://github.com/blockwhisper/blockchain.communication): The working record of blockchain.communication: chatter3 · chattchain · web3comm · blktalk. Start with CONTINUATION.md
-- [chattchain/.github](https://github.com/chattchain/.github): chattchain organization profile
 - [web3comm/.github](https://github.com/web3comm/.github): wallet to wallet blockchain communication
+- [blockwhisper/.github](https://github.com/blockwhisper/.github): blockwhisper organization profile
+- [chattchain/.github](https://github.com/chattchain/.github): chattchain organization profile
 - [chatter3/.github](https://github.com/chatter3/.github): chatter3 is a communication forum with signature verified identity
 - [chatter3/links.md](https://github.com/chatter3/links.md): collection of information on identity management solutions
 - [blktalk/.github](https://github.com/blktalk/.github): blktalk research into wallet based signature communication
@@ -397,15 +397,15 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 > The questions behind the work: the Pythia oracle, prediction, a grand unified theory, the mind as a chain, and water as life.
 
-**5** organizations · **22** original works · **69** research forks
+**5** organizations · **23** original works · **69** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
 | <img src="https://github.com/PYTHIAMYSTIC.png?size=400" width="20" alt=""> [PYTHIAMYSTIC](map/pythiamystic.md) | mystical guidance from PYTHIA MYSTIC oracle of Delphi | 8 | 12 | [oncyberio](https://github.com/oncyberio), [Web3Auth](https://github.com/Web3Auth), [ipfs](https://github.com/ipfs) |
-| <img src="https://github.com/BRAINCHN.png?size=400" width="20" alt=""> [BRAINCHN](map/brainchn.md) | BRAINCHAIN  blockchain for the exchange of mental activity idenfified as BRAIN CHN | 7 | 42 | [decred](https://github.com/decred), [bankonme](https://github.com/bankonme), [bisq-network](https://github.com/bisq-network) |
+| <img src="https://github.com/BRAINCHN.png?size=400" width="20" alt=""> [BRAINCHN](map/brainchn.md) | BRAINCHAIN  blockchain for the exchange of mental activity idenfified as BRAIN CHN | 7 | 43 | [decred](https://github.com/decred), [bankonme](https://github.com/bankonme), [bisq-network](https://github.com/bisq-network) |
 | <img src="https://github.com/MYSTICALPYTHIA.png?size=400" width="20" alt=""> [MYSTICALPYTHIA](map/mysticalpythia.md) | predictions algorithm | 4 | 0 | — |
 | <img src="https://github.com/GrandUnifiedTheoryOfEverything.png?size=400" width="20" alt=""> [GrandUnifiedTheoryOfEverything](map/grandunifiedtheoryofeverything.md) | Professor Codephreak explores the fourth dimension and posits Smatter | 2 | 0 | — |
-| <img src="https://github.com/SaveGlaciers.png?size=400" width="20" alt=""> [SaveGlaciers](map/saveglaciers.md) | Water is Life | 1 | 15 | [jspruance](https://github.com/jspruance), [decent-labs](https://github.com/decent-labs), [weatherxm-network](https://github.com/weatherxm-network) |
+| <img src="https://github.com/SaveGlaciers.png?size=400" width="20" alt=""> [SaveGlaciers](map/saveglaciers.md) | Water is Life | 2 | 14 | [jspruance](https://github.com/jspruance), [decent-labs](https://github.com/decent-labs), [weatherxm-network](https://github.com/weatherxm-network) |
 
 **Notable original works**
 
@@ -424,10 +424,10 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 | Account | Original | Research | Studies most |
 |---|--:|--:|---|
-| [Professor-Codephreak](map/professor-codephreak.md) | 60 | 74 | [headslive](https://github.com/headslive), [GATERAGE](https://github.com/GATERAGE), [Jaimla](https://github.com/Jaimla) |
+| [Professor-Codephreak](map/professor-codephreak.md) | 64 | 75 | [headslive](https://github.com/headslive), [GATERAGE](https://github.com/GATERAGE), [Jaimla](https://github.com/Jaimla) |
 | [simplemind](map/simplemind.md) | 4 | 1 | [render-examples](https://github.com/render-examples) |
 | [simplecode](map/simplecode.md) | 3 | 2 | [yandex-praktikum](https://github.com/yandex-praktikum) |
-| [sAGI](map/sagi.md) | 21 | 82 | [pac-dev](https://github.com/pac-dev), [SebastienWae](https://github.com/SebastienWae), [xinthink](https://github.com/xinthink) |
+| [sAGI](map/sagi.md) | 21 | 87 | [pac-dev](https://github.com/pac-dev), [SebastienWae](https://github.com/SebastienWae), [xinthink](https://github.com/xinthink) |
 
 ## Most-studied upstreams
 
@@ -449,19 +449,19 @@ The upstream owners whose work the archive researches most, across every organiz
 | [0xPolygon](https://github.com/0xPolygon) | 42 |
 | [alchemyplatform](https://github.com/alchemyplatform) | 40 |
 | [ChainSafe](https://github.com/ChainSafe) | 40 |
-| [deltav-deltaverse](https://github.com/deltav-deltaverse) | 38 |
+| [deltav-deltaverse](https://github.com/deltav-deltaverse) | 39 |
 | [OpenZeppelin](https://github.com/OpenZeppelin) | 36 |
 | [openai](https://github.com/openai) | 35 |
 | [CryptoverseCC](https://github.com/CryptoverseCC) | 34 |
 | [interplanetaryfilesystem](https://github.com/interplanetaryfilesystem) | 34 |
 | [idmanagement](https://github.com/idmanagement) | 32 |
-| [cosmos](https://github.com/cosmos) | 31 |
 | [pythaiml](https://github.com/pythaiml) | 31 |
 | [OpenBazaar](https://github.com/OpenBazaar) | 30 |
 | [xmtp](https://github.com/xmtp) | 29 |
+| [cosmos](https://github.com/cosmos) | 28 |
 | [IPFSdapps](https://github.com/IPFSdapps) | 26 |
+| [algorandfoundation](https://github.com/algorandfoundation) | 25 |
 | [DAONOW](https://github.com/DAONOW) | 25 |
 | [THRUSTDeltaV](https://github.com/THRUSTDeltaV) | 24 |
 | [augml](https://github.com/augml) | 23 |
 | [eXcomm](https://github.com/eXcomm) | 23 |
-| [algorandfoundation](https://github.com/algorandfoundation) | 22 |

@@ -28,8 +28,8 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [explorer](https://github.com/daisychn/explorer) | [solana-foundation/explorer](https://github.com/solana-foundation/explorer) | Explorer for Solana clusters | 818 | TypeScript |
-| [synthetix](https://github.com/daisychn/synthetix) | [sramos30/havven](https://github.com/sramos30/havven) | Havven Solidity smart contracts | 1 | Python |
+| [explorer](https://github.com/daisychn/explorer) | [solana-foundation/explorer](https://github.com/solana-foundation/explorer) | Explorer for Solana clusters | 882 | TypeScript |
+| [synthetix](https://github.com/daisychn/synthetix) | [sramos30/havven](https://github.com/sramos30/havven) | Havven Solidity smart contracts | 2 | Python |
 
 ---
 

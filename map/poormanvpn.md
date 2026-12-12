@@ -17,7 +17,7 @@
 
 ## Original works (2)
 
-- **[pmVPN](https://github.com/poormanvpn/pmVPN)** · [TypeScript](https://github.com/orgs/poormanvpn/repositories?language=typescript) · ★ 1 · [code](https://github.com/poormanvpn/pmVPN/tree/main)
+- **[pmVPN](https://github.com/poormanvpn/pmVPN)** · [TypeScript](https://github.com/orgs/poormanvpn/repositories?language=typescript) · ★ 1 · GPL-3.0 · [code](https://github.com/poormanvpn/pmVPN/tree/main)
   Poor Man's VPN — Wallet-authenticated SSH infrastructure with integrated VPN tunneling. Eight ports. One wallet.
 - **[.github](https://github.com/poormanvpn/.github)** · [code](https://github.com/poormanvpn/.github/tree/main)
   pmVPN
@@ -29,9 +29,9 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
 | [sshuttle](https://github.com/poormanvpn/sshuttle) | [aiterm/sshuttle](https://github.com/aiterm/sshuttle) | Transparent proxy server that works as a poor man's VPN.  Forwards over ssh.  Doesn't require admin.  Works with Linux and MacOS.  Supports DNS tunneling. | 1 | Python |
-| [ssh2](https://github.com/poormanvpn/ssh2) | [mscdex/ssh2](https://github.com/mscdex/ssh2) | SSH2 client and server modules written in pure JavaScript for node.js | 5,824 | JavaScript |
-| [paramiko](https://github.com/poormanvpn/paramiko) | [paramiko/paramiko](https://github.com/paramiko/paramiko) | The leading native Python SSHv2 protocol library. | 9,864 | Python |
-| [signatures](https://github.com/poormanvpn/signatures) | [RustCrypto/signatures](https://github.com/RustCrypto/signatures) | Cryptographic signature algorithms: DSA, ECDSA, Ed25519 | 661 | Rust |
+| [ssh2](https://github.com/poormanvpn/ssh2) | [mscdex/ssh2](https://github.com/mscdex/ssh2) | SSH2 client and server modules written in pure JavaScript for node.js | 5,834 | JavaScript |
+| [paramiko](https://github.com/poormanvpn/paramiko) | [paramiko/paramiko](https://github.com/paramiko/paramiko) | The leading native Python SSHv2 protocol library. | 9,928 | Python |
+| [signatures](https://github.com/poormanvpn/signatures) | [RustCrypto/signatures](https://github.com/RustCrypto/signatures) | Cryptographic signature algorithms: DSA, ECDSA, Ed25519 | 691 | Rust |
 
 ---
 

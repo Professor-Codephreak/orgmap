@@ -36,16 +36,16 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
 | [cryptonotecoinwallet](https://github.com/cryptocurrent/cryptonotecoinwallet) | [AlbertWerner/cryptonotecoinwallet](https://github.com/AlbertWerner/cryptonotecoinwallet) | 3. Set symbolic link to coin sources at the same level as src. For example: | 5 | C++ |
-| [solc-bin](https://github.com/cryptocurrent/solc-bin) | [argotorg/solc-bin](https://github.com/argotorg/solc-bin) | This repository contains current and historical builds of the Solidity Compiler. | 434 | JavaScript |
-| [solidity](https://github.com/cryptocurrent/solidity) | [argotorg/solidity](https://github.com/argotorg/solidity) | Solidity, the Smart Contract Programming Language | 25,745 | C++ |
+| [solc-bin](https://github.com/cryptocurrent/solc-bin) | [argotorg/solc-bin](https://github.com/argotorg/solc-bin) | This repository contains current and historical builds of the Solidity Compiler. | 433 | JavaScript |
+| [solidity](https://github.com/cryptocurrent/solidity) | [argotorg/solidity](https://github.com/argotorg/solidity) | Solidity, the Smart Contract Programming Language | 25,779 | C++ |
 | [bitcore-mongowallet](https://github.com/cryptocurrent/bitcore-mongowallet) | [bankonca/bitcore-mongowallet](https://github.com/bankonca/bitcore-mongowallet) | — | 0 | JavaScript |
 | [bitnodes](https://github.com/cryptocurrent/bitnodes) | [bankonca/bitnodes](https://github.com/bankonca/bitnodes) | Bitnodes is currently being developed to estimate the size of the Bitcoin network by finding all the reachable nodes in the network. | 1 | Python |
 | [ethatomicswap](https://github.com/cryptocurrent/ethatomicswap) | [bankonca/ethatomicswap](https://github.com/bankonca/ethatomicswap) | Ethereum atomic swap | 1 | JavaScript |
-| [bitaddress.org](https://github.com/cryptocurrent/bitaddress.org) | [bankonme/bitaddress.org](https://github.com/bankonme/bitaddress.org) | JavaScript Client-Side Bitcoin Wallet Generator | 2 | HTML |
+| [bitaddress.org](https://github.com/cryptocurrent/bitaddress.org) | [bankonme/bitaddress.org](https://github.com/bankonme/bitaddress.org) | JavaScript Client-Side Bitcoin Wallet Generator | 1 | HTML |
 | [bitcoin-abc](https://github.com/cryptocurrent/bitcoin-abc) | [bankonme/bitcoin-abc](https://github.com/bankonme/bitcoin-abc) | Bitcoin Cash s | 0 | C++ |
-| [BitcoinArmory](https://github.com/cryptocurrent/BitcoinArmory) | [bankonme/BitcoinArmory](https://github.com/bankonme/BitcoinArmory) | Python-Based Bitcoin Software | 2 | C++ |
+| [BitcoinArmory](https://github.com/cryptocurrent/BitcoinArmory) | [bankonme/BitcoinArmory](https://github.com/bankonme/BitcoinArmory) | Python-Based Bitcoin Software | 1 | C++ |
 | [bitmonero](https://github.com/cryptocurrent/bitmonero) | [bankonme/bitmonero](https://github.com/bankonme/bitmonero) | Monero: the secure, private, untraceable cryptocurrency | 0 | C++ |
-| [bitsquare](https://github.com/cryptocurrent/bitsquare) | [bankonme/bitsquare](https://github.com/bankonme/bitsquare) | The decentralized bitcoin exchange | 1 | Java |
+| [bitsquare](https://github.com/cryptocurrent/bitsquare) | [bankonme/bitsquare](https://github.com/bankonme/bitsquare) | The decentralized bitcoin exchange | 0 | Java |
 | [blockchain-id](https://github.com/cryptocurrent/blockchain-id) | [bankonme/blockchain-id](https://github.com/bankonme/blockchain-id) | Specifications for blockchain ID | 0 | — |
 | [cannabiscoin420](https://github.com/cryptocurrent/cannabiscoin420) | [bankonme/cannabiscoin420](https://github.com/bankonme/cannabiscoin420) | CannabisCoin X11 Wallet | 0 | C++ |
 | [cjdns](https://github.com/cryptocurrent/cjdns) | [bankonme/cjdns](https://github.com/bankonme/cjdns) | non-hierarchical scaling decentralized network | 0 | Assembly |
@@ -104,47 +104,47 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [zcash](https://github.com/cryptocurrent/zcash) | [bankonme/zcash](https://github.com/bankonme/zcash) | zcash | 0 | C++ |
 | [nmcontrol](https://github.com/cryptocurrent/nmcontrol) | [bankonmecoin/nmcontrol](https://github.com/bankonmecoin/nmcontrol) | Namecoin Control.  Pull requests for dns plugin/service please use the dns-dev branch.  End users and everyone else please use the master branch. | 0 | Python |
 | [p2pool](https://github.com/cryptocurrent/p2pool) | [bankonmecoin/p2pool](https://github.com/bankonmecoin/p2pool) | Peer-to-peer Bitcoin mining pool | 0 | Python |
-| [awesome-lightning-network](https://github.com/cryptocurrent/awesome-lightning-network) | [bcongdon/awesome-lightning-network](https://github.com/bcongdon/awesome-lightning-network) | ⚡ A curated list of awesome Lightning Network projects for developers and crypto enthusiasts | 1,002 | — |
+| [awesome-lightning-network](https://github.com/cryptocurrent/awesome-lightning-network) | [bcongdon/awesome-lightning-network](https://github.com/bcongdon/awesome-lightning-network) | ⚡ A curated list of awesome Lightning Network projects for developers and crypto enthusiasts | 999 | — |
 | [World-Citizenship](https://github.com/cryptocurrent/World-Citizenship) | [Bit-Nation/World-Citizenship](https://github.com/Bit-Nation/World-Citizenship) | Globally orientated citizenship with private passport services using available cryptographic tools | 18 | Standard ML |
-| [bitcoin.org](https://github.com/cryptocurrent/bitcoin.org) | [bitcoin-dot-org/Bitcoin.org](https://github.com/bitcoin-dot-org/Bitcoin.org) | Bitcoin.org Website | 1,780 | CSS |
-| [bitcoinj](https://github.com/cryptocurrent/bitcoinj) | [bitcoinj/bitcoinj](https://github.com/bitcoinj/bitcoinj) | A library for working with Bitcoin | 5,235 | Java |
+| [bitcoin.org](https://github.com/cryptocurrent/bitcoin.org) | [bitcoin-dot-org/Bitcoin.org](https://github.com/bitcoin-dot-org/Bitcoin.org) | Bitcoin.org Website | 1,794 | CSS |
+| [bitcoinj](https://github.com/cryptocurrent/bitcoinj) | [bitcoinj/bitcoinj](https://github.com/bitcoinj/bitcoinj) | A library for working with Bitcoin | 5,243 | Java |
 | [bitcore-wallet-service](https://github.com/cryptocurrent/bitcore-wallet-service) | [bitpay/bitcore-wallet-service](https://github.com/bitpay/bitcore-wallet-service) 📦 | A multisig, HD Bitcoin and Bitcoin Cash wallet service. Used by Copay. | 626 | JavaScript |
-| [insight-ui](https://github.com/cryptocurrent/insight-ui) | [bitpay/insight](https://github.com/bitpay/insight) | A bitcoin blockchain explorer and API | 1,194 | JavaScript |
+| [insight-ui](https://github.com/cryptocurrent/insight-ui) | [bitpay/insight](https://github.com/bitpay/insight) | A bitcoin blockchain explorer and API | 1,196 | JavaScript |
 | [wordpress-ecommerce-plugin](https://github.com/cryptocurrent/wordpress-ecommerce-plugin) | [bitpay/wordpress-ecommerce-plugin](https://github.com/bitpay/wordpress-ecommerce-plugin) 📦 | BitPay bitcoin payment plugin for WP eCommerce | 37 | PHP |
 | [zencart-plugin](https://github.com/cryptocurrent/zencart-plugin) | [bitpay/zencart-plugin](https://github.com/bitpay/zencart-plugin) 📦 | Zencart payment plugin for Bitpay.com | 15 | PHP |
-| [DAO](https://github.com/cryptocurrent/DAO) | [blockchainsllc/DAO](https://github.com/blockchainsllc/DAO) | The Standard DAO Framework, including Whitepaper | 1,588 | Python |
+| [DAO](https://github.com/cryptocurrent/DAO) | [blockchainsllc/DAO](https://github.com/blockchainsllc/DAO) | The Standard DAO Framework, including Whitepaper | 1,587 | Python |
 | [satellite](https://github.com/cryptocurrent/satellite) | [Blockstream/satellite](https://github.com/Blockstream/satellite) | Blockstream Satellite | 1,046 | C++ |
 | [paper-wallet](https://github.com/cryptocurrent/paper-wallet) | [cannabiscoindev/paper-wallet](https://github.com/cannabiscoindev/paper-wallet) | Paper Wallet Generator for CannabisCoin | 2 | HTML |
-| [ccminer](https://github.com/cryptocurrent/ccminer) | [cbuchner1/ccminer](https://github.com/cbuchner1/ccminer) | Christian Buchner's & Christian H.'s CUDA miner project | 289 | C++ |
-| [freecoin](https://github.com/cryptocurrent/freecoin) | [Commonfare-net/macao-social-wallet](https://github.com/Commonfare-net/macao-social-wallet) | Simple Social Wallet made without javascript using the Freecoin toolkit | 111 | Clojure |
+| [ccminer](https://github.com/cryptocurrent/ccminer) | [cbuchner1/ccminer](https://github.com/cbuchner1/ccminer) | Christian Buchner's & Christian H.'s CUDA miner project | 291 | C++ |
+| [freecoin](https://github.com/cryptocurrent/freecoin) | [Commonfare-net/macao-social-wallet](https://github.com/Commonfare-net/macao-social-wallet) | Simple Social Wallet made without javascript using the Freecoin toolkit | 110 | Clojure |
 | [orion](https://github.com/cryptocurrent/orion) | [Consensys-inc-archive/orion](https://github.com/Consensys-inc-archive/orion) 📦 | Orion is a PegaSys component for doing private transactions | 90 | Java |
 | [bitsquare_market](https://github.com/cryptocurrent/bitsquare_market) | [dan-da/bitsquare_market](https://github.com/dan-da/bitsquare_market) | A simple web interface to view bitsquare markets | 3 | PHP |
-| [dash](https://github.com/cryptocurrent/dash) | [dashpay/dash](https://github.com/dashpay/dash) | Dash - Reinventing Cryptocurrency | 1,540 | C++ |
-| [dowse](https://github.com/cryptocurrent/dowse) | [dyne/dowse](https://github.com/dyne/dowse) | The Awareness Hub for the Internet of Things | 168 | C |
+| [dash](https://github.com/cryptocurrent/dash) | [dashpay/dash](https://github.com/dashpay/dash) | Dash - Reinventing Cryptocurrency | 1,538 | C++ |
+| [dowse](https://github.com/cryptocurrent/dowse) | [dyne/dowse](https://github.com/dyne/dowse) | The Awareness Hub for the Internet of Things | 169 | C |
 | [dynebolic](https://github.com/cryptocurrent/dynebolic) | [dyne/dynebolic-upstream](https://github.com/dyne/dynebolic-upstream) | dyne:bolic is a nomadic operating system, 100% Free, based on GNU/Linux | 37 | Shell |
-| [sup](https://github.com/cryptocurrent/sup) | [dyne/sup](https://github.com/dyne/sup) | a "small is beautiful" tool for UNIX privilege escalation | 61 | C |
+| [sup](https://github.com/cryptocurrent/sup) | [dyne/sup](https://github.com/dyne/sup) | a "small is beautiful" tool for UNIX privilege escalation | 62 | C |
 | [zuper](https://github.com/cryptocurrent/zuper) | [dyne/zuper](https://github.com/dyne/zuper) | Zsh Ultimate Programmer's Extensions Refurbished | 9 | Shell |
-| [lightning](https://github.com/cryptocurrent/lightning) | [ElementsProject/lightning](https://github.com/ElementsProject/lightning) | Core Lightning — Lightning Network implementation focusing on spec compliance and performance | 3,097 | C |
-| [cpp-ethereum](https://github.com/cryptocurrent/cpp-ethereum) | [ethereum/aleth](https://github.com/ethereum/aleth) 📦 | Aleth – Ethereum C++ client, tools and libraries | 3,965 | C++ |
-| [go-ethereum](https://github.com/cryptocurrent/go-ethereum) | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | Go implementation of the Ethereum protocol | 51,374 | Go |
-| [meteor-dapp-wallet](https://github.com/cryptocurrent/meteor-dapp-wallet) | [ethereum/meteor-dapp-wallet](https://github.com/ethereum/meteor-dapp-wallet) 📦 | This is an archived repository of one of the early Ethereum wallets. | 598 | JavaScript |
-| [mist](https://github.com/cryptocurrent/mist) | [ethereum/mist](https://github.com/ethereum/mist) 📦 | [DEPRECATED] Mist. Browse and use Ðapps on the Ethereum network. | 7,422 | JavaScript |
+| [lightning](https://github.com/cryptocurrent/lightning) | [ElementsProject/lightning](https://github.com/ElementsProject/lightning) | Core Lightning — Lightning Network implementation focusing on spec compliance and performance | 3,105 | C |
+| [cpp-ethereum](https://github.com/cryptocurrent/cpp-ethereum) | [ethereum/aleth](https://github.com/ethereum/aleth) 📦 | Aleth – Ethereum C++ client, tools and libraries | 3,957 | C++ |
+| [go-ethereum](https://github.com/cryptocurrent/go-ethereum) | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | Go implementation of the Ethereum protocol | 51,504 | Go |
+| [meteor-dapp-wallet](https://github.com/cryptocurrent/meteor-dapp-wallet) | [ethereum/meteor-dapp-wallet](https://github.com/ethereum/meteor-dapp-wallet) 📦 | This is an archived repository of one of the early Ethereum wallets. | 596 | JavaScript |
+| [mist](https://github.com/cryptocurrent/mist) | [ethereum/mist](https://github.com/ethereum/mist) 📦 | [DEPRECATED] Mist. Browse and use Ðapps on the Ethereum network. | 7,410 | JavaScript |
 | [vim-solidity](https://github.com/cryptocurrent/vim-solidity) | [ethereum/vim-solidity](https://github.com/ethereum/vim-solidity) 📦 | Vim syntax file for solidity | 20 | Vim script |
 | [webthree-helpers](https://github.com/cryptocurrent/webthree-helpers) | [ethereum/webthree-helpers](https://github.com/ethereum/webthree-helpers) | Former home of webthree-helpers (part of cpp-ethereum) | 12 | C |
-| [webthree-umbrella](https://github.com/cryptocurrent/webthree-umbrella) | [ethereum/webthree-umbrella](https://github.com/ethereum/webthree-umbrella) 📦 | Former home of cpp-ethereum (Oct 2015 to Aug 2016) | 486 | Shell |
+| [webthree-umbrella](https://github.com/cryptocurrent/webthree-umbrella) | [ethereum/webthree-umbrella](https://github.com/ethereum/webthree-umbrella) 📦 | Former home of cpp-ethereum (Oct 2015 to Aug 2016) | 485 | Shell |
 | [bitid](https://github.com/cryptocurrent/bitid) | [eXcomm/bitid](https://github.com/eXcomm/bitid) | Bitcoin Authentication Open Protocol | 0 | — |
 | [i2pd](https://github.com/cryptocurrent/i2pd) | [eXcomm/i2pd](https://github.com/eXcomm/i2pd) | Full C++ implementation of I2P client | 0 | C++ |
 | [letsencrypt](https://github.com/cryptocurrent/letsencrypt) | [eXcomm/letsencrypt](https://github.com/eXcomm/letsencrypt) | This Let's Encrypt repo is an ACME client that can obtain certs and extensibly update server configurations (currently supports Apache on .deb based systems, nginx support coming soon) | 0 | Python |
 | [unetbootin](https://github.com/cryptocurrent/unetbootin) | [eXcomm/unetbootin](https://github.com/eXcomm/unetbootin) | UNetbootin installs Linux/BSD distributions to a partition or USB drive | 0 | C++ |
 | [ZeroNet](https://github.com/cryptocurrent/ZeroNet) | [eXcomm/ZeroNet](https://github.com/eXcomm/ZeroNet) | ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network | 0 | Python |
-| [cryptonote-generator](https://github.com/cryptocurrent/cryptonote-generator) | [forknote/cryptonote-generator](https://github.com/forknote/cryptonote-generator) | Generate Cryptonote coin with 1 command | 110 | Shell |
-| [dashcoin](https://github.com/cryptocurrent/dashcoin) | [forknote/dashcoin](https://github.com/forknote/dashcoin) | Dashcoin with hardcoded values | 19 | C++ |
+| [cryptonote-generator](https://github.com/cryptocurrent/cryptonote-generator) | [forknote/cryptonote-generator](https://github.com/forknote/cryptonote-generator) | Generate Cryptonote coin with 1 command | 111 | Shell |
+| [dashcoin](https://github.com/cryptocurrent/dashcoin) | [forknote/dashcoin](https://github.com/forknote/dashcoin) | Dashcoin with hardcoded values | 18 | C++ |
 | [cryptocat](https://github.com/cryptocurrent/cryptocat) | [glamrock/cryptocat](https://github.com/glamrock/cryptocat) | webchat with encryption features | 6 | JavaScript |
-| [golem](https://github.com/cryptocurrent/golem) | [golemfactory/clay](https://github.com/golemfactory/clay) 📦 | Golem is creating a global market for computing power. | 2,876 | Python |
-| [http-extensions](https://github.com/cryptocurrent/http-extensions) | [httpwg/http-extensions](https://github.com/httpwg/http-extensions) | HTTP Extensions in progress | 497 | XSLT |
-| [docs](https://github.com/cryptocurrent/docs) | [hyperboria/docs](https://github.com/hyperboria/docs) | Documentation for cjdns and Hyperboria | 198 | JavaScript |
+| [golem](https://github.com/cryptocurrent/golem) | [golemfactory/clay](https://github.com/golemfactory/clay) 📦 | Golem is creating a global market for computing power. | 2,869 | Python |
+| [http-extensions](https://github.com/cryptocurrent/http-extensions) | [httpwg/http-extensions](https://github.com/httpwg/http-extensions) | HTTP Extensions in progress | 499 | XSLT |
+| [docs](https://github.com/cryptocurrent/docs) | [hyperboria/docs](https://github.com/hyperboria/docs) | Documentation for cjdns and Hyperboria | 201 | JavaScript |
 | [darkcoin-cpuminer-1.2c](https://github.com/cryptocurrent/darkcoin-cpuminer-1.2c) | [ig0tik3d/darkcoin-cpuminer-1.2c](https://github.com/ig0tik3d/darkcoin-cpuminer-1.2c) | darkcoin-cpuminer-1.2c | 48 | C |
-| [ipfs](https://github.com/cryptocurrent/ipfs) | [ipfs/ipfs](https://github.com/ipfs/ipfs) | Peer-to-peer hypermedia protocol | 23,063 | — |
+| [ipfs](https://github.com/cryptocurrent/ipfs) | [ipfs/ipfs](https://github.com/ipfs/ipfs) | Peer-to-peer hypermedia protocol | 23,056 | — |
 | [copay](https://github.com/cryptocurrent/copay) | [javascriptit/copay](https://github.com/javascriptit/copay) | A multisignature wallet. | 0 | JavaScript |
 | [icebox](https://github.com/cryptocurrent/icebox) | [javascriptit/icebox](https://github.com/javascriptit/icebox) | Lightwallet-powered cold storage solution | 0 | HTML |
 | [nvm](https://github.com/cryptocurrent/nvm) | [javascriptit/nvm](https://github.com/javascriptit/nvm) | Node Version Manager - Simple bash script to manage multiple active node.js versions | 0 | Shell |
@@ -152,26 +152,26 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [OS.js-v2](https://github.com/cryptocurrent/OS.js-v2) | [javascriptit/OS.js-v2](https://github.com/javascriptit/OS.js-v2) | JavaScript Cloud/Web Desktop Platform | 0 | JavaScript |
 | [peers](https://github.com/cryptocurrent/peers) | [javascriptit/peers](https://github.com/javascriptit/peers) | A geographically sorted list of public peering credentials for joining Hyperboria | 0 | JavaScript |
 | [remix](https://github.com/cryptocurrent/remix) | [javascriptit/remix](https://github.com/javascriptit/remix) | Ethereum IDE and tools for the web | 0 | JavaScript |
-| [jitsi](https://github.com/cryptocurrent/jitsi) | [jitsi/jitsi](https://github.com/jitsi/jitsi) | Jitsi is an audio/video and chat communicator that supports protocols such as SIP, XMPP/Jabber, IRC and many other useful features. | 4,343 | Java |
-| [jitsi-videobridge](https://github.com/cryptocurrent/jitsi-videobridge) | [jitsi/jitsi-videobridge](https://github.com/jitsi/jitsi-videobridge) | Jitsi Videobridge is a WebRTC compatible video router or SFU that lets build highly scalable video conferencing infrastructure (i.e., up to hundreds of conferences per server). | 3,106 | Java |
-| [awesome-machine-learning](https://github.com/cryptocurrent/awesome-machine-learning) | [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) | A curated list of awesome Machine Learning frameworks, libraries and software. | 74,484 | Python |
+| [jitsi](https://github.com/cryptocurrent/jitsi) | [jitsi/jitsi](https://github.com/jitsi/jitsi) | Jitsi is an audio/video and chat communicator that supports protocols such as SIP, XMPP/Jabber, IRC and many other useful features. | 4,360 | Java |
+| [jitsi-videobridge](https://github.com/cryptocurrent/jitsi-videobridge) | [jitsi/jitsi-videobridge](https://github.com/jitsi/jitsi-videobridge) | Jitsi Videobridge is a WebRTC compatible video router or SFU that lets build highly scalable video conferencing infrastructure (i.e., up to hundreds of conferences per server). | 3,116 | Java |
+| [awesome-machine-learning](https://github.com/cryptocurrent/awesome-machine-learning) | [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) | A curated list of awesome Machine Learning frameworks, libraries and software. | 75,004 | Python |
 | [sph-sgminer_x11mod](https://github.com/cryptocurrent/sph-sgminer_x11mod) | [lasybear/sph-sgminer_x11mod](https://github.com/lasybear/sph-sgminer_x11mod) | This is a multi-threaded multi-pool GPU miner with ATI GPU monitoring, (over)clocking and fanspeed support for scrypt-based coins. It is based on cgminer by Con Kolivas (ckolivas), which is in turn based on cpuminer by… | 40 | C |
-| [website](https://github.com/cryptocurrent/website) | [letsencrypt/website](https://github.com/letsencrypt/website) | Let's Encrypt Website and Documentation | 909 | CSS |
+| [website](https://github.com/cryptocurrent/website) | [letsencrypt/website](https://github.com/letsencrypt/website) | Let's Encrypt Website and Documentation | 915 | CSS |
 | [Land-Registery-And-Deeding](https://github.com/cryptocurrent/Land-Registery-And-Deeding) | [lightchain/Land-Registery-And-Deeding](https://github.com/lightchain/Land-Registery-And-Deeding) | Intro | 0 | — |
-| [lightning-onion](https://github.com/cryptocurrent/lightning-onion) | [lightningnetwork/lightning-onion](https://github.com/lightningnetwork/lightning-onion) | Onion Routed Micropayments for the Lightning Network | 415 | Go |
-| [lnd](https://github.com/cryptocurrent/lnd) | [lightningnetwork/lnd](https://github.com/lightningnetwork/lnd) | Lightning Network Daemon ⚡️ | 8,196 | Go |
-| [mate-calc](https://github.com/cryptocurrent/mate-calc) | [mate-desktop/mate-calc](https://github.com/mate-desktop/mate-calc) | Calculator for MATE | 46 | C |
-| [MEGAsync](https://github.com/cryptocurrent/MEGAsync) | [meganz/MEGAsync](https://github.com/meganz/MEGAsync) | Easy automated syncing between your computers and your MEGA Cloud Drive | 1,905 | C++ |
-| [meteor](https://github.com/cryptocurrent/meteor) | [meteor/meteor](https://github.com/meteor/meteor) | Meteor, the JavaScript App Platform | 44,803 | JavaScript |
-| [monero-gui](https://github.com/cryptocurrent/monero-gui) | [monero-project/monero-gui](https://github.com/monero-project/monero-gui) | Monero: the secure, private, untraceable cryptocurrency | 2,301 | QML |
-| [etherwallet](https://github.com/cryptocurrent/etherwallet) | [MyEtherWallet/etherwallet](https://github.com/MyEtherWallet/etherwallet) 📦 | - etherwallet-vX.X.X.X.zip is the smaller package containing the gh-pages branch aka MyEtherWallet.com - chrome-extension-vX.X.X.X.zip is the chrome extension package - source code is the full source for developers to… | 2,323 | JavaScript |
+| [lightning-onion](https://github.com/cryptocurrent/lightning-onion) | [lightningnetwork/lightning-onion](https://github.com/lightningnetwork/lightning-onion) | Onion Routed Micropayments for the Lightning Network | 418 | Go |
+| [lnd](https://github.com/cryptocurrent/lnd) | [lightningnetwork/lnd](https://github.com/lightningnetwork/lnd) | Lightning Network Daemon ⚡️ | 8,230 | Go |
+| [mate-calc](https://github.com/cryptocurrent/mate-calc) | [mate-desktop/mate-calc](https://github.com/mate-desktop/mate-calc) | Calculator for MATE | 51 | C |
+| [MEGAsync](https://github.com/cryptocurrent/MEGAsync) | [meganz/MEGAsync](https://github.com/meganz/MEGAsync) | Easy automated syncing between your computers and your MEGA Cloud Drive | 1,936 | C++ |
+| [meteor](https://github.com/cryptocurrent/meteor) | [meteor/meteor](https://github.com/meteor/meteor) | Meteor, the JavaScript App Platform | 44,782 | JavaScript |
+| [monero-gui](https://github.com/cryptocurrent/monero-gui) | [monero-project/monero-gui](https://github.com/monero-project/monero-gui) | Monero: the secure, private, untraceable cryptocurrency | 2,361 | QML |
+| [etherwallet](https://github.com/cryptocurrent/etherwallet) | [MyEtherWallet/etherwallet](https://github.com/MyEtherWallet/etherwallet) 📦 | - etherwallet-vX.X.X.X.zip is the smaller package containing the gh-pages branch aka MyEtherWallet.com - chrome-extension-vX.X.X.X.zip is the chrome extension package - source code is the full source for developers to… | 2,319 | JavaScript |
 | [nameid](https://github.com/cryptocurrent/nameid) | [namecoin/nameid](https://github.com/namecoin/nameid) | With namecoin, you can register names corresponding to online identities of the form "id/something", which can hold your email address, real name, other contact info, public key fingerprints, or whatever else you… | 9 | PHP |
 | [wiki](https://github.com/cryptocurrent/wiki) | [namecoin/wiki](https://github.com/namecoin/wiki) | Namecoin Wiki "Git" - The Namecoin wiki has moved to: | 39 | — |
-| [SIMP](https://github.com/cryptocurrent/SIMP) | [NationalSecurityAgency/SIMP](https://github.com/NationalSecurityAgency/SIMP) 📦 | A system automation and configuration management stack targeted toward operational flexibility and policy compliance. | 1,337 | Ruby |
+| [SIMP](https://github.com/cryptocurrent/SIMP) | [NationalSecurityAgency/SIMP](https://github.com/NationalSecurityAgency/SIMP) 📦 | A system automation and configuration management stack targeted toward operational flexibility and policy compliance. | 1,343 | Ruby |
 | [sgminer](https://github.com/cryptocurrent/sgminer) | [nicehash/sgminer](https://github.com/nicehash/sgminer) 📦 | OpenCL GPU miner | 159 | C |
-| [node](https://github.com/cryptocurrent/node) | [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | 122,162 | JavaScript |
-| [node-v0.x-archive](https://github.com/cryptocurrent/node-v0.x-archive) | [nodejs/node-v0.x-archive](https://github.com/nodejs/node-v0.x-archive) 📦 | Moved to https://github.com/nodejs/node | 34,268 | — |
-| [OpenBazaar-Server](https://github.com/cryptocurrent/OpenBazaar-Server) | [OpenBazaar/OpenBazaar-Server](https://github.com/OpenBazaar/OpenBazaar-Server) 📦 | (Deprecated) OpenBazaar 1.0 Server daemon for communication with OpenBazaar-Client | 602 | Python |
+| [node](https://github.com/cryptocurrent/node) | [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | 123,654 | JavaScript |
+| [node-v0.x-archive](https://github.com/cryptocurrent/node-v0.x-archive) | [nodejs/node-v0.x-archive](https://github.com/nodejs/node-v0.x-archive) 📦 | Moved to https://github.com/nodejs/node | 34,255 | — |
+| [OpenBazaar-Server](https://github.com/cryptocurrent/OpenBazaar-Server) | [OpenBazaar/OpenBazaar-Server](https://github.com/OpenBazaar/OpenBazaar-Server) 📦 | (Deprecated) OpenBazaar 1.0 Server daemon for communication with OpenBazaar-Client | 600 | Python |
 | [bitauth](https://github.com/cryptocurrent/bitauth) | [openbazarrclone/bitauth](https://github.com/openbazarrclone/bitauth) | Authenticate with web services utilizing the same strategy as Bitcoin. | 0 | JavaScript |
 | [jitsi-meet](https://github.com/cryptocurrent/jitsi-meet) | [openbazarrclone/jitsi-meet](https://github.com/openbazarrclone/jitsi-meet) | Jitsi Videobridge meets WebRTC | 0 | JavaScript |
 | [pantheon](https://github.com/cryptocurrent/pantheon) | [PegaSysEng/pantheon](https://github.com/PegaSysEng/pantheon) 📦 | An enterprise-grade Java-based, Apache 2.0 licensed Ethereum client | 379 | Java |
@@ -179,19 +179,18 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [wlox](https://github.com/cryptocurrent/wlox) | [phpsource/wlox](https://github.com/phpsource/wlox) | Fully functional multi-currency Bitcoin exchange, adaptable to other cryptocurrencies. | 0 | — |
 | [woocommerce](https://github.com/cryptocurrent/woocommerce) | [phpsource/woocommerce](https://github.com/phpsource/woocommerce) | An open source eCommerce plugin for WordPress created by WooThemes. | 0 | PHP |
 | [woocommerce-gateway-stripe](https://github.com/cryptocurrent/woocommerce-gateway-stripe) | [phpsource/woocommerce-gateway-stripe](https://github.com/phpsource/woocommerce-gateway-stripe) | The official Stripe Payment Gateway for WooCommerce | 0 | PHP |
-| [cpuminer](https://github.com/cryptocurrent/cpuminer) | [pooler/cpuminer](https://github.com/pooler/cpuminer) | CPU miner for Litecoin and Bitcoin | 3,010 | Assembly |
+| [cpuminer](https://github.com/cryptocurrent/cpuminer) | [pooler/cpuminer](https://github.com/pooler/cpuminer) 📦 | CPU miner for Litecoin and Bitcoin | 3,007 | Assembly |
 | [zcash-swing-wallet-ui](https://github.com/cryptocurrent/zcash-swing-wallet-ui) | [privatenode/zcash-swing-wallet-ui](https://github.com/privatenode/zcash-swing-wallet-ui) | ZCash Desktop GUI Wallet | 1 | Java |
-| [TorChat](https://github.com/cryptocurrent/TorChat) | [prof7bit/TorChat](https://github.com/prof7bit/TorChat) | Decentralized anonymous instant messenger on top of Tor Hidden Services | 1,000 | Pascal |
-| [browser-solidity](https://github.com/cryptocurrent/browser-solidity) | [remix-project-org/remix-ide](https://github.com/remix-project-org/remix-ide) | Documentation for Remix IDE | 2,352 | JavaScript |
+| [TorChat](https://github.com/cryptocurrent/TorChat) | [prof7bit/TorChat](https://github.com/prof7bit/TorChat) | Decentralized anonymous instant messenger on top of Tor Hidden Services | 1,001 | Pascal |
+| [browser-solidity](https://github.com/cryptocurrent/browser-solidity) | [remix-project-org/remix-ide](https://github.com/remix-project-org/remix-ide) | Documentation for Remix IDE | 2,354 | JavaScript |
 | [shapeshift-lens](https://github.com/cryptocurrent/shapeshift-lens) | [Roverok/shapeshift-lens](https://github.com/Roverok/shapeshift-lens) | shapeshift-lens =============== | 0 | JavaScript |
 | [bitcoin-price-ticker](https://github.com/cryptocurrent/bitcoin-price-ticker) | [sebaslogen/bitcoin-price-ticker](https://github.com/sebaslogen/bitcoin-price-ticker) | Bitcoin Price Ticker Firefox Addon with multiple price sources and configuration options | 41 | JavaScript |
 | [bitcore-mnemonic](https://github.com/cryptocurrent/bitcore-mnemonic) | [sekure/bitcore-mnemonic](https://github.com/sekure/bitcore-mnemonic) | BIP39 Mnemonics implemented for Bitcore | 0 | JavaScript |
 | [pybitcoin](https://github.com/cryptocurrent/pybitcoin) | [stacks-archive/pybitcoin](https://github.com/stacks-archive/pybitcoin) 📦 | A Bitcoin python library for private + public keys, addresses, transactions, & RPC | 282 | Python |
-| [KomodoPaperWalletGenerator](https://github.com/cryptocurrent/KomodoPaperWalletGenerator) | [SuperNETorg/KomodoPaperWalletGenerator](https://github.com/SuperNETorg/KomodoPaperWalletGenerator) 📦 | Paper Wallet Generator for SuperNET supported coins | 15 | HTML |
 | [bitjws](https://github.com/cryptocurrent/bitjws) | [TAPPGuild/bitjws](https://github.com/TAPPGuild/bitjws) | JWS using Bitcoin message signing | 3 | Python |
-| [Tor2web](https://github.com/cryptocurrent/Tor2web) | [tor2web/Tor2web](https://github.com/tor2web/Tor2web) | Tor2web is an HTTP proxy software that enables access to  Tor Hidden Services by mean of common web browsers | 758 | Python |
-| [nodejs-verge](https://github.com/cryptocurrent/nodejs-verge) | [vergecurrency/nodejs-verge](https://github.com/vergecurrency/nodejs-verge) | a nodejs client for VERGE | 55 | TypeScript |
-| [Bitmarkets](https://github.com/cryptocurrent/Bitmarkets) | [VoluntaryLabs/Bitmarkets](https://github.com/VoluntaryLabs/Bitmarkets) | OSX app for Bitmarkets decentralized marketplace | 110 | Objective-C |
+| [Tor2web](https://github.com/cryptocurrent/Tor2web) | [tor2web/Tor2web](https://github.com/tor2web/Tor2web) | Tor2web is an HTTP proxy software that enables access to  Tor Hidden Services by mean of common web browsers | 765 | Python |
+| [nodejs-verge](https://github.com/cryptocurrent/nodejs-verge) | [vergecurrency/nodejs-verge](https://github.com/vergecurrency/nodejs-verge) | a nodejs client for VERGE | 54 | TypeScript |
+| [Bitmarkets](https://github.com/cryptocurrent/Bitmarkets) | [VoluntaryLabs/Bitmarkets](https://github.com/VoluntaryLabs/Bitmarkets) | OSX app for Bitmarkets decentralized marketplace | 109 | Objective-C |
 | [spectre](https://github.com/cryptocurrent/spectre) | [zgreat/spectre](https://github.com/zgreat/spectre) | Main repo for Spectrecoin | 0 | C |
 | [0x.js](https://github.com/cryptocurrent/0x.js) | _upstream no longer available_ | 0x protocol TypeScript monorepo |  | TypeScript |
 | [aeon](https://github.com/cryptocurrent/aeon) | _upstream no longer available_ | Aeon coin sources |  | C++ |
@@ -207,6 +206,7 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [electrum-xvg-tor](https://github.com/cryptocurrent/electrum-xvg-tor) | _upstream no longer available_ | XVG TOR Electrum Client for connecting to the VERGE XVG TOR Electrum Server |  | Python |
 | [gpg4usb](https://github.com/cryptocurrent/gpg4usb) | _upstream no longer available_ | gpg4usb is an easy to use portable editor to encrypt and decrypt with gnupg. Homepage: http://www.gpg4usb.org |  | C++ |
 | [kali-arm-build-scripts](https://github.com/cryptocurrent/kali-arm-build-scripts) | _upstream no longer available_ | Kali Linux ARM build scripts |  | Shell |
+| [KomodoPaperWalletGenerator](https://github.com/cryptocurrent/KomodoPaperWalletGenerator) | _upstream no longer available_ | Paper Wallet Generator for SuperNET supported coins |  | HTML |
 | [lazykali](https://github.com/cryptocurrent/lazykali) | _upstream no longer available_ | Automatically exported from code.google.com/p/lazykali |  | Shell |
 | [lemonade-stand](https://github.com/cryptocurrent/lemonade-stand) | _upstream no longer available_ | — |  | JavaScript |
 | [lightning-app](https://github.com/cryptocurrent/lightning-app) | _upstream no longer available_ | Cross-platform Lightning Application |  | JavaScript |

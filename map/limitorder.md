@@ -26,15 +26,15 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [honeyswap-limit-order-contracts](https://github.com/limitorder/honeyswap-limit-order-contracts) | [1Hive/honeyswap-limit-order-contracts](https://github.com/1Hive/honeyswap-limit-order-contracts) | Contracts for limit orders on Honeyswap | 3 | Solidity |
-| [limit-order-settlement](https://github.com/limitorder/limit-order-settlement) | [1inch/fusion-protocol](https://github.com/1inch/fusion-protocol) | 1inch limit order settlement | 69 | JavaScript |
-| [limit-order-protocol](https://github.com/limitorder/limit-order-protocol) | [1inch/limit-order-protocol](https://github.com/1inch/limit-order-protocol) | 1inch limit order protocol | 312 | JavaScript |
-| [solo](https://github.com/limitorder/solo) | [dydxprotocol/solo](https://github.com/dydxprotocol/solo) 📦 | dYdX V2 Margin Trading Protocol | 429 | TypeScript |
+| [honeyswap-limit-order-contracts](https://github.com/limitorder/honeyswap-limit-order-contracts) | [1Hive/honeyswap-limit-order-contracts](https://github.com/1Hive/honeyswap-limit-order-contracts) 📦 | Contracts for limit orders on Honeyswap | 3 | Solidity |
+| [limit-order-settlement](https://github.com/limitorder/limit-order-settlement) | [1inch/fusion-protocol](https://github.com/1inch/fusion-protocol) | 1inch limit order settlement | 70 | JavaScript |
+| [limit-order-protocol](https://github.com/limitorder/limit-order-protocol) | [1inch/limit-order-protocol](https://github.com/1inch/limit-order-protocol) | 1inch limit order protocol | 315 | JavaScript |
+| [solo](https://github.com/limitorder/solo) | [dydxprotocol/solo](https://github.com/dydxprotocol/solo) 📦 | dYdX V2 Margin Trading Protocol | 427 | TypeScript |
 | [default-token-list](https://github.com/limitorder/default-token-list) | [orbs-network/default-token-list](https://github.com/orbs-network/default-token-list) | ◦ The Uniswap default token list | 1 | JavaScript |
 | [graphical-assets](https://github.com/limitorder/graphical-assets) | [orbs-network/graphical-assets](https://github.com/orbs-network/graphical-assets) | Holds generally accessible graphical assets such as token logo etc | 0 | — |
 | [twap](https://github.com/limitorder/twap) | [orbs-network/twap](https://github.com/orbs-network/twap) | Time-Weighted Average Price orders on any DEX | 35 | Solidity |
-| [twap-quickswap-ui-alpha](https://github.com/limitorder/twap-quickswap-ui-alpha) | [orbs-network/twap-quickswap-ui-alpha](https://github.com/orbs-network/twap-quickswap-ui-alpha) | TWAP: Quickswap UI Fork | 0 | TypeScript |
-| [quantstats](https://github.com/limitorder/quantstats) | [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats) | Portfolio analytics for quants, written in Python | 7,663 | Python |
+| [twap-quickswap-ui-alpha](https://github.com/limitorder/twap-quickswap-ui-alpha) | [orbs-network/twap-quickswap-ui-alpha](https://github.com/orbs-network/twap-quickswap-ui-alpha) 📦 | TWAP: Quickswap UI Fork | 0 | TypeScript |
+| [quantstats](https://github.com/limitorder/quantstats) | [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats) | Portfolio analytics for quants, written in Python | 8,006 | Python |
 | [Pancakeswap-and-uniswap-trading-bot](https://github.com/limitorder/Pancakeswap-and-uniswap-trading-bot) | [solyasa/Pancakeswap-and-uniswap-trading-bot](https://github.com/solyasa/Pancakeswap-and-uniswap-trading-bot) | A Pancakeswap and Uniswap trading client (and bot) with limit orders, marker orders, stop-loss, custom gas strategies, a GUI and much more. | 5 | Python |
 | [limit-order](https://github.com/limitorder/limit-order) | [sushiswap/limit-order](https://github.com/sushiswap/limit-order) | sushiswap limit order | 18 | Solidity |
 | [sushiswap-settlement](https://github.com/limitorder/sushiswap-settlement) | [sushiswap/sushiswap-settlement](https://github.com/sushiswap/sushiswap-settlement) | Solidity contracts to enable limit orders on Sushiswap | 54 | Solidity |

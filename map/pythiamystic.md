@@ -42,17 +42,17 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [helia](https://github.com/PYTHIAMYSTIC/helia) | [ipfs/helia](https://github.com/ipfs/helia) | An implementation of IPFS in TypeScript | 1,350 | TypeScript |
-| [factory](https://github.com/PYTHIAMYSTIC/factory) | [oncyberio/factory](https://github.com/oncyberio/factory) | Smart contracts for Cyber Destinations (spaces digital artists and collectors can use to showcase their NFTs) | 96 | TypeScript |
+| [helia](https://github.com/PYTHIAMYSTIC/helia) | [ipfs/helia](https://github.com/ipfs/helia) | An implementation of IPFS in TypeScript | 1,366 | TypeScript |
+| [factory](https://github.com/PYTHIAMYSTIC/factory) | [oncyberio/factory](https://github.com/oncyberio/factory) | Smart contracts for Cyber Destinations (spaces digital artists and collectors can use to showcase their NFTs) | 95 | TypeScript |
 | [glTF-Transform](https://github.com/PYTHIAMYSTIC/glTF-Transform) | [oncyberio/glTF-Transform](https://github.com/oncyberio/glTF-Transform) | glTF 2.0 SDK for JavaScript, TypeScript, and Node.js. | 0 | TypeScript |
 | [gltftransform](https://github.com/PYTHIAMYSTIC/gltftransform) | [oncyberio/gltftransform](https://github.com/oncyberio/gltftransform) | glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js. | 3 | TypeScript |
 | [mysticalmarketplace](https://github.com/PYTHIAMYSTIC/mysticalmarketplace) | [oncyberio/oo-game-server-starter](https://github.com/oncyberio/oo-game-server-starter) | This is a template repo to create game servers for oo.gg games and design of the mysticalmarketplace | 1 | TypeScript |
 | [three.js](https://github.com/PYTHIAMYSTIC/three.js) | [oncyberio/three.js](https://github.com/oncyberio/three.js) | JavaScript 3D Library. | 3 | JavaScript |
-| [rainbowkit](https://github.com/PYTHIAMYSTIC/rainbowkit) | [rainbow-me/rainbowkit](https://github.com/rainbow-me/rainbowkit) | The best way to connect a wallet 🌈 🧰 | 2,834 | MDX |
-| [web3auth-pnp-example-telegram-nomodal](https://github.com/PYTHIAMYSTIC/web3auth-pnp-example-telegram-nomodal) | [Web3Auth/web3auth-examples](https://github.com/Web3Auth/web3auth-examples) | telegram-nomodal-example | 144 | TypeScript |
-| [web3auth-pnp-examples](https://github.com/PYTHIAMYSTIC/web3auth-pnp-examples) | [Web3Auth/web3auth-examples](https://github.com/Web3Auth/web3auth-examples) | Web3Auth & React Ethereum Example | 144 | TypeScript |
-| [web3auth-pnp-serverside-examples](https://github.com/PYTHIAMYSTIC/web3auth-pnp-serverside-examples) | [Web3Auth/web3auth-examples](https://github.com/Web3Auth/web3auth-examples) | web3auth server side example no modal | 144 | TypeScript |
-| [wagmi](https://github.com/PYTHIAMYSTIC/wagmi) | [wevm/wagmi](https://github.com/wevm/wagmi) | Reactive primitives for Ethereum apps | 6,752 | TypeScript |
+| [rainbowkit](https://github.com/PYTHIAMYSTIC/rainbowkit) | [rainbow-me/rainbowkit](https://github.com/rainbow-me/rainbowkit) | The best way to connect a wallet 🌈 🧰 | 2,836 | MDX |
+| [web3auth-pnp-example-telegram-nomodal](https://github.com/PYTHIAMYSTIC/web3auth-pnp-example-telegram-nomodal) | [Web3Auth/web3auth-examples](https://github.com/Web3Auth/web3auth-examples) | telegram-nomodal-example | 147 | TypeScript |
+| [web3auth-pnp-examples](https://github.com/PYTHIAMYSTIC/web3auth-pnp-examples) | [Web3Auth/web3auth-examples](https://github.com/Web3Auth/web3auth-examples) | Web3Auth & React Ethereum Example | 147 | TypeScript |
+| [web3auth-pnp-serverside-examples](https://github.com/PYTHIAMYSTIC/web3auth-pnp-serverside-examples) | [Web3Auth/web3auth-examples](https://github.com/Web3Auth/web3auth-examples) | web3auth server side example no modal | 147 | TypeScript |
+| [wagmi](https://github.com/PYTHIAMYSTIC/wagmi) | [wevm/wagmi](https://github.com/wevm/wagmi) | Reactive primitives for Ethereum apps | 6,774 | TypeScript |
 | [wordproof-timestamp](https://github.com/PYTHIAMYSTIC/wordproof-timestamp) | [wordproof/wordproof-timestamp](https://github.com/wordproof/wordproof-timestamp) | WordProof Timestamp Plugin for WordPress | 13 | PHP |
 
 ---

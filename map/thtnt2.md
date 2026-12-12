@@ -8,23 +8,25 @@
 
 **Domain:** [Chains, layers and interoperability](../ARCHIVE.md#chain) · **Website:** <https://ethglobal.com/events/hackfs2024>
 
-**51** repos · **3** original works · **48** research forks · 0 private 🔒
+**51** repos · **4** original works · **47** research forks · 0 private 🔒
 
 ## Concept
 
 - **Original work is written in:** 
-- **Research studies the work of:** [ChainSafe](https://github.com/ChainSafe) (23), [orbs-network](https://github.com/orbs-network) (13), [IPFSdapps](https://github.com/IPFSdapps) (7), [matter-labs](https://github.com/matter-labs) (2), [limitorder](https://github.com/limitorder) (1), [QuickSwap](https://github.com/QuickSwap) (1), [thTNT](https://github.com/thTNT) (1)
+- **Research studies the work of:** [ChainSafe](https://github.com/ChainSafe) (23), [orbs-network](https://github.com/orbs-network) (11), [IPFSdapps](https://github.com/IPFSdapps) (7), [limitorder](https://github.com/limitorder) (1), [matter-labs](https://github.com/matter-labs) (1), [matter-labs-archive](https://github.com/matter-labs-archive) (1), [QuickSwap](https://github.com/QuickSwap) (1), [thTNT](https://github.com/thTNT) (1), [Uniswap](https://github.com/Uniswap) (1)
 
-## Original works (3)
+## Original works (4)
 
 - **[.github](https://github.com/thTNT2/.github)** · [code](https://github.com/thTNT2/.github/tree/main)
   thTNT2 organization profile
+- **[orbs-v3-node-setup](https://github.com/thTNT2/orbs-v3-node-setup)** · [code](https://github.com/thTNT2/orbs-v3-node-setup/tree/main)
+  orbs node installer
 - **[README.md](https://github.com/thTNT2/README.md)** · [code](https://github.com/thTNT2/README.md/tree/main)
   collection of research code for EthGlobal HackFS research
 - **[service-status-telegram-bot](https://github.com/thTNT2/service-status-telegram-bot)** · [code](https://github.com/thTNT2/service-status-telegram-bot/tree/main)
   orbs service status telegram bot
 
-## Research forks (48)
+## Research forks (47)
 
 Each fork is research into the work of its upstream project. Sorted by the upstream studied.
 
@@ -37,7 +39,7 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [filecoindot](https://github.com/thTNT2/filecoindot) | [ChainSafe/filecoindot](https://github.com/ChainSafe/filecoindot) | Filecoin to substrate bridge | 27 | Rust |
 | [fvm-toolkit](https://github.com/thTNT2/fvm-toolkit) | [ChainSafe/fvm-toolkit](https://github.com/ChainSafe/fvm-toolkit) | FVM Development Toolkit | 2 | Rust |
 | [go-libp2p-noise](https://github.com/thTNT2/go-libp2p-noise) | [ChainSafe/go-libp2p-noise](https://github.com/ChainSafe/go-libp2p-noise) | Noise-libp2p handshake for go-libp2p | 7 | Go |
-| [ipfs-pump](https://github.com/thTNT2/ipfs-pump) | [ChainSafe/ipfs-pump](https://github.com/ChainSafe/ipfs-pump) 📦 | A tool to transfer data between IPFS nodes or storage | 3 | Go |
+| [ipfs-pump](https://github.com/thTNT2/ipfs-pump) | [ChainSafe/ipfs-pump](https://github.com/ChainSafe/ipfs-pump) 📦 | A tool to transfer data between IPFS nodes or storage | 2 | Go |
 | [js-libp2p](https://github.com/thTNT2/js-libp2p) | [ChainSafe/js-libp2p](https://github.com/ChainSafe/js-libp2p) | The JavaScript Implementation of libp2p networking stack. | 1 | JavaScript |
 | [js-libp2p-crypto](https://github.com/thTNT2/js-libp2p-crypto) | [ChainSafe/js-libp2p-crypto](https://github.com/ChainSafe/js-libp2p-crypto) | The libp2p crypto primitives, for Node.js and the Browser! | 1 | JavaScript |
 | [js-libp2p-floodsub](https://github.com/thTNT2/js-libp2p-floodsub) | [ChainSafe/js-libp2p-floodsub](https://github.com/ChainSafe/js-libp2p-floodsub) | Also known as pubsub-flood or just dumbsub, this implementation of pubsub focused on delivering an API for Publish/Subscribe, but with no CastTree Forming (it just floods the network). | 1 | JavaScript |
@@ -61,23 +63,22 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [web3uikit](https://github.com/thTNT2/web3uikit) | [IPFSdapps/web3uikit](https://github.com/IPFSdapps/web3uikit) | Lightweight reusable Web3 UI components for dapps. | 0 | TypeScript |
 | [xmtp-chat-app-nextjs](https://github.com/thTNT2/xmtp-chat-app-nextjs) | [IPFSdapps/xmtp-chat-app-nextjs](https://github.com/IPFSdapps/xmtp-chat-app-nextjs) | Real-time encrypted chat, built with XMTP and Next.js | 0 | TypeScript |
 | [twap](https://github.com/thTNT2/twap) | [limitorder/twap](https://github.com/limitorder/twap) | Time-Weighted Average Price orders on any DEX | 0 | TypeScript |
-| [zksync-wallet-vue](https://github.com/thTNT2/zksync-wallet-vue) | [matter-labs/zksync-wallet-vue](https://github.com/matter-labs/zksync-wallet-vue) | zkSync Lite web wallet | 502 | Vue |
-| [zksync-web-era-docs](https://github.com/thTNT2/zksync-web-era-docs) | [matter-labs/zksync-web-era-docs](https://github.com/matter-labs/zksync-web-era-docs) 📦 | zkSync Era Documentation | 961 | JavaScript |
+| [zksync-web-era-docs](https://github.com/thTNT2/zksync-web-era-docs) | [matter-labs-archive/zksync-web-era-docs](https://github.com/matter-labs-archive/zksync-web-era-docs) 📦 | zkSync Era Documentation | 956 | JavaScript |
+| [zksync-wallet-vue](https://github.com/thTNT2/zksync-wallet-vue) | [matter-labs/zksync-wallet-vue](https://github.com/matter-labs/zksync-wallet-vue) | zkSync Lite web wallet | 500 | Vue |
 | [boyarin](https://github.com/thTNT2/boyarin) | [orbs-network/boyarin](https://github.com/orbs-network/boyarin) | Management layer for Orbs node containers used to deploy virtual chains | 4 | Go |
-| [decentralized-npm](https://github.com/thTNT2/decentralized-npm) | [orbs-network/decentralized-npm](https://github.com/orbs-network/decentralized-npm) | [App Demo] NPM registry on blockchain with Orbs | 11 | JavaScript |
-| [opensea-order-poc](https://github.com/thTNT2/opensea-order-poc) | [orbs-network/opensea-order-poc](https://github.com/orbs-network/opensea-order-poc) | — | 0 | Solidity |
+| [decentralized-npm](https://github.com/thTNT2/decentralized-npm) | [orbs-network/decentralized-npm](https://github.com/orbs-network/decentralized-npm) 📦 | [App Demo] NPM registry on blockchain with Orbs | 11 | JavaScript |
+| [opensea-order-poc](https://github.com/thTNT2/opensea-order-poc) | [orbs-network/opensea-order-poc](https://github.com/orbs-network/opensea-order-poc) 📦 | — | 0 | Solidity |
 | [orbs-staking-contract](https://github.com/thTNT2/orbs-staking-contract) | [orbs-network/orbs-staking-contract](https://github.com/orbs-network/orbs-staking-contract) | Orbs staking contract on EVM used for Orbs Proof-of-Stake | 11 | JavaScript |
 | [orbs-staking-contract2](https://github.com/thTNT2/orbs-staking-contract2) | [orbs-network/orbs-staking-contract](https://github.com/orbs-network/orbs-staking-contract) | Orbs staking contract on EVM used for Orbs Proof-of-Stake | 11 | JavaScript |
 | [orbs-token](https://github.com/thTNT2/orbs-token) | [orbs-network/orbs-token](https://github.com/orbs-network/orbs-token) | The official Ethereum smart contracts for the Orbs Platform token | 7 | JavaScript |
 | [rewards-distributor-v2](https://github.com/thTNT2/rewards-distributor-v2) | [orbs-network/rewards-distributor-v2](https://github.com/orbs-network/rewards-distributor-v2) | Service, command-line and web UI for distributing rewards by validators in Orbs PoS v2 | 1 | TypeScript |
 | [signer-service](https://github.com/thTNT2/signer-service) | [orbs-network/signer-service](https://github.com/orbs-network/signer-service) | Signer service providing secure private key facilities to orbs-network-go | 2 | Go |
 | [ton-vote-contracts-sdk](https://github.com/thTNT2/ton-vote-contracts-sdk) | [orbs-network/ton-vote-contracts-sdk](https://github.com/orbs-network/ton-vote-contracts-sdk) | TypeScript SDK for interacting with ton.vote contracts - Decentralized DAO Governance for TON | 5 | TypeScript |
-| [twap-e2e](https://github.com/thTNT2/twap-e2e) | [orbs-network/twap-e2e](https://github.com/orbs-network/twap-e2e) | — | 1 | TypeScript |
-| [twap-ui](https://github.com/thTNT2/twap-ui) | [orbs-network/twap-ui](https://github.com/orbs-network/twap-ui) | quickswap frontend fork | 7 | TypeScript |
-| [UniswapX](https://github.com/thTNT2/UniswapX) | [orbs-network/UniswapX](https://github.com/orbs-network/UniswapX) | 🦄 Gasless ERC20 swap settlement protocol 🦄 | 0 | Solidity |
-| [orbs-v3-node-setup](https://github.com/thTNT2/orbs-v3-node-setup) | [orbs-network/v3-node-setup](https://github.com/orbs-network/v3-node-setup) | orbs node installer | 1 | Python |
-| [quickswap-interface-v2](https://github.com/thTNT2/quickswap-interface-v2) | [QuickSwap/interface-v2](https://github.com/QuickSwap/interface-v2) | New front-end interface of quickswap.exchange | 95 | TypeScript |
+| [twap-e2e](https://github.com/thTNT2/twap-e2e) | [orbs-network/twap-e2e](https://github.com/orbs-network/twap-e2e) 📦 | — | 1 | TypeScript |
+| [twap-ui](https://github.com/thTNT2/twap-ui) | [orbs-network/twap-ui](https://github.com/orbs-network/twap-ui) 📦 | quickswap frontend fork | 7 | TypeScript |
+| [quickswap-interface-v2](https://github.com/thTNT2/quickswap-interface-v2) | [QuickSwap/interface-v2](https://github.com/QuickSwap/interface-v2) | New front-end interface of quickswap.exchange | 94 | TypeScript |
 | [hardhat-plugin-multichain-deploy](https://github.com/thTNT2/hardhat-plugin-multichain-deploy) | [thTNT/hardhat-plugin-multichain-deploy](https://github.com/thTNT/hardhat-plugin-multichain-deploy) | multi-chain deployment with Hardhat and Sygma | 0 | Solidity |
+| [UniswapX](https://github.com/thTNT2/UniswapX) | [Uniswap/UniswapX](https://github.com/Uniswap/UniswapX) | 🦄 Gasless ERC20 swap settlement protocol 🦄 | 470 | Solidity |
 
 ---
 

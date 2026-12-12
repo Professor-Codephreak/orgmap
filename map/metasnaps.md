@@ -13,11 +13,11 @@
 ## Concept
 
 - **Original work is written in:** 
-- **Research studies the work of:** [algorandfoundation](https://github.com/algorandfoundation) (1), [blockchain-lab-um](https://github.com/blockchain-lab-um) (1), [cosmos](https://github.com/cosmos) (1), [filecoin-project](https://github.com/filecoin-project) (1), [Generative-Labs](https://github.com/Generative-Labs) (1), [pianity](https://github.com/pianity) (1), [shapeshift](https://github.com/shapeshift) (1), [snapdao](https://github.com/snapdao) (1), [THRUSTDeltaV](https://github.com/THRUSTDeltaV) (1), [trilitech](https://github.com/trilitech) (1)
+- **Research studies the work of:** [algorandfoundation](https://github.com/algorandfoundation) (1), [blockchain-lab-um](https://github.com/blockchain-lab-um) (1), [cosmos](https://github.com/cosmos) (1), [filecoin-project](https://github.com/filecoin-project) (1), [Generative-Labs](https://github.com/Generative-Labs) (1), [pianity](https://github.com/pianity) (1), [shapeshift](https://github.com/shapeshift) (1), [THRUSTDeltaV](https://github.com/THRUSTDeltaV) (1), [trilitech](https://github.com/trilitech) (1), [tuum-tech](https://github.com/tuum-tech) (1)
 
 ## Original works (1)
 
-- **[.github](https://github.com/metasnaps/.github)** · [code](https://github.com/metasnaps/.github/tree/main)
+- **[.github](https://github.com/metasnaps/.github)** · ★ 1 · [code](https://github.com/metasnaps/.github/tree/main)
   metamask snap extenstions for deltaverse
 
 ## Research forks (11)
@@ -26,17 +26,17 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [algo-metamask](https://github.com/metasnaps/algo-metamask) | [algorandfoundation/algo-metamask](https://github.com/algorandfoundation/algo-metamask) | Adds Algorand support to Metamask | 13 | JavaScript |
-| [masca](https://github.com/metasnaps/masca) | [blockchain-lab-um/masca](https://github.com/blockchain-lab-um/masca) | Snap for managing VCs and DIDs in MetaMask | 58 | TypeScript |
+| [algo-metamask](https://github.com/metasnaps/algo-metamask) | [algorandfoundation/algo-metamask](https://github.com/algorandfoundation/algo-metamask) | Adds Algorand support to Metamask | 15 | JavaScript |
+| [masca](https://github.com/metasnaps/masca) | [blockchain-lab-um/masca](https://github.com/blockchain-lab-um/masca) | Snap for managing VCs and DIDs in MetaMask | 59 | TypeScript |
 | [snap](https://github.com/metasnaps/snap) | [cosmos/snap](https://github.com/cosmos/snap) 📦 | Packages That Add Cosmos Support Into Metamask. The Cosmos is Expanding! | 40 | TypeScript |
-| [filsnap](https://github.com/metasnaps/filsnap) | [filecoin-project/filsnap](https://github.com/filecoin-project/filsnap) | ⨎  Metamask Filecoin Wallet | 20 | TypeScript |
+| [filsnap](https://github.com/metasnaps/filsnap) | [filecoin-project/filsnap](https://github.com/filecoin-project/filsnap) | ⨎  Metamask Filecoin Wallet | 21 | TypeScript |
 | [Web3MQ-Snap](https://github.com/metasnaps/Web3MQ-Snap) | [Generative-Labs/Web3MQ-Snap](https://github.com/Generative-Labs/Web3MQ-Snap) | Web3-native decentralized communication protocol. Encrypted, efficient and borderless. | 2 | TypeScript |
 | [arsnap](https://github.com/metasnaps/arsnap) | [pianity/arsnap](https://github.com/pianity/arsnap) | Arweave Snap for Metamask | 21 | TypeScript |
 | [metamask-snaps](https://github.com/metasnaps/metamask-snaps) | [shapeshift/metamask-snaps](https://github.com/shapeshift/metamask-snaps) | shapeshift interoperable metamask snap | 10 | TypeScript |
-| [btcsnap](https://github.com/metasnaps/btcsnap) | [snapdao/btcsnap](https://github.com/snapdao/btcsnap) | Manage your bitcoin with Metamask Flask and btcsnap | 62 | TypeScript |
 | [solflare-snap](https://github.com/metasnaps/solflare-snap) | [THRUSTDeltaV/solflare-snap](https://github.com/THRUSTDeltaV/solflare-snap) | solfare-snap solano metamask snap | 0 | JavaScript |
 | [tezos-metamask-snap](https://github.com/metasnaps/tezos-metamask-snap) | [trilitech/tezos-metamask-snap](https://github.com/trilitech/tezos-metamask-snap) | tezos metamask snap | 5 | TypeScript |
 | [identify](https://github.com/metasnaps/identify) | [tuum-tech/identify](https://github.com/tuum-tech/identify) | identify identity management metamask snap | 8 | TypeScript |
+| [btcsnap](https://github.com/metasnaps/btcsnap) | _upstream no longer available_ | Manage your bitcoin with Metamask Flask and btcsnap |  | — |
 
 ---
 

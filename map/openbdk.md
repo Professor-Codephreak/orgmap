@@ -33,7 +33,7 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [blockscout](https://github.com/openbdk/blockscout) | [blockscout/blockscout](https://github.com/blockscout/blockscout) | Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains. | 4,717 | Elixir |
+| [blockscout](https://github.com/openbdk/blockscout) | [blockscout/blockscout](https://github.com/blockscout/blockscout) | Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains. | 4,795 | Elixir |
 | [OpenBDK](https://github.com/openbdk/OpenBDK) | [LAIR3/BDK5](https://github.com/LAIR3/BDK5) | layer3 Blockchain Deployment Kit v5 TNT legacy-working-devnet #1 | 1 | Starlark |
 | [zilliqa-developer](https://github.com/openbdk/zilliqa-developer) | [Zilliqa/zilliqa-developer](https://github.com/Zilliqa/zilliqa-developer) | zilliqa developer tools including SDK ceres, devex, neosavant and oil | 2 | Java |
 

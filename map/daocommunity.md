@@ -11,7 +11,7 @@
 ## Concept
 
 - **Original work is written in:** JavaScript (1), Solidity (1)
-- **Research studies the work of:** [DAONOW](https://github.com/DAONOW) (11), [sky-ecosystem](https://github.com/sky-ecosystem) (5), [ArweaveTeam](https://github.com/ArweaveTeam) (3), [dautonomous](https://github.com/dautonomous) (3), [DeltaVerseDAO](https://github.com/DeltaVerseDAO) (3), [aragon](https://github.com/aragon) (2), [gnosisguild](https://github.com/gnosisguild) (2), [lendao](https://github.com/lendao) (2), [researchsolution](https://github.com/researchsolution) (2), [absurdiun](https://github.com/absurdiun) (1)
+- **Research studies the work of:** [DAONOW](https://github.com/DAONOW) (11), [sky-ecosystem](https://github.com/sky-ecosystem) (5), [ArweaveTeam](https://github.com/ArweaveTeam) (3), [dautonomous](https://github.com/dautonomous) (3), [DeltaVerseDAO](https://github.com/DeltaVerseDAO) (3), [aragon](https://github.com/aragon) (2), [lendao](https://github.com/lendao) (2), [researchsolution](https://github.com/researchsolution) (2), [zodiaceco](https://github.com/zodiaceco) (2), [absurdiun](https://github.com/absurdiun) (1)
 
 ## Original works (3)
 
@@ -31,11 +31,11 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [govern](https://github.com/DAOcommunity/govern) | [absurdiun/govern](https://github.com/absurdiun/govern) | 🦅 Optimistic DAOs | 0 | TypeScript |
 | [brownie](https://github.com/DAOcommunity/brownie) | [agregkit/brownie](https://github.com/agregkit/brownie) | A Python-based development and testing framework for smart contracts targeting the Ethereum Virtual Machine. | 0 | Python |
 | [contract](https://github.com/DAOcommunity/contract) | [aidanok/DAOGarden-Conracts](https://github.com/aidanok/DAOGarden-Conracts) | SmartWeave for DAOGarden | 0 | TypeScript |
-| [pyteal](https://github.com/DAOcommunity/pyteal) | [algorand/pyteal](https://github.com/algorand/pyteal) | Algorand Smart Contracts in Python | 288 | Python |
+| [pyteal](https://github.com/DAOcommunity/pyteal) | [algorand/pyteal](https://github.com/algorand/pyteal) | Algorand Smart Contracts in Python | 286 | Python |
 | [SolidityFlattery](https://github.com/DAOcommunity/SolidityFlattery) | [aquiladev/SolidityFlattery](https://github.com/aquiladev/SolidityFlattery) | Consolidates a solidity main file and all imports into one file | 0 | Go |
-| [aragon-core](https://github.com/DAOcommunity/aragon-core) | [aragon/osx](https://github.com/aragon/osx) | Aragon OSx Protocol | 106 | Solidity |
+| [aragon-core](https://github.com/DAOcommunity/aragon-core) | [aragon/osx](https://github.com/aragon/osx) | Aragon OSx Protocol | 107 | Solidity |
 | [whitepaper](https://github.com/DAOcommunity/whitepaper) | [aragon/whitepaper](https://github.com/aragon/whitepaper) 📦 | An opt-in digital jurisdiction for DAOs and sovereign individuals | 111 | — |
-| [arweave](https://github.com/DAOcommunity/arweave) | [ArweaveTeam/arweave](https://github.com/ArweaveTeam/arweave) | The Arweave server and App Developer Toolkit. | 1,077 | Erlang |
+| [arweave](https://github.com/DAOcommunity/arweave) | [ArweaveTeam/arweave](https://github.com/ArweaveTeam/arweave) | The Arweave server and App Developer Toolkit. | 1,087 | Erlang |
 | [docs.arweave.org-developers](https://github.com/DAOcommunity/docs.arweave.org-developers) | [ArweaveTeam/docs.arweave.org-developers](https://github.com/ArweaveTeam/docs.arweave.org-developers) | GitBook: docs.arweave.org | 40 | — |
 | [docs.arweave.org-info](https://github.com/DAOcommunity/docs.arweave.org-info) | [ArweaveTeam/docs.arweave.org-info](https://github.com/ArweaveTeam/docs.arweave.org-info) | GitBook: docs.arweave.org | 13 | Shell |
 | [moralis-poll](https://github.com/DAOcommunity/moralis-poll) | [ashbeech/moralis-poll](https://github.com/ashbeech/moralis-poll) | This Project is a fork of Ethereum Boilerplate and demostrates how you can build your own Web3 Ethereum Social Network. This project of course work on any EVM-compatible blockchain such as Polygon, Avalanche, Binance… | 59 | JavaScript |
@@ -66,20 +66,18 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [venus](https://github.com/DAOcommunity/venus) | [dyne/venus](https://github.com/dyne/venus) | Planet Venus is an awesome ‘river of news’ feed reader. It downloads news feeds published by web sites and aggregates their content together into a single combined feed, latest news first. | 2 | Python |
 | [web3-social-network-boilerplate](https://github.com/DAOcommunity/web3-social-network-boilerplate) | [ethereum-boilerplate/web3-social-network-boilerplate](https://github.com/ethereum-boilerplate/web3-social-network-boilerplate) | boilerplate | 133 | JavaScript |
 | [clarity-dao](https://github.com/DAOcommunity/clarity-dao) | [friedger/clarity-dao](https://github.com/friedger/clarity-dao) | DAO in Clarity | 23 | TypeScript |
-| [zodiac](https://github.com/DAOcommunity/zodiac) | [gnosisguild/zodiac](https://github.com/gnosisguild/zodiac) | A library for composable tooling for onchain entities | 482 | TypeScript |
-| [zodiac-modifier-roles](https://github.com/DAOcommunity/zodiac-modifier-roles) | [gnosisguild/zodiac-modifier-roles](https://github.com/gnosisguild/zodiac-modifier-roles) | Smart account toolkit for role-based access control | 142 | TypeScript |
-| [clarity-repl](https://github.com/DAOcommunity/clarity-repl) | [hirosystems/chainhook](https://github.com/hirosystems/chainhook) 📦 | Extract transactions from Stacks and Bitcoin and build event driven re-org resistant indexers and databases. | 161 | Rust |
+| [clarity-repl](https://github.com/DAOcommunity/clarity-repl) | [hirosystems/chainhook](https://github.com/hirosystems/chainhook) 📦 | Extract transactions from Stacks and Bitcoin and build event driven re-org resistant indexers and databases. | 162 | Rust |
 | [dao-smart-contract-with-nft](https://github.com/DAOcommunity/dao-smart-contract-with-nft) | [karangoraniya/dao-smart-contract-with-nft](https://github.com/karangoraniya/dao-smart-contract-with-nft) | DAO Smart Contract with Governance token ERC721 | 0 | JavaScript |
 | [open-money-market](https://github.com/DAOcommunity/open-money-market) | [lendao/open-money-market](https://github.com/lendao/open-money-market) | Open Token Lending On-Chain Protocol | 0 | TypeScript |
 | [snapshot](https://github.com/DAOcommunity/snapshot) | [lendao/snapshot](https://github.com/lendao/snapshot) | Off-chain gasless multi-governance client. Join us on Discord https://discord.snapshot.org | 0 | Vue |
 | [crowdloan-tools](https://github.com/DAOcommunity/crowdloan-tools) | [moonbeam-foundation/crowdloan-tools](https://github.com/moonbeam-foundation/crowdloan-tools) | — | 1 | TypeScript |
-| [openzeppelin-contracts](https://github.com/DAOcommunity/openzeppelin-contracts) | [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | OpenZeppelin Contracts is a library for secure smart contract development. | 27,256 | Solidity |
+| [openzeppelin-contracts](https://github.com/DAOcommunity/openzeppelin-contracts) | [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | OpenZeppelin Contracts is a library for secure smart contract development. | 27,390 | Solidity |
 | [quickswap-voting](https://github.com/DAOcommunity/quickswap-voting) | [QuickSwap/quickswap-voting](https://github.com/QuickSwap/quickswap-voting) | Quickswap voting contract. | 2 | TypeScript |
 | [hardhat-hackathon-boilerplate](https://github.com/DAOcommunity/hardhat-hackathon-boilerplate) | [researchsolution/hardhat-hackathon-boilerplate](https://github.com/researchsolution/hardhat-hackathon-boilerplate) | This repository contains a sample project that you can use as the starting point for your Ethereum project. It's also a great fit for learning the basics of smart contract development. | 0 | JavaScript |
 | [token-auction](https://github.com/DAOcommunity/token-auction) | [researchsolution/token-auction](https://github.com/researchsolution/token-auction) | Continuous Splitting Token Auction | 1 | Makefile |
-| [safe-modules](https://github.com/DAOcommunity/safe-modules) | [safe-fndn/safe-modules](https://github.com/safe-fndn/safe-modules) | A collection of modules that can be used with the Safe contract | 197 | TypeScript |
+| [safe-modules](https://github.com/DAOcommunity/safe-modules) | [safe-fndn/safe-modules](https://github.com/safe-fndn/safe-modules) | A collection of modules that can be used with the Safe contract | 199 | TypeScript |
 | [community-portal](https://github.com/DAOcommunity/community-portal) | [sky-ecosystem/community-portal](https://github.com/sky-ecosystem/community-portal) 📦 | The Community Development group's mandate is to directly foster the growth of the MakerDAO ecosystem by incentivizing our most motivated members. We do this through a series of initiatives that encourage people to… | 7 | JavaScript |
-| [developerguides](https://github.com/DAOcommunity/developerguides) | [sky-ecosystem/developerguides](https://github.com/sky-ecosystem/developerguides) 📦 | Developer guides to integrate with MakerDAO's smart contracts, SDKs, APIs, products, and partners | 685 | Shell |
+| [developerguides](https://github.com/DAOcommunity/developerguides) | [sky-ecosystem/developerguides](https://github.com/sky-ecosystem/developerguides) 📦 | Developer guides to integrate with MakerDAO's smart contracts, SDKs, APIs, products, and partners | 683 | Shell |
 | [ds-chief](https://github.com/DAOcommunity/ds-chief) | [sky-ecosystem/ds-chief](https://github.com/sky-ecosystem/ds-chief) 📦 | approval voting to select who wears the hat by consensus | 3 | Solidity |
 | [token-faucet](https://github.com/DAOcommunity/token-faucet) | [sky-ecosystem/token-faucet](https://github.com/sky-ecosystem/token-faucet) 📦 | Mostly well behaved ERC20s faucet | 12 | Solidity |
 | [vote-proxy](https://github.com/DAOcommunity/vote-proxy) | [sky-ecosystem/vote-proxy](https://github.com/sky-ecosystem/vote-proxy) 📦 | ds-chief mkr proxy voting with a hot/cold wallet | 11 | Solidity |
@@ -87,6 +85,8 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [videocoin-erc20](https://github.com/DAOcommunity/videocoin-erc20) | [stevenguyenbs/videocoin-erc20](https://github.com/stevenguyenbs/videocoin-erc20) | Smart contract code for VideoCoin ERC 20 Token Generation | 0 | JavaScript |
 | [voting-daap](https://github.com/DAOcommunity/voting-daap) | [Vishwas1/voting-daap-2017](https://github.com/Vishwas1/voting-daap-2017) | public voting system where the voting could be transparent, secure and trustable | 25 | JavaScript |
 | [buildspace-dao-starter](https://github.com/DAOcommunity/buildspace-dao-starter) | [web3Dai/buildspace-dao-starter](https://github.com/web3Dai/buildspace-dao-starter) | build a DAO using javascript | 0 | HTML |
+| [zodiac](https://github.com/DAOcommunity/zodiac) | [zodiaceco/zodiac-deployments](https://github.com/zodiaceco/zodiac-deployments) | A library for composable tooling for onchain entities | 483 | TypeScript |
+| [zodiac-modifier-roles](https://github.com/DAOcommunity/zodiac-modifier-roles) | [zodiaceco/zodiac-modifier-roles](https://github.com/zodiaceco/zodiac-modifier-roles) | Smart account toolkit for role-based access control | 144 | TypeScript |
 | [ink](https://github.com/DAOcommunity/ink) | _upstream no longer available_ | Parity's ink! to write smart contracts |  | — |
 
 ---

@@ -26,9 +26,9 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [DefiLlama-Adapters](https://github.com/deltamoonbeam/DefiLlama-Adapters) | [DefiLlama/DefiLlama-Adapters](https://github.com/DefiLlama/DefiLlama-Adapters) | DefiLlama adapters on moonbeam | 1,260 | JavaScript |
-| [yield-server](https://github.com/deltamoonbeam/yield-server) | [DefiLlama/yield-server](https://github.com/DefiLlama/yield-server) | defi llama yield server | 172 | JavaScript |
-| [SubstrateIDE](https://github.com/deltamoonbeam/SubstrateIDE) | [ObsidianLabs/SubstrateIDE](https://github.com/ObsidianLabs/SubstrateIDE) | Graphic IDE for Substrate development | 42 | JavaScript |
+| [DefiLlama-Adapters](https://github.com/deltamoonbeam/DefiLlama-Adapters) | [DefiLlama/DefiLlama-Adapters](https://github.com/DefiLlama/DefiLlama-Adapters) | DefiLlama adapters on moonbeam | 1,282 | JavaScript |
+| [yield-server](https://github.com/deltamoonbeam/yield-server) | [DefiLlama/yield-server](https://github.com/DefiLlama/yield-server) | defi llama yield server | 174 | JavaScript |
+| [SubstrateIDE](https://github.com/deltamoonbeam/SubstrateIDE) | [ObsidianLabs/SubstrateIDE](https://github.com/ObsidianLabs/SubstrateIDE) | Graphic IDE for Substrate development | 41 | JavaScript |
 | [core](https://github.com/deltamoonbeam/core) | [stellaswap/core](https://github.com/stellaswap/core) | stellaswap core on moonbeam GLMR | 11 | Solidity |
 | [openzeppelin-contracts](https://github.com/deltamoonbeam/openzeppelin-contracts) | [stellaswap/openzeppelin-contracts](https://github.com/stellaswap/openzeppelin-contracts) | OpenZeppelin Contracts is a library for secure smart contract development. | 1 | JavaScript |
 | [v2-core](https://github.com/deltamoonbeam/v2-core) | [stellaswap/v2-core](https://github.com/stellaswap/v2-core) | 🎛 Core smart contracts of Uniswap V2 | 3 | TypeScript |

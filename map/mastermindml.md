@@ -37,22 +37,22 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 
 | Research fork | Studies | What the work is | Upstream ★ | Language |
 |---|---|---|--:|---|
-| [llama-cpp-python](https://github.com/mastermindML/llama-cpp-python) | [abetlen/llama-cpp-python](https://github.com/abetlen/llama-cpp-python) | Python bindings for llama.cpp | 10,637 | Python |
-| [openllm](https://github.com/mastermindML/openllm) | [alikalik9/openllm](https://github.com/alikalik9/openllm) | Chat to various Large language models through a GUI | 28 | Python |
+| [llama-cpp-python](https://github.com/mastermindML/llama-cpp-python) | [abetlen/llama-cpp-python](https://github.com/abetlen/llama-cpp-python) | Python bindings for llama.cpp | 10,716 | Python |
+| [openllm](https://github.com/mastermindML/openllm) | [alikalik9/openllm](https://github.com/alikalik9/openllm) | Chat to various Large language models through a GUI | 27 | Python |
 | [megalodon](https://github.com/mastermindML/megalodon) | [GATERAGE/megalodon](https://github.com/GATERAGE/megalodon) | Megalodon 7B model with unlimited learning context | 0 | Cuda |
 | [rag-from-scratch](https://github.com/mastermindML/rag-from-scratch) | [j0sephsasson/rag-from-scratch](https://github.com/j0sephsasson/rag-from-scratch) | An entirely local RAG system from scratch | 47 | Jupyter Notebook |
 | [datasets](https://github.com/mastermindML/datasets) | [Jaimla/datasets](https://github.com/Jaimla/datasets) | 🤗 The largest hub of ready-to-use datasets for ML models with fast, easy-to-use and efficient data manipulation tools | 1 | Python |
-| [aglm](https://github.com/mastermindML/aglm) | [kkondo1981/aglm](https://github.com/kkondo1981/aglm) | A handy tool for actuarial modeling, which is designed to achieve both accuracy and accountability. | 17 | R |
+| [aglm](https://github.com/mastermindML/aglm) | [kkondo1981/aglm](https://github.com/kkondo1981/aglm) | A handy tool for actuarial modeling, which is designed to achieve both accuracy and accountability. | 18 | R |
 | [lilypad-module-ollama-pipeline](https://github.com/mastermindML/lilypad-module-ollama-pipeline) | [Lilypad-Tech/lilypad-module-ollama-pipeline](https://github.com/Lilypad-Tech/lilypad-module-ollama-pipeline) | OLLaMa pipeline | 2 | Python |
 | [multi-agents-workflow](https://github.com/mastermindML/multi-agents-workflow) | [llamagi/multi-agents-workflow](https://github.com/llamagi/multi-agents-workflow) | Multi-Agents using Workflows This example is using three agents to generate a blog post:      a researcher that retrieves content via a RAG pipeline,     a writer that specializes in writing blog posts and     a… | 0 | Python |
-| [obsidian-developer-docs](https://github.com/mastermindML/obsidian-developer-docs) | [obsidianmd/obsidian-developer-docs](https://github.com/obsidianmd/obsidian-developer-docs) | extensible robust workspace mind master and mind mapping software | 520 | JavaScript |
-| [mindmaster-plugin-docs](https://github.com/mastermindML/mindmaster-plugin-docs) | [obsidianmd/obsidian-plugin-docs](https://github.com/obsidianmd/obsidian-plugin-docs) | Unofficial documentation for Obsidian plugin development. | 92 | JavaScript |
-| [ollama](https://github.com/mastermindML/ollama) | [ollama/ollama](https://github.com/ollama/ollama) | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 181,875 | Go |
-| [open-webui](https://github.com/mastermindML/open-webui) | [open-webui/open-webui](https://github.com/open-webui/open-webui) | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | 153,463 | Python |
-| [open-interpreter](https://github.com/mastermindML/open-interpreter) | [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | A coding agent for open models like Kimi K3 and GLM 5.3 | 68,467 | Python |
+| [obsidian-developer-docs](https://github.com/mastermindML/obsidian-developer-docs) | [obsidianmd/obsidian-developer-docs](https://github.com/obsidianmd/obsidian-developer-docs) | extensible robust workspace mind master and mind mapping software | 580 | JavaScript |
+| [mindmaster-plugin-docs](https://github.com/mastermindML/mindmaster-plugin-docs) | [obsidianmd/obsidian-plugin-docs](https://github.com/obsidianmd/obsidian-plugin-docs) | Unofficial documentation for Obsidian plugin development. | 94 | JavaScript |
+| [ollama](https://github.com/mastermindML/ollama) | [ollama/ollama](https://github.com/ollama/ollama) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 189,916 | Go |
+| [open-webui](https://github.com/mastermindML/open-webui) | [open-webui/open-webui](https://github.com/open-webui/open-webui) | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | 160,851 | Svelte |
+| [open-interpreter](https://github.com/mastermindML/open-interpreter) | [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | A coding agent for open models like Kimi K3.1 and GLM 5.3 | 69,057 | Python |
 | [mastermindNLP](https://github.com/mastermindML/mastermindNLP) | [PLATYPUSAI/pusaiNLP](https://github.com/PLATYPUSAI/pusaiNLP) | PUSAI UIUX NLP Natural Language Programming openUI imagination generator | 2 | TypeScript |
-| [llama_index](https://github.com/mastermindML/llama_index) | [run-llama/llama_index](https://github.com/run-llama/llama_index) | LlamaIndex is the document processing platform for AI | 52,342 | Python |
-| [multi-agent-concierge](https://github.com/mastermindML/multi-agent-concierge) | [run-llama/multi-agent-concierge](https://github.com/run-llama/multi-agent-concierge) | An example of multi-agent orchestration with llama-index | 445 | Jupyter Notebook |
+| [llama_index](https://github.com/mastermindML/llama_index) | [run-llama/llama_index](https://github.com/run-llama/llama_index) | LlamaIndex is the document processing platform for AI | 53,230 | Python |
+| [multi-agent-concierge](https://github.com/mastermindML/multi-agent-concierge) | [run-llama/multi-agent-concierge](https://github.com/run-llama/multi-agent-concierge) 📦 | An example of multi-agent orchestration with llama-index | 446 | Jupyter Notebook |
 | [simpleaichat](https://github.com/mastermindML/simpleaichat) | [webmindml/simpleaichat](https://github.com/webmindml/simpleaichat) | Python package for easily interfacing with chat apps, with robust features and minimal code complexity. | 0 | Python |
 
 ---
