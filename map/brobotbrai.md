@@ -6,7 +6,7 @@
 
 > BROBOT BRAI cryptocurrency adoption AI tool
 
-**Domain:** [Machine learning and local language models](../ARCHIVE.md#ml) · **Website:** <https://brobot.dmg.finance>
+**Domain:** [Machine learning and local language models](../ARCHIVE.md#ml) · **Website:** `brobot.dmg.finance`
 
 **3** repos · **1** original works · **2** research forks · 0 private 🔒
 

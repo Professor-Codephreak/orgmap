@@ -6,7 +6,7 @@
 
 > IPFS development archive
 
-**Domain:** [Storage and the decentralized web](../ARCHIVE.md#storage) · **Website:** <https://awesome.ipfs.io/>
+**Domain:** [Storage and the decentralized web](../ARCHIVE.md#storage) · **Website:** `awesome.ipfs.io`
 
 **78** repos · **3** original works · **75** research forks · 1 private 🔒
 

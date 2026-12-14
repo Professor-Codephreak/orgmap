@@ -6,7 +6,7 @@
 
 > collection of tools to support rust blockchains including Partisia, Solana, and Cosm Wasm enhanced by SOLmaster GPT agent
 
-**Domain:** [Chains, layers and interoperability](../ARCHIVE.md#chain) · **Website:** <https://dmg.finance>
+**Domain:** [Chains, layers and interoperability](../ARCHIVE.md#chain) · **Website:** `dmg.finance`
 
 **22** repos · **1** original works · **21** research forks · 0 private 🔒
 

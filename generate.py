@@ -31,6 +31,14 @@ def url(u):
     if not re.match(r'^https?://', u): u = 'https://' + u
     return u
 
+# Websites set on GitHub that no browser can open (checked 2026-12-13): shown as text, not as links.
+# .dao and .crypto are blockchain names, 0x… is an address, the rest no longer exist in DNS.
+DEAD_SITES = {'deltav.exchange', 'deltav.world', 'dmg.finance', 'brobot.dmg.finance', 'awesome.ipfs.io', 'glmr.pythai.net'}
+
+def opens(u):
+    host = re.sub(r'^https?://', '', u).split('/')[0].lower()
+    return host not in DEAD_SITES and not host.endswith(('.dao', '.crypto')) and '.' in host
+
 def slug(name):
     return name.lower()
 
@@ -118,7 +126,9 @@ def page(kind, login, v):
         facts.append(f"**Role in** `{dom.get('name') or dom['key']}`: {dom['roles'][login]}")
     if ologo(login) and ologo(login).get('branding'):
         facts.append(f"**Branding:** [logo and guide]({ologo(login)['branding']})" + (f" · [SVG]({ologo(login)['svg']})" if ologo(login).get('svg') else ''))
-    if m.get('blog'): facts.append(f"**Website:** <{url(m['blog'])}>")
+    if m.get('blog'):
+        b = url(m['blog'])
+        facts.append(f"**Website:** <{b}>" if opens(b) else f"**Website:** `{re.sub(r'^https?://', '', b).rstrip('/')}`")
     if kind == 'related': facts.append('**Held outside the Professor-Codephreak account.** Public repositories only.')
     if facts: L += [' · '.join(facts), '']
     n = len(repos); p = sum(r['private'] for r in repos)
@@ -198,7 +208,9 @@ SITES = [
 
 def site_link(m):
     b = url(m.get('blog'))
-    return f"[{re.sub(r'^https?://', '', b).rstrip('/')}]({b})" if b else '—'
+    if not b: return '—'
+    name = re.sub(r'^https?://', '', b).rstrip('/')
+    return f"[{name}]({b})" if opens(b) else f"`{name}`"
 
 def stats(v):
     rs = v['repos']

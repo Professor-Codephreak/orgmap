@@ -6,7 +6,7 @@
 
 > DeltaVerse web3D resourcecode
 
-**Domain:** [Interfaces, web3D and the expressive web](../ARCHIVE.md#ui) · **Website:** <https://deltaverse.dao>
+**Domain:** [Interfaces, web3D and the expressive web](../ARCHIVE.md#ui) · **Website:** `deltaverse.dao`
 
 **82** repos · **1** original works · **81** research forks · 0 private 🔒
 

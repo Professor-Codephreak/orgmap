@@ -6,7 +6,7 @@
 
 > DEX
 
-**Domain:** [DeFi, stable value and trading](../ARCHIVE.md#defi) · **Website:** <https://spintrade.crypto> · **Held outside the Professor-Codephreak account.** Public repositories only.
+**Domain:** [DeFi, stable value and trading](../ARCHIVE.md#defi) · **Website:** `spintrade.crypto` · **Held outside the Professor-Codephreak account.** Public repositories only.
 
 **228** repos · **3** original works · **225** research forks · 0 private 🔒
 

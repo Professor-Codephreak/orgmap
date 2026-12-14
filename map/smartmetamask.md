@@ -6,7 +6,7 @@
 
 > making metamask smarter
 
-**Domain:** [Wallets, identity and sovereignty](../ARCHIVE.md#custody) · **Website:** <https://decenterland.crypto> · **Held outside the Professor-Codephreak account.** Public repositories only.
+**Domain:** [Wallets, identity and sovereignty](../ARCHIVE.md#custody) · **Website:** `decenterland.crypto` · **Held outside the Professor-Codephreak account.** Public repositories only.
 
 **108** repos · **0** original works · **108** research forks · 0 private 🔒
 

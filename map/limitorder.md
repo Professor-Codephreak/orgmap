@@ -6,7 +6,7 @@
 
 > collection of limit order code for the creation of a sane stop loss tool
 
-**Domain:** [DeFi, stable value and trading](../ARCHIVE.md#defi) · **Website:** <https://deltav.exchange>
+**Domain:** [DeFi, stable value and trading](../ARCHIVE.md#defi) · **Website:** `deltav.exchange`
 
 **16** repos · **1** original works · **15** research forks · 0 private 🔒
 

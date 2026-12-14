@@ -6,7 +6,7 @@
 
 > research into flashloans and interface designs to create value from debt
 
-**Domain:** [DeFi, stable value and trading](../ARCHIVE.md#defi) · **Website:** <http://deltav.world>
+**Domain:** [DeFi, stable value and trading](../ARCHIVE.md#defi) · **Website:** `deltav.world`
 
 **48** repos · **1** original works · **47** research forks · 0 private 🔒
 

@@ -6,7 +6,7 @@
 
 > DeltaV THRUST interoperable EVM blockchain environment
 
-**Domain:** [Chains, layers and interoperability](../ARCHIVE.md#chain) · **Website:** <https://deltav.exchange>
+**Domain:** [Chains, layers and interoperability](../ARCHIVE.md#chain) · **Website:** `deltav.exchange`
 
 **66** repos · **7** original works · **59** research forks · 0 private 🔒
 

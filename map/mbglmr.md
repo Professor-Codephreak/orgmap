@@ -6,7 +6,7 @@
 
 > independent work on the decentralised glimmer network
 
-**Domain:** [Chains, layers and interoperability](../ARCHIVE.md#chain) · **Website:** <https://glmr.pythai.net>
+**Domain:** [Chains, layers and interoperability](../ARCHIVE.md#chain) · **Website:** `glmr.pythai.net`
 
 **0** repos · **0** original works · **0** research forks · 0 private 🔒
 

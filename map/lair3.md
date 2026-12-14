@@ -6,7 +6,7 @@
 
 > layer 3 Blockchain Deployment Kit  Interplanetary Consensus solutions
 
-**Domain:** [Chains, layers and interoperability](../ARCHIVE.md#chain) · **Website:** <https://deltav.exchange>
+**Domain:** [Chains, layers and interoperability](../ARCHIVE.md#chain) · **Website:** `deltav.exchange`
 
 **107** repos · **8** original works · **99** research forks · 1 private 🔒
 

@@ -6,7 +6,7 @@
 
 > exploration of DEX on ERC-20 chains
 
-**Domain:** [Chains, layers and interoperability](../ARCHIVE.md#chain) · **Website:** <https://deltav.exchange>
+**Domain:** [Chains, layers and interoperability](../ARCHIVE.md#chain) · **Website:** `deltav.exchange`
 
 **8** repos · **1** original works · **7** research forks · 0 private 🔒
 
