@@ -51,6 +51,7 @@ The organizations fall into 12 concept domains. The full [concept archive](ARCHI
 | Path | What it holds |
 |---|---|
 | `README.md` | this index: every account and organization with counts and links |
+| `index.html` | the BANKON reference: BANKON by topic, then everything by domain, with search. Open it from a checkout |
 | `ARCHIVE.md` | the concept archive: the domains, and what each organization holds and studies |
 | `map/<name>.md` | one page per account or organization: its concept, every original work described, every research fork with the upstream it studies |
 | `orgmap.json` | the same data as JSON, for scripts and agents |

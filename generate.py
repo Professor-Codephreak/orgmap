@@ -271,6 +271,7 @@ R = ['# orgmap', '',
      '## How to read this map', '',
      '| Path | What it holds |', '|---|---|',
      '| `README.md` | this index: every account and organization with counts and links |',
+     '| `index.html` | the BANKON reference: BANKON by topic, then everything by domain, with search. Open it from a checkout |',
      '| `ARCHIVE.md` | the concept archive: the domains, and what each organization holds and studies |',
      '| `map/<name>.md` | one page per account or organization: its concept, every original work described, every research fork with the upstream it studies |',
      '| `orgmap.json` | the same data as JSON, for scripts and agents |',
@@ -443,5 +444,8 @@ T += ['', '## Optional', '', '- [README.md]({RAW}/README.md): also lists the rel
 T.append('')
 for name in ('llm.txt', 'llms.txt'):  # llms.txt is the conventional name; both carry the same text
     open(name, 'w').write('\n'.join(T))
+
+import subprocess, sys
+subprocess.run([sys.executable, 'build_reference.py'], check=True)  # reference.js, for index.html
 
 print('orgs', len(groups['org']), 'users', len(groups['user']), 'repos', total, 'private', priv, 'related', len(groups['related']))

@@ -1,0 +1,116 @@
+{
+ "default_category": "General Dev Tools & Frameworks",
+ "categories": [
+  {
+   "name": "bankonme Home",
+   "repos": [
+    ".github.io"
+   ]
+  },
+  {
+   "name": "Ripple / XRP Ledger",
+   "pattern": "ripple|xrp|blobvault|validator|market-maker"
+  },
+  {
+   "name": "Trezor / KeepKey / Hardware Wallets",
+   "pattern": "trezor|keepkey|udev-rules|cython-hidapi|usbarmory|webwallet"
+  },
+  {
+   "name": "Blockchain.info / My-Wallet",
+   "pattern": "my-wallet|blockchain\\.info|receive_payment|service-my-wallet|sharedcoin|api-v1-client"
+  },
+  {
+   "name": "Bitcore / Copay / Insight (BitPay stack)",
+   "pattern": "bitcore|copay|insight|bitauth|coretools|chainlib|bitcoind\\.js|bitcoind-rpc|multipaper"
+  },
+  {
+   "name": "BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",
+   "pattern": "bitpay|gocoin|coinbase|coinkite|razrbit|stripe|cryptocap|biteasy|coincap|nodejs-client|php-client|zencart|oscommerce|opencart|ecwid|offsite_payments|walletobjects|instantbuy|digitalgoods|shapeshift|shifty|styles-bootstrap|wns-|blockchain-api|codesamples"
+  },
+  {
+   "name": "WordPress / eCommerce Bitcoin Plugins",
+   "pattern": "wordpress|wp-|paid-memberships|bbpress|give$|payment-gateway|super-stripe|crowdfunding|selfstarter|freedomsponsors|crowdsourcing|walletscript"
+  },
+  {
+   "name": "Mining: Miners, Pools & Stratum",
+   "pattern": "miner|mining|pool|stratum|cgminer|bfg|sgminer|poclbm|p2pool|mpos|neoscrypt|xgminer|dust-cleaner|minerd|blockchain-known",
+   "repos": [
+    "BitPenny-Client",
+    "CoiniumServ"
+   ]
+  },
+  {
+   "name": "Live Linux / Secure OS Builds",
+   "pattern": "live|debian|deb$|broth|luks|tails|whonix|unetbootin|bitsafe|hacker-laptop|privcoin|aplud|niix|torouter|raspbian|linuxdeploy|zulucrypt|tomb|usbkill|compiz|razor|gnome|zenity|thermal|zfs|linux$|unix-history|pbi",
+   "repos": [
+    "aptly"
+   ]
+  },
+  {
+   "name": "Privacy, Tor, Anonymity & Encrypted Comms",
+   "pattern": "(^|[-._])tor([-._2]|$)|torstatus|onion|i2p|cjdns|meshbox|hyperboria|docs-1|cryptocat|subrosa|secure-chat|redphone|jitsi|tutanota|securedrop|bitmask|privacytools|dnscrypt|convergence|hack\\.chat|unindexed|gpg|pgp|openssh|openssl|letsencrypt|password-manager|paper_otp|rng-test|tuf|visiprint|foxtrot|urs$|javascript-crypto",
+   "describe": false
+  },
+  {
+   "name": "Exchanges & Marketplaces",
+   "pattern": "exchange|peatio|wlox|buttercoin|intersango|bitsquare|coinffeine|flyptox|openbazaar|bitwasp|btce|bitexchange|yagna",
+   "repos": [
+    "openbazaar-connector"
+   ]
+  },
+  {
+   "name": "Namecoin & Blockchain DNS / Identity",
+   "pattern": "namecoin|nmcontrol|dyname|wiki$|blockchain-id|blockchain-resolver|bitid"
+  },
+  {
+   "name": "Bitcoin Wallets",
+   "pattern": "wallet|electrum|multibit|armory|breadwallet|coinpunk|btcreceive|darkwallet|bitaddress|paper|cold-storage|keyhunter|wally",
+   "repos": [
+    "coinomi-android",
+    "coinpunk",
+    "cold-storage",
+    "lnwallet-atom",
+    "masterchain-world",
+    "Moneychanger"
+   ]
+  },
+  {
+   "name": "Bitcoin Core, Libraries & Tools",
+   "pattern": "bitcoin|btc|bip39|mnemonic|pycoin|sx$|gitian|test-scripts|bitlisten|kryptoradio|coinjoin|cosign|phactor|reading-list|ccss|wallet-ratings",
+   "repos": [
+    "Autotip",
+    "coinjoin.js",
+    "coinwidget.com",
+    "EasyBitcoin-PHP",
+    "kryptoradio",
+    "node-bitcoincharts",
+    "openclerk",
+    "opentxs",
+    "phactor",
+    "pycoin",
+    "stealth.js"
+   ]
+  },
+  {
+   "name": "Altcoins, Privacy Coins & Other Chains",
+   "pattern": "coin|monero|bitmonero|cryptonote|zcash|zerocash|zerocoin|darkcoin|dash|stealth|maxcoin|worldcoin|vericoin|sexcoin|dogecoin|feathercoin|terracoin|speedcoin|osc$|latium|mue-src|monetaryunit|cryptocurrency$|faucet|electrum-dash|bitcoin-abc|zksync|quorum|mist|lnwallet",
+   "repos": [
+    "cryptonote-generator",
+    "monero-wallet-generator"
+   ]
+  },
+  {
+   "name": "General Dev Tools & Frameworks",
+   "repos": [
+    "git",
+    "gui2py",
+    "motion",
+    "node-torrent",
+    "PHit",
+    "php-svn-helpers",
+    "real-time-stocks",
+    "Websocket-Server"
+   ]
+  }
+ ]
+}
