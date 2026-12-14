@@ -35,6 +35,13 @@ def url(u):
 # .dao and .crypto are blockchain names, 0x… is an address, the rest no longer exist in DNS.
 DEAD_SITES = {'deltav.exchange', 'deltav.world', 'dmg.finance', 'brobot.dmg.finance', 'awesome.ipfs.io', 'glmr.pythai.net'}
 
+# bankon.me is retired for good and out of the owner's hands, so it is never linked; the work continues here.
+RETIRED = {'bankon.me': 'https://bankon.pythai.net'}
+
+def retired(u):
+    host = re.sub(r'^https?://(www\.)?', '', u).split('/')[0].lower()
+    return f"`{host}` (retired) → [{RETIRED[host].split('//')[1]}]({RETIRED[host]})" if host in RETIRED else None
+
 def opens(u):
     host = re.sub(r'^https?://', '', u).split('/')[0].lower()
     return host not in DEAD_SITES and not host.endswith(('.dao', '.crypto')) and '.' in host
@@ -128,7 +135,7 @@ def page(kind, login, v):
         facts.append(f"**Branding:** [logo and guide]({ologo(login)['branding']})" + (f" · [SVG]({ologo(login)['svg']})" if ologo(login).get('svg') else ''))
     if m.get('blog'):
         b = url(m['blog'])
-        facts.append(f"**Website:** <{b}>" if opens(b) else f"**Website:** `{re.sub(r'^https?://', '', b).rstrip('/')}`")
+        facts.append(f"**Website:** {retired(b)}" if retired(b) else f"**Website:** <{b}>" if opens(b) else f"**Website:** `{re.sub(r'^https?://', '', b).rstrip('/')}`")
     if kind == 'related': facts.append('**Held outside the Professor-Codephreak account.** Public repositories only.')
     if facts: L += [' · '.join(facts), '']
     n = len(repos); p = sum(r['private'] for r in repos)
@@ -157,7 +164,7 @@ def page(kind, login, v):
         dd = det(login, r)
         meta = [lang_link(kind, login, r['language']) if r['language'] else '', f"★ {r['stargazers_count']}" if r['stargazers_count'] else '',
                 (dd.get('licenseInfo') or {}).get('spdxId') or '', '📦 archived' if r['archived'] else '',
-                f"[site]({url(r['homepage'])})" if url(r['homepage']) else '', f"[code]({r['html_url']}/tree/{r['default_branch']})"]
+                f"[site]({url(r['homepage'])})" if url(r['homepage']) and opens(url(r['homepage'])) and not retired(url(r['homepage'])) else '', f"[code]({r['html_url']}/tree/{r['default_branch']})"]
         L.append(f"- **[{r['name']}]({r['html_url']})** · " + ' · '.join(x for x in meta if x and x != 'NOASSERTION'))
         txt = about(login, r)
         if txt: L.append(f"  {esc(txt)}")
@@ -209,6 +216,7 @@ SITES = [
 def site_link(m):
     b = url(m.get('blog'))
     if not b: return '—'
+    if retired(b): return retired(b)
     name = re.sub(r'^https?://', '', b).rstrip('/')
     return f"[{name}]({b})" if opens(b) else f"`{name}`"
 

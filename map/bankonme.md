@@ -6,7 +6,7 @@
 
 > bankon.me privacy, integrity and security for your personal banking information
 
-**Domain:** [Wallets, identity and sovereignty](../ARCHIVE.md#custody) · **Website:** <http://bankon.me> · **Held outside the Professor-Codephreak account.** Public repositories only.
+**Domain:** [Wallets, identity and sovereignty](../ARCHIVE.md#custody) · **Website:** `bankon.me` (retired) → [bankon.pythai.net](https://bankon.pythai.net) · **Held outside the Professor-Codephreak account.** Public repositories only.
 
 **452** repos · **23** original works · **429** research forks · 0 private 🔒
 
@@ -25,7 +25,7 @@
   bankonme is a digital environment tailored for cryptocurrency
 - **[aplud](https://github.com/bankonme/aplud)** · [Shell](https://github.com/orgs/bankonme/repositories?language=shell) · [code](https://github.com/bankonme/aplud/tree/master)
   Automatic Persistent Live USB Debian
-- **[bitcoinz](https://github.com/bankonme/bitcoinz)** · MIT · [site](http://bankon.me) · [code](https://github.com/bankonme/bitcoinz/tree/master)
+- **[bitcoinz](https://github.com/bankonme/bitcoinz)** · MIT · [code](https://github.com/bankonme/bitcoinz/tree/master)
   Ongoing research and development into bitcoin software
 - **[crowdsourcing](https://github.com/bankonme/crowdsourcing)** · [code](https://github.com/bankonme/crowdsourcing/tree/master)
   second software repository on crowdfunding created as a research project in payment systems

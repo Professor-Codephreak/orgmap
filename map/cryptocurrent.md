@@ -6,7 +6,7 @@
 
 > A repository to store some of the code to build the bankonmeOS Desktop as a bash shell script.
 
-**Domain:** [Wallets, identity and sovereignty](../ARCHIVE.md#custody) · **Website:** <http://bankon.me> · **Held outside the Professor-Codephreak account.** Public repositories only.
+**Domain:** [Wallets, identity and sovereignty](../ARCHIVE.md#custody) · **Website:** `bankon.me` (retired) → [bankon.pythai.net](https://bankon.pythai.net) · **Held outside the Professor-Codephreak account.** Public repositories only.
 
 **191** repos · **5** original works · **186** research forks · 0 private 🔒
 

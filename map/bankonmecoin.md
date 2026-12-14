@@ -6,7 +6,7 @@
 
 > An exercise in cryptonote technology
 
-**Domain:** [Wallets, identity and sovereignty](../ARCHIVE.md#custody) · **Website:** <http://bankon.me> · **Held outside the Professor-Codephreak account.** Public repositories only.
+**Domain:** [Wallets, identity and sovereignty](../ARCHIVE.md#custody) · **Website:** `bankon.me` (retired) → [bankon.pythai.net](https://bankon.pythai.net) · **Held outside the Professor-Codephreak account.** Public repositories only.
 
 **31** repos · **1** original works · **30** research forks · 0 private 🔒
 
