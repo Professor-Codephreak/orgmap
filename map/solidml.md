@@ -124,7 +124,6 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [darknode-sol](https://github.com/solidml/darknode-sol) | [renprotocol/darknode-sol](https://github.com/renprotocol/darknode-sol) | An implementation of Darknode smart contracts, written in Solidity | 0 | TypeScript |
 | [gateway-sol](https://github.com/solidml/gateway-sol) | [renprotocol/gateway-sol](https://github.com/renprotocol/gateway-sol) | Ren gateway contracts written in Solidity | 0 | TypeScript |
 | [verdictvault](https://github.com/solidml/verdictvault) | [RomarioKavin1/verdictvault](https://github.com/RomarioKavin1/verdictvault) | client resolution pyth proof of service | 1 | TypeScript |
-| [BondingCurveFactory](https://github.com/solidml/BondingCurveFactory) | [S-M-A-I-R-T/BondingCurveFactory](https://github.com/S-M-A-I-R-T/BondingCurveFactory) | A bonding curve factory for simple and easy dynamic bonding curve creation. | 0 | CSS |
 | [safe-token](https://github.com/solidml/safe-token) | [safe-fndn/safe-token](https://github.com/safe-fndn/safe-token) | Safe Token | 26 | TypeScript |
 | [Safemoon.sol](https://github.com/solidml/Safemoon.sol) | [safemoonprotocol/Safemoon.sol](https://github.com/safemoonprotocol/Safemoon.sol) | safemoon contract | 655 | Solidity |
 | [solidity-examples](https://github.com/solidml/solidity-examples) | [samnang/solidity-examples](https://github.com/samnang/solidity-examples) | Collection of smart contracts examples and projects in Solidity. | 178 | Solidity |
@@ -158,6 +157,7 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [zodiac-module-exit](https://github.com/solidml/zodiac-module-exit) | [zodiaceco/zodiac-module-exit](https://github.com/zodiaceco/zodiac-module-exit) | allows participants to redeem a designated token for a proportional share of an avatar's digital assets | 31 | TypeScript |
 | [zodiac-module-oz-governor](https://github.com/solidml/zodiac-module-oz-governor) | [zodiaceco/zodiac-module-oz-governor](https://github.com/zodiaceco/zodiac-module-oz-governor) | A implementation of OpenZeppelin's Governor as a Zodiac module | 6 | TypeScript |
 | [zodiac-module-reality](https://github.com/solidml/zodiac-module-reality) | [zodiaceco/zodiac-module-reality](https://github.com/zodiaceco/zodiac-module-reality) | A Zodiac module that uses Reality.eth as an oracle for triggering execution on a Safe. | 105 | TypeScript |
+| [BondingCurveFactory](https://github.com/solidml/BondingCurveFactory) | _upstream not public_ | A bonding curve factory for simple and easy dynamic bonding curve creation. |  | — |
 | [earndrop](https://github.com/solidml/earndrop) | _upstream no longer available_ | earndrop website with interactive tasks required to become eligible |  | — |
 | [playtoearn](https://github.com/solidml/playtoearn) | _upstream no longer available_ | Play to earn game on bsc |  | — |
 | [taskdrop](https://github.com/solidml/taskdrop) | _upstream no longer available_ | Airdrop website with tasks required to become eligible |  | — |

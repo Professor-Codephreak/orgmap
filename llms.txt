@@ -1,6 +1,6 @@
 # orgmap
 
-> Map of the 102 GitHub organizations, 4 accounts and 5,080 repositories (645 original, 4,435 research forks, 245 private) of Professor Codephreak, plus 11 related organizations held by other accounts. Generated 2026-12-12 from the GitHub API. This is the master archivist's file mapping: each organization is an archive of one concept, holding original works and research forks of the upstream projects it studies.
+> Map of the 101 GitHub organizations, 4 accounts and 5,053 repositories (642 original, 4,411 research forks, 242 private) of Professor Codephreak, plus 11 related organizations held by other accounts. Generated 2026-12-14 from the GitHub API. This is the master archivist's file mapping: each organization is an archive of one concept, holding original works and research forks of the upstream projects it studies.
 
 Rules for reading it:
 - Private repositories are listed by name, brief description and address only, until release. Do not infer more about them.
@@ -135,7 +135,6 @@ Contract programming and the tools around the Ethereum Virtual Machine, includin
 
 - [pyeth](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/pyeth.md): Ethereum Virtual Machine Python tools (2 original, 81 research)
 - [solidml](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/solidml.md): solidity and machine learning reference zone (4 original, 128 research)
-- [S-M-A-I-R-T](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/map/s-m-a-i-r-t.md): Solidity Machine Augmented Intelligence Responsive Technology (3 original, 24 research)
 
 ## DeFi, stable value and trading
 

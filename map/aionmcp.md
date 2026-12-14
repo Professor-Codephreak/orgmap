@@ -52,8 +52,8 @@ Each fork is research into the work of its upstream project. Sorted by the upstr
 | [typescript-sdk](https://github.com/AIONMCP/typescript-sdk) | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | The official TypeScript SDK for Model Context Protocol servers and clients | 13,901 | TypeScript |
 | [OpenHands](https://github.com/AIONMCP/OpenHands) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 🙌 OpenHands: AI-Driven Development | 95,381 | TypeScript |
 | [fastmcp](https://github.com/AIONMCP/fastmcp) | [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) | 🚀 The fast, Pythonic way to build MCP servers and clients. | 28,946 | Python |
-| [monaco-editor](https://github.com/AIONMCP/monaco-editor) | [S-M-A-I-R-T/monaco-editor](https://github.com/S-M-A-I-R-T/monaco-editor) | A browser based code editor | 1 | JavaScript |
 | [vllm](https://github.com/AIONMCP/vllm) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | A high-throughput and memory-efficient inference and serving engine for LLMs | 98,692 | Python |
+| [monaco-editor](https://github.com/AIONMCP/monaco-editor) | _upstream not public_ | A browser based code editor |  | — |
 
 ---
 

@@ -2,7 +2,7 @@
 
 Part of the master archivist's file mapping. [← master index](README.md)
 
-The 113 organizations are filed in 12 concept domains. Each organization holds one concept: its **original works** express it, and its **research forks** study the upstream projects it learns from. The domains below are read from that structure: the organization descriptions, the work, and what the research studies.
+The 112 organizations are filed in 12 concept domains. Each organization holds one concept: its **original works** express it, and its **research forks** study the upstream projects it learns from. The domains below are read from that structure: the organization descriptions, the work, and what the research studies.
 
 Domains: [Machine learning and local language models](#ml) · [Autonomous agents, AGI and retrieval](#agi) · [Interfaces, web3D and the expressive web](#ui) · [DeltaVerse and DAO governance](#dao) · [Chains, layers and interoperability](#chain) · [Smart contracts and EVM tooling](#contracts) · [DeFi, stable value and trading](#defi) · [NFTs and digital assets](#nft) · [Wallets, identity and sovereignty](#custody) · [Storage and the decentralized web](#storage) · [Communication](#comm) · [Oracles, theory and the living world](#theory)
 
@@ -202,12 +202,11 @@ Domains: [Machine learning and local language models](#ml) · [Autonomous agents
 
 > Contract programming and the tools around the Ethereum Virtual Machine, including machine intelligence applied to Solidity.
 
-**3** organizations · **9** original works · **233** research forks
+**2** organizations · **6** original works · **209** research forks
 
 | Organization | Its concept | Original | Research | Studies most |
 |---|---|--:|--:|---|
 | <img src="https://github.com/solidml.png?size=400" width="20" alt=""> [solidml](map/solidml.md) | solidity and machine learning reference zone | 4 | 128 | [BuildOnBeam](https://github.com/BuildOnBeam), [IPFSdapps](https://github.com/IPFSdapps), [zodiaceco](https://github.com/zodiaceco) |
-| <img src="https://github.com/S-M-A-I-R-T.png?size=400" width="20" alt=""> [S-M-A-I-R-T](map/s-m-a-i-r-t.md) | Solidity Machine Augmented Intelligence Responsive Technology | 3 | 24 | — |
 | <img src="https://github.com/pyeth.png?size=400" width="20" alt=""> [pyeth](map/pyeth.md) | Ethereum Virtual Machine Python tools | 2 | 81 | [ethereum](https://github.com/ethereum), [ApeWorX](https://github.com/ApeWorX), [remix-project-org](https://github.com/remix-project-org) |
 
 **Notable original works**

@@ -4,7 +4,7 @@
 
 > The organizations and repositories of **[Professor Codephreak](https://github.com/Professor-Codephreak)**, Software Engineer and Platform Architect, mapped from the GitHub API. Each organization is an archive of one concept, holding original works and research forks of the upstream projects it studies.
 
-**102 organizations** · **4 accounts** · **5,080 repositories** · **11 related organizations** · updated 2026-12-12
+**101 organizations** · **4 accounts** · **5,053 repositories** · **11 related organizations** · updated 2026-12-14
 
 **Contents:** [At a glance](#at-a-glance) · [Concept domains](#concept-domains) · [How to read this map](#how-to-read-this-map) · [Sites](#sites) · [Accounts](#accounts) · [Organizations](#organizations) · [Related organizations](#related-organizations) · [Recently active](#recently-active) · [For agents](#for-agents) · [Regenerate](#regenerate)
 
@@ -12,12 +12,12 @@
 
 | | Count |
 |---|--:|
-| Organizations (on the Professor-Codephreak account) | 102 |
+| Organizations (on the Professor-Codephreak account) | 101 |
 | Accounts | 4 |
-| Repositories | 5,080 |
-| &nbsp;&nbsp;original | 645 |
-| &nbsp;&nbsp;research forks | 4,435 |
-| &nbsp;&nbsp;private 🔒 | 245 |
+| Repositories | 5,053 |
+| &nbsp;&nbsp;original | 642 |
+| &nbsp;&nbsp;research forks | 4,411 |
+| &nbsp;&nbsp;private 🔒 | 242 |
 | Related organizations (held by other accounts) | 11 |
 | &nbsp;&nbsp;their public repositories | 1,492 |
 
@@ -38,7 +38,7 @@ The organizations fall into 12 concept domains. The full [concept archive](ARCHI
 | [Interfaces, web3D and the expressive web](ARCHIVE.md#ui) | How intelligence and chains are seen and touched: UI/UX extensions, faces, 3D engines and client-side JavaScript. | 10 | 18 | 629 |
 | [DeltaVerse and DAO governance](ARCHIVE.md#dao) | The DeltaVerse metaDAO and the Decentralized Autonomous Intelligent Organization: inception contracts, governance patterns and experiments. | 9 | 42 | 621 |
 | [Chains, layers and interoperability](ARCHIVE.md#chain) | Building and joining blockchains: the THRUST/TNT chains, layer 3 deployment kits, bridges and per-chain exploration. | 16 | 70 | 758 |
-| [Smart contracts and EVM tooling](ARCHIVE.md#contracts) | Contract programming and the tools around the Ethereum Virtual Machine, including machine intelligence applied to Solidity. | 3 | 9 | 233 |
+| [Smart contracts and EVM tooling](ARCHIVE.md#contracts) | Contract programming and the tools around the Ethereum Virtual Machine, including machine intelligence applied to Solidity. | 2 | 6 | 209 |
 | [DeFi, stable value and trading](ARCHIVE.md#defi) | Value and its movement: flash loans, pegged assets, DAI, limit orders, DEX middleware, trading research and the LUV and BANKON tokens. | 9 | 44 | 434 |
 | [NFTs and digital assets](ARCHIVE.md#nft) | Ownership of digital things: NFT creation, royalties, marketplaces, programmable keys and Bitcoin ordinals. | 6 | 25 | 243 |
 | [Wallets, identity and sovereignty](ARCHIVE.md#custody) | Keys are identity: wallets, account abstraction, identity management, vaults, MetaMask extensions, private networking and the cypherpunk standard. | 12 | 76 | 1161 |
@@ -91,7 +91,7 @@ On each `map/` page, repositories are sorted with original work first, then by s
 
 ## Organizations
 
-102 organizations, A to Z. Jump: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [G](#g) · [I](#i) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [W](#w) · [X](#x)
+101 organizations, A to Z. Jump: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [G](#g) · [I](#i) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [W](#w) · [X](#x)
 
 ### A
 
@@ -242,7 +242,6 @@ On each `map/` page, repositories are sorted with original work first, then by s
 
 | Organization | Description | Website | Repos | Original | 🔒 | Map |
 |---|---|---|--:|--:|--:|---|
-| <img src="https://github.com/S-M-A-I-R-T.png?size=400" width="20" alt=""> [S-M-A-I-R-T](https://github.com/S-M-A-I-R-T) | Solidity Machine Augmented Intelligence Responsive Technology | [chatgpt.com/g/g-u4IfR8OVL-s-m-a-i-r-t](https://chatgpt.com/g/g-u4IfR8OVL-s-m-a-i-r-t) | [27](https://github.com/orgs/S-M-A-I-R-T/repositories) | 3 | 3 | [map](map/s-m-a-i-r-t.md) |
 | <img src="https://github.com/satoshigen.png?size=400" width="20" alt=""> [satoshigen](https://github.com/satoshigen) | Bitcoin ordinal inscription of a Satoshi for immutable friction | [pythai.net](https://pythai.net/) | [19](https://github.com/orgs/satoshigen/repositories) | 1 | — | [map](map/satoshigen.md) |
 | <img src="https://github.com/SaveGlaciers.png?size=400" width="20" alt=""> [SaveGlaciers](https://github.com/SaveGlaciers) | Water is Life | — | [16](https://github.com/orgs/SaveGlaciers/repositories) | 2 | — | [map](map/saveglaciers.md) |
 | <img src="https://github.com/SHAMBA-LUV.png?size=400" width="20" alt=""> [SHAMBA-LUV](https://github.com/SHAMBA-LUV) | SHAMBA LUV is a digital gesture designed to spread abundance, fun, and community vibe social sharing building an emotional economy | [luv.pythai.net](https://luv.pythai.net) | [21](https://github.com/orgs/SHAMBA-LUV/repositories) | 18 | 7 | [map](map/shamba-luv.md) |

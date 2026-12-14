@@ -4,6 +4,13 @@ import json, os, re
 from datetime import datetime, timezone
 
 d = json.load(open('data.json'))
+# private-orgs.json: logins that must never be published, as a JSON list. It stays out of git, and the build
+# stops without it so that an organization kept private cannot be published by accident. Use [] for none.
+if not os.path.exists('private-orgs.json'):
+    raise SystemExit('private-orgs.json is missing: list the organizations to leave out, or write [] for none')
+HIDE = {o.lower() for o in json.load(open('private-orgs.json'))}
+for g in d.values():
+    for login in [l for l in g if l.lower() in HIDE]: del g[login]
 GH = 'https://github.com'
 os.makedirs('map', exist_ok=True)
 
@@ -30,6 +37,7 @@ def slug(name):
 DET = json.load(open('detail.json')) if os.path.exists('detail.json') else {}
 RDM = json.load(open('readme.json')) if os.path.exists('readme.json') else {}
 DOM = json.load(open('domains.json'))['domains']
+for x in DOM: x['orgs'] = [o for o in x['orgs'] if o.lower() not in HIDE]
 # maps of an account's public repositories made with repomapper, by login
 REPOMAP = {'Professor-Codephreak': 'https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md'}
 DOMAIN_OF = {o: x for x in DOM for o in x['orgs']}
@@ -57,7 +65,11 @@ def det(login, r):
 
 def studies(login, r):
     """The upstream a public research fork studies, or None."""
-    return (det(login, r).get('parent') or None) if r['fork'] and not r['private'] else None
+    up = (det(login, r).get('parent') or None) if r['fork'] and not r['private'] else None
+    return None if up and up['owner']['login'].lower() in HIDE else up
+
+def hidden_upstream(login, r):
+    return ((det(login, r).get('parent') or {}).get('owner') or {}).get('login', '').lower() in HIDE
 
 def about(login, r):
     """Best description of a public repo: its own, the upstream's for forks, else a README summary."""
@@ -156,7 +168,7 @@ def page(kind, login, v):
                 L.append(f"| [{r['name']}]({r['html_url']}) 🔒 | | {brief(r['description'])} · `{r['html_url'].replace('https://', '')}` | | |")
                 continue
             u = studies(login, r)
-            st = f"[{u['nameWithOwner']}]({u['url']})" + (' 📦' if u.get('isArchived') else '') if u else '_upstream no longer available_'
+            st = f"[{u['nameWithOwner']}]({u['url']})" + (' 📦' if u.get('isArchived') else '') if u else '_upstream not public_' if hidden_upstream(login, r) else '_upstream no longer available_'
             ustars = f"{u['stargazerCount']:,}" if u else ''
             lang = r['language'] or ((u or {}).get('primaryLanguage') or {}).get('name') or '—'
             L.append(f"| [{r['name']}]({r['html_url']}){' 📦' if r['archived'] else ''} | {st} | {brief(about(login, r), 220) or '—'} | {ustars} | {lang} |")
