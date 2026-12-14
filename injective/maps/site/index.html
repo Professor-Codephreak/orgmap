@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Injective repository maps</title>
+<meta name="claude:search" content="The hub of Injective repository maps: repository maps of InjectiveLabs. Each map shows one tile per repository by category and a searchable catalogue, with llms.txt, an XML catalogue and an ES module.">
+<meta name="generator" content="repomapper">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<link rel="alternate" type="application/xml" href="injective.xml" title="injective.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styled.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent.replace(/[↑↓]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body id="top">
+<header class="band hero"><div class="in">
+<nav class="menu" aria-label="Maps, sections and files">
+<a class="home" href="index.html">Injective repository maps</a>
+<div class="links"><a href="index.html" aria-current="page">Maps</a><a href="InjectiveLabs.html">InjectiveLabs</a><a href="llms.txt" class="mono">llms.txt</a><a href="injective.xml" class="mono">injective.xml</a><a href="dapp.mjs" class="mono">dapp.mjs</a></div>
+</nav>
+<h1>Injective repository maps</h1>
+<p>A map of every public repository of Injective Labs: what it is for, and the project it came from.</p>
+</div></header>
+<section class="band"><div class="in">
+<div class="cards">
+<article class="card" data-org="InjectiveLabs">
+<h2><a href="InjectiveLabs.html">InjectiveLabs</a><span class="status active">active</span></h2>
+<p>Every public repository of Injective Labs: SDKs, trading, AI agents, contracts and tooling, with the forks the chain was built on.</p>
+<div class="figs"></div>
+<div class="tiles" aria-hidden="true"></div>
+<a class="go" href="InjectiveLabs.html">Open the InjectiveLabs map →</a>
+</article>
+</div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="in">
+<h2>For machines and programs</h2>
+<ul class="files">
+<li><a href="llms.txt"><code>llms.txt</code></a><span>The historical reference for machines: key facts, timelines, categories and originals</span></li>
+<li><a href="injective.xml"><code>injective.xml</code></a><span>Every catalogue as XML, one &lt;repository&gt; per repository</span></li>
+<li><a href="dapp.mjs"><code>dapp.mjs</code></a><span>An ES module that loads any map in a browser or in Node</span></li>
+<li><a href="data/InjectiveLabs.json"><code>data/*.json</code></a><span>Each account's repositories, one JSON object per line</span></li>
+</ul>
+<pre class="use"><code>import { loadMap, stats } from './dapp.mjs';
+const { repos } = await loadMap('InjectiveLabs');
+console.log(stats(repos));</code></pre>
+</div></section>
+<footer class="band"><div class="in"><a class="made" href="https://github.com/cryptoAGI/repomapper"><img src="gfx/repomapper-logo.svg" alt="repomapper" width="210" height="135" loading="lazy"></a>Snapshot of the GitHub API taken 2026-12-14. View locally with <code>node server.js</code>. Made with repomapper.</div></footer>
+<script src="data/InjectiveLabs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

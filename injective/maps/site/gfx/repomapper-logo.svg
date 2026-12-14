@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1118"/>
+      <stop offset="1" stop-color="#111d28"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#59f0e2"/>
+      <stop offset="1" stop-color="#00a9ff"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b39aff"/>
+      <stop offset="1" stop-color="#6d5bff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1400" height="900" rx="36" fill="url(#bg)"/>
+  <g opacity=".14" stroke="#8ba7bd" stroke-width="1">
+    <path d="M0 150H1400M0 300H1400M0 450H1400M0 600H1400M0 750H1400"/>
+    <path d="M175 0V900M350 0V900M525 0V900M700 0V900M875 0V900M1050 0V900M1225 0V900"/>
+  </g>
+  <!-- repository constellation / map mark -->
+  <g transform="translate(700 350)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#27495b" stroke-width="13">
+      <path d="M0 0L-170 -115L-220 45L-90 175L95 160L220 25L170 -135L0 -205Z"/>
+      <path d="M-170 -115L0 0L170 -135M-220 45L0 0L220 25M-90 175L0 0L95 160"/>
+    </g>
+    <g stroke="url(#cyan)" stroke-width="9" filter="url(#glow)">
+      <path d="M0 0L-170 -115L-220 45L-90 175L95 160L220 25L170 -135L0 -205Z"/>
+      <path d="M-170 -115L0 0L170 -135M-220 45L0 0L220 25M-90 175L0 0L95 160"/>
+    </g>
+    <g fill="#0b1118" stroke-width="8" filter="url(#glow)">
+      <rect x="-42" y="-42" width="84" height="84" rx="17" stroke="url(#cyan)"/>
+      <circle cx="-170" cy="-115" r="23" stroke="#59f0e2"/>
+      <circle cx="-220" cy="45" r="23" stroke="#59f0e2"/>
+      <circle cx="-90" cy="175" r="23" stroke="#59f0e2"/>
+      <circle cx="95" cy="160" r="23" stroke="#59f0e2"/>
+      <circle cx="220" cy="25" r="23" stroke="#59f0e2"/>
+      <circle cx="170" cy="-135" r="23" stroke="#59f0e2"/>
+      <circle cx="0" cy="-205" r="23" stroke="#59f0e2"/>
+    </g>
+    <g fill="url(#violet)" stroke="#0b1118" stroke-width="5">
+      <circle cx="0" cy="0" r="13"/>
+    </g>
+    <!-- map pin / repository locator -->
+    <path d="M0 -19C-23 -19 -39 -2 -39 19C-39 49 0 82 0 82S39 49 39 19C39 -2 23 -19 0 -19Z"
+          transform="translate(0 -2) scale(.58)" fill="url(#violet)" stroke="#d7ccff" stroke-width="6"/>
+    <circle cx="0" cy="9" r="8" fill="#fff"/>
+  </g>
+  <text x="700" y="660" text-anchor="middle" fill="#f2f7fb" font-family="Inter,Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="2">repo<tspan fill="url(#cyan)">mapper</tspan></text>
+  <text x="700" y="718" text-anchor="middle" fill="#8fa9b8" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="500" letter-spacing="7">REPOSITORY INTELLIGENCE • VISUALIZED</text>
+  <path d="M430 760H970" stroke="#2a5264" stroke-width="2"/>
+  <text x="700" y="805" text-anchor="middle" fill="#59dccc" font-family="Inter,Arial,sans-serif" font-size="19" letter-spacing="4">DISCOVER  /  CLASSIFY  /  CONNECT</text>
+</svg>

@@ -13,6 +13,7 @@ Rules for reading it:
 - [README.md](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/README.md): the human index
 - [ARCHIVE.md](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/ARCHIVE.md): the concept archive, domain by domain
 - [domains.json](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/domains.json): which domain each organization is filed under
+- [injective/README.md](https://raw.githubusercontent.com/Professor-Codephreak/orgmap/main/injective/README.md): the Injective developer map, with guides in injective/docs/ and data in injective/data/
 - Each map page lists its original works with descriptions, and every research fork with the upstream it studies
 
 ## Sites

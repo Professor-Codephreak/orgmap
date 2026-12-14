@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<injective snapshot="2026-12-14" generator="repomapper" source="GitHub REST and GraphQL APIs">
+  <organization login="InjectiveLabs" host="github" url="https://github.com/InjectiveLabs" status="active" repositories="190" original="99" forks="91" upstream-deleted="0" upstream-archived="13" blocked="0" first="2018-10-29T11:31:35Z" last="2026-11-25T12:51:12Z" page="InjectiveLabs.html" created="2018-10-29">
+    <description>The fastest blockchain for finance with the lowest fees and the first multi VM infrastructure</description>
+    <categories>
+      <category name="Go libraries &amp; build tools" repositories="20" />
+      <category name="Solidity, EVM &amp; account abstraction" repositories="16" />
+      <category name="CosmWasm" repositories="16" />
+      <category name="Indexers, explorers &amp; chain data" repositories="14" />
+      <category name="Bridges, IBC &amp; interoperability" repositories="13" />
+      <category name="Apps, UI &amp; wallets" repositories="12" />
+      <category name="Nodes, validators &amp; network config" repositories="12" />
+      <category name="SDKs &amp; client libraries" repositories="11" />
+      <category name="Templates, examples &amp; tutorials" repositories="11" />
+      <category name="Testing, benchmarks &amp; chain monitoring" repositories="11" />
+      <category name="Trading, market making &amp; bots" repositories="10" />
+      <category name="Chain core: Cosmos SDK &amp; consensus" repositories="10" />
+      <category name="Docs, governance &amp; brand" repositories="8" />
+      <category name="Observability &amp; logging" repositories="8" />
+      <category name="AI &amp; agents" repositories="7" />
+      <category name="0x &amp; the original protocol" repositories="6" />
+      <category name="Oracles &amp; trusted hardware" repositories="5" />
+    </categories>
+    <repository name="injective-api-demo" url="https://github.com/InjectiveLabs/injective-api-demo" category="SDKs &amp; client libraries" kind="original" created="2021-07-18T12:14:46Z" language="Python" />
+    <repository name="injective-proto" url="https://github.com/InjectiveLabs/injective-proto" category="SDKs &amp; client libraries" kind="original" created="2023-08-05T17:46:53Z" language="Python">
+      <description>Injective generated protobuf in one place</description>
+    </repository>
+    <repository name="injective-rust" url="https://github.com/InjectiveLabs/injective-rust" category="SDKs &amp; client libraries" kind="original" created="2025-02-11T18:08:02Z" language="Rust">
+      <description>Rust libraries and bindings for Injective</description>
+    </repository>
+    <repository name="injective-ts" url="https://github.com/InjectiveLabs/injective-ts" category="SDKs &amp; client libraries" kind="original" created="2019-10-19T03:13:21Z" language="TypeScript">
+      <description>Collection of TypeScript packages that consume and interact with the Injective Chain</description>
+    </repository>
+    <repository name="injective-ts-example" url="https://github.com/InjectiveLabs/injective-ts-example" category="SDKs &amp; client libraries" kind="original" created="2021-08-05T10:08:34Z" language="TypeScript">
+      <description>An example repository based on TypeScript on interacting with our chain</description>
+    </repository>
+    <repository name="injective-ts-examples" url="https://github.com/InjectiveLabs/injective-ts-examples" category="SDKs &amp; client libraries" kind="original" created="2023-04-25T10:43:09Z" language="TypeScript">
+      <description>Examples in TypeScript.</description>
+    </repository>
+    <repository name="injective-ts-webpack-example" url="https://github.com/InjectiveLabs/injective-ts-webpack-example" category="SDKs &amp; client libraries" kind="original" created="2024-10-18T14:09:54Z" language="TypeScript" />
+    <repository name="sdk-cpp" url="https://github.com/InjectiveLabs/sdk-cpp" category="SDKs &amp; client libraries" kind="original" created="2022-09-22T09:58:32Z" language="CMake" />
+    <repository name="sdk-go" url="https://github.com/InjectiveLabs/sdk-go" category="SDKs &amp; client libraries" kind="original" created="2020-01-25T06:39:37Z" language="Go">
+      <description>Tools to work with the Injective Chain, Injective EVM and EIP712.</description>
+    </repository>
+    <repository name="sdk-python" url="https://github.com/InjectiveLabs/sdk-python" category="SDKs &amp; client libraries" kind="original" created="2021-04-20T23:57:30Z" language="Python">
+      <description>Injective Exchange API for Python clients</description>
+    </repository>
+    <repository name="sdk-python-quants" url="https://github.com/InjectiveLabs/sdk-python-quants" category="SDKs &amp; client libraries" kind="original" created="2026-08-28T16:58:52Z" language="Python" />
+    <repository name="agent-skills" url="https://github.com/InjectiveLabs/agent-skills" category="AI &amp; agents" kind="original" created="2026-01-23T14:28:52Z" language="Solidity">
+      <description>Skills to use Injective chain from agents like Claude Code.</description>
+    </repository>
+    <repository name="design-md-injective" url="https://github.com/InjectiveLabs/design-md-injective" category="AI &amp; agents" kind="original" created="2026-05-21T02:24:54Z">
+      <description>Injective DESIGN.md</description>
+    </repository>
+    <repository name="iAgent" url="https://github.com/InjectiveLabs/iAgent" category="AI &amp; agents" kind="original" created="2024-11-07T22:39:45Z" language="Python">
+      <description>An agent fine tuned on the injective trading framework and docs</description>
+    </repository>
+    <repository name="iagent-ts" url="https://github.com/InjectiveLabs/iagent-ts" category="AI &amp; agents" kind="original" created="2025-01-21T19:05:48Z" language="TypeScript" />
+    <repository name="injective-agent-sdk" url="https://github.com/InjectiveLabs/injective-agent-sdk" category="AI &amp; agents" kind="original" created="2026-03-26T11:21:38Z" language="TypeScript" />
+    <repository name="linear-cli" url="https://github.com/InjectiveLabs/linear-cli" category="AI &amp; agents" kind="fork" created="2026-02-05T14:59:12Z" upstream="schpet/linear-cli" upstream-url="https://github.com/schpet/linear-cli" language="TypeScript">
+      <description>linear without leaving the command line: list, start, and create PRs for linear issues. agent friendly.</description>
+    </repository>
+    <repository name="mcp-server" url="https://github.com/InjectiveLabs/mcp-server" category="AI &amp; agents" kind="original" created="2026-02-18T01:38:46Z" language="TypeScript">
+      <description>An MCP (Model Context Protocol) server that gives AI agents full trading capabilities on Injective — perpetual futures, spot transfers, cross-chain bridging, and raw EVM transactions.</description>
+    </repository>
+    <repository name="dexterm" url="https://github.com/InjectiveLabs/dexterm" category="Trading, market making &amp; bots" kind="original" created="2020-01-22T18:50:36Z" language="Go">
+      <description>A super-powerful command line client to InjectiveProtocol DEX</description>
+    </repository>
+    <repository name="hummingbot" url="https://github.com/InjectiveLabs/hummingbot" category="Trading, market making &amp; bots" kind="fork" created="2023-02-23T15:41:05Z" upstream="CoinAlpha/hummingbot" upstream-url="https://github.com/CoinAlpha/hummingbot" language="Python">
+      <description>Hummingbot is open source software that helps you build trading bots that run on any exchange or blockchain</description>
+    </repository>
+    <repository name="injective-cli-ts" url="https://github.com/InjectiveLabs/injective-cli-ts" category="Trading, market making &amp; bots" kind="original" created="2023-01-04T15:38:15Z" language="TypeScript">
+      <description>A simple CLI tool for Injective and its services.</description>
+    </repository>
+    <repository name="injective-guilds-service" url="https://github.com/InjectiveLabs/injective-guilds-service" category="Trading, market making &amp; bots" kind="original" created="2022-03-15T22:11:02Z" language="Go" />
+    <repository name="injective-guilds-ui" url="https://github.com/InjectiveLabs/injective-guilds-ui" category="Trading, market making &amp; bots" kind="original" created="2022-03-09T00:30:52Z" language="Vue">
+      <description>Trading Guilds Dashboard</description>
+    </repository>
+    <repository name="injective-liquidator-bot" url="https://github.com/InjectiveLabs/injective-liquidator-bot" category="Trading, market making &amp; bots" kind="original" created="2024-01-23T19:23:01Z" language="Go">
+      <description>A simple liquidation bot for derivative markets on Injective</description>
+    </repository>
+    <repository name="injective-rfq-toolkit" url="https://github.com/InjectiveLabs/injective-rfq-toolkit" category="Trading, market making &amp; bots" kind="original" created="2026-02-17T20:14:28Z" language="Python" />
+    <repository name="injective-trader" url="https://github.com/InjectiveLabs/injective-trader" category="Trading, market making &amp; bots" kind="original" created="2025-11-19T18:52:33Z" language="Python">
+      <description>A highly functional agent-based execution framework built on Injective Labs' SDK for Python</description>
+    </repository>
+    <repository name="market_monitor" url="https://github.com/InjectiveLabs/market_monitor" category="Trading, market making &amp; bots" kind="fork" created="2024-02-20T13:10:25Z" upstream="hummingbot/hummingbot" upstream-url="https://github.com/hummingbot/hummingbot" language="Python">
+      <description>Analytics</description>
+    </repository>
+    <repository name="qa-python-injective-trading-bot" url="https://github.com/InjectiveLabs/qa-python-injective-trading-bot" category="Trading, market making &amp; bots" kind="original" created="2025-08-26T14:57:40Z" language="Python">
+      <description>QA Python Injective Trading Bot - A comprehensive trading bot for the Injective Protocol</description>
+    </repository>
+    <repository name="injective-faucet-old" url="https://github.com/InjectiveLabs/injective-faucet-old" category="Apps, UI &amp; wallets" kind="original" created="2021-11-16T15:33:25Z" language="Vue">
+      <description>Faucet for claiming testnet funds.</description>
+    </repository>
+    <repository name="injective-helix-demo" url="https://github.com/InjectiveLabs/injective-helix-demo" category="Apps, UI &amp; wallets" kind="original" created="2021-04-12T13:36:25Z" language="Vue">
+      <description>Decentralized Derivatives Trading. Any Market. Anytime. Anywhere.</description>
+    </repository>
+    <repository name="injective-lite-bridge-widget" url="https://github.com/InjectiveLabs/injective-lite-bridge-widget" category="Apps, UI &amp; wallets" kind="original" created="2024-08-29T09:16:05Z" language="TypeScript">
+      <description>Lite bridge widget</description>
+    </repository>
+    <repository name="injective-lite-bridge-widget-react" url="https://github.com/InjectiveLabs/injective-lite-bridge-widget-react" category="Apps, UI &amp; wallets" kind="original" created="2024-09-13T10:35:29Z" language="TypeScript" />
+    <repository name="injective-ui" url="https://github.com/InjectiveLabs/injective-ui" category="Apps, UI &amp; wallets" kind="original" created="2022-10-25T10:40:01Z" language="TypeScript">
+      <description>Collection of UI packages to ease development across the wide range of Injective products</description>
+    </repository>
+    <repository name="keplr-wallet" url="https://github.com/InjectiveLabs/keplr-wallet" category="Apps, UI &amp; wallets" kind="fork" created="2022-01-18T23:37:51Z" upstream="qhxin2/keplr-extension" upstream-url="https://github.com/qhxin2/keplr-extension" language="TypeScript">
+      <description>Keplr is a browser extension wallet for the Inter blockchain ecosystem.</description>
+    </repository>
+    <repository name="lenster" url="https://github.com/InjectiveLabs/lenster" category="Apps, UI &amp; wallets" kind="fork" created="2023-08-02T17:43:20Z" upstream="slymnoyann/hey.xyz" upstream-url="https://github.com/slymnoyann/hey.xyz">
+      <description>Lenster is a decentralized and permissionless social media app built with Lens Protocol 🌿</description>
+    </repository>
+    <repository name="metamask-extension" url="https://github.com/InjectiveLabs/metamask-extension" category="Apps, UI &amp; wallets" kind="fork" created="2021-02-11T23:01:55Z" upstream="MetaMask/metamask-extension" upstream-url="https://github.com/MetaMask/metamask-extension" language="JavaScript">
+      <description>:globe_with_meridians: :electric_plug: The MetaMask browser extension enables browsing Ethereum blockchain enabled websites</description>
+    </repository>
+    <repository name="pdaas" url="https://github.com/InjectiveLabs/pdaas" category="Apps, UI &amp; wallets" kind="original" created="2025-10-06T15:35:40Z" language="Vue">
+      <description>perp dex as a service</description>
+    </repository>
+    <repository name="shared-packages" url="https://github.com/InjectiveLabs/shared-packages" category="Apps, UI &amp; wallets" kind="original" created="2024-06-07T09:01:24Z" />
+    <repository name="strapi-cloud-template-blog-e55b87c64b" url="https://github.com/InjectiveLabs/strapi-cloud-template-blog-e55b87c64b" category="Apps, UI &amp; wallets" kind="original" created="2025-04-10T12:24:32Z" language="JavaScript" />
+    <repository name="trezor-firmware" url="https://github.com/InjectiveLabs/trezor-firmware" category="Apps, UI &amp; wallets" kind="fork" created="2021-04-12T20:42:49Z" upstream="trezor/trezor-firmware" upstream-url="https://github.com/trezor/trezor-firmware">
+      <description>:lock: Trezor Firmware Monorepo</description>
+    </repository>
+    <repository name="awesome-injective" url="https://github.com/InjectiveLabs/awesome-injective" category="Templates, examples &amp; tutorials" kind="original" created="2024-08-01T16:38:38Z">
+      <description>A curated list of awesome injective libraries and software</description>
+    </repository>
+    <repository name="inj-examples" url="https://github.com/InjectiveLabs/inj-examples" category="Templates, examples &amp; tutorials" kind="original" created="2026-08-29T15:11:24Z" language="TypeScript">
+      <description>Templates and Examples for Injective Developers</description>
+    </repository>
+    <repository name="injective-create-app-template-nuxt-basic-starter" url="https://github.com/InjectiveLabs/injective-create-app-template-nuxt-basic-starter" category="Templates, examples &amp; tutorials" kind="original" created="2023-07-11T22:16:02Z" language="Vue" />
+    <repository name="injective-create-app-template-nuxt-full-starter" url="https://github.com/InjectiveLabs/injective-create-app-template-nuxt-full-starter" category="Templates, examples &amp; tutorials" kind="original" created="2023-07-11T22:16:24Z" language="TypeScript" />
+    <repository name="injective-create-app-template-nuxt-sc-counter" url="https://github.com/InjectiveLabs/injective-create-app-template-nuxt-sc-counter" category="Templates, examples &amp; tutorials" kind="original" created="2023-07-12T19:41:21Z" language="TypeScript" />
+    <repository name="injective-create-app-template-react-basic-starter" url="https://github.com/InjectiveLabs/injective-create-app-template-react-basic-starter" category="Templates, examples &amp; tutorials" kind="original" created="2023-07-11T22:16:50Z" language="TypeScript" />
+    <repository name="injective-create-app-template-react-full-starter" url="https://github.com/InjectiveLabs/injective-create-app-template-react-full-starter" category="Templates, examples &amp; tutorials" kind="original" created="2023-07-11T22:17:07Z" language="TypeScript" />
+    <repository name="injective-create-app-template-react-sc-counter" url="https://github.com/InjectiveLabs/injective-create-app-template-react-sc-counter" category="Templates, examples &amp; tutorials" kind="original" created="2023-07-12T19:43:01Z" language="TypeScript" />
+    <repository name="injective-create-app-template-vue-turnkey" url="https://github.com/InjectiveLabs/injective-create-app-template-vue-turnkey" category="Templates, examples &amp; tutorials" kind="original" created="2025-04-29T09:03:19Z" language="TypeScript" />
+    <repository name="injective-simple-sc-counter-ui" url="https://github.com/InjectiveLabs/injective-simple-sc-counter-ui" category="Templates, examples &amp; tutorials" kind="original" created="2023-03-15T17:38:37Z" language="TypeScript" />
+    <repository name="pryntr-bot" url="https://github.com/InjectiveLabs/pryntr-bot" category="Templates, examples &amp; tutorials" kind="original" created="2026-08-30T16:54:24Z" language="TypeScript" />
+    <repository name="account-abstraction" url="https://github.com/InjectiveLabs/account-abstraction" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2024-11-04T21:44:17Z" upstream="eth-infinitism/account-abstraction" upstream-url="https://github.com/eth-infinitism/account-abstraction" />
+    <repository name="bundler-spec-tests" url="https://github.com/InjectiveLabs/bundler-spec-tests" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2024-11-04T21:43:41Z" upstream="alchemyplatform/bundler-spec-tests" upstream-url="https://github.com/alchemyplatform/bundler-spec-tests" upstream-archived="true">
+      <description>Bundler specification test suites</description>
+    </repository>
+    <repository name="dstoken" url="https://github.com/InjectiveLabs/dstoken" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2026-05-12T21:14:32Z" upstream="securitize-io/dstoken" upstream-url="https://github.com/securitize-io/dstoken" language="TypeScript">
+      <description>DSToken - The DS Protocol implementation</description>
+    </repository>
+    <repository name="etherman" url="https://github.com/InjectiveLabs/etherman" category="Solidity, EVM &amp; account abstraction" kind="original" created="2020-08-30T00:40:43Z" language="Go">
+      <description>Etherman is a CLI tool for managing and testing Solidity contract deployments, written in pure Go.</description>
+    </repository>
+    <repository name="ethermint" url="https://github.com/InjectiveLabs/ethermint" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2024-02-19T13:42:03Z" upstream="crypto-org-chain/ethermint" upstream-url="https://github.com/crypto-org-chain/ethermint" language="Go" />
+    <repository name="evm-gateway" url="https://github.com/InjectiveLabs/evm-gateway" category="Solidity, EVM &amp; account abstraction" kind="original" created="2026-03-25T09:48:05Z" language="Go">
+      <description>A standalone Injective EVM JSON-RPC server.</description>
+    </repository>
+    <repository name="evmos" url="https://github.com/InjectiveLabs/evmos" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2024-01-13T13:59:28Z" upstream="evmos/evmos" upstream-url="https://github.com/evmos/evmos">
+      <description>Evmos is the first decentralized EVM chain on the Cosmos Network. It's implementing the first EVM stack focused on native, cross-chain applications. Evmos is the flagship implementation of Ethermint, an EVM library built for the Cosmos Network by the Evmos Core Developement Team.</description>
+    </repository>
+    <repository name="foundry" url="https://github.com/InjectiveLabs/foundry" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2025-11-03T22:07:31Z" upstream="foundry-rs/foundry" upstream-url="https://github.com/foundry-rs/foundry" language="Rust">
+      <description>Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.</description>
+    </repository>
+    <repository name="go-ethereum-archived" url="https://github.com/InjectiveLabs/go-ethereum-archived" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2020-08-31T02:54:58Z" upstream="ethereum/go-ethereum" upstream-url="https://github.com/ethereum/go-ethereum" language="Go">
+      <description>Official Go implementation of the Ethereum protocol</description>
+    </repository>
+    <repository name="go-ethereum-hdwallet" url="https://github.com/InjectiveLabs/go-ethereum-hdwallet" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2023-03-23T05:07:17Z" upstream="miguelmota/go-ethereum-hdwallet" upstream-url="https://github.com/miguelmota/go-ethereum-hdwallet">
+      <description>Ethereum HD Wallet derivations in Go (golang)</description>
+    </repository>
+    <repository name="injective-token-contract" url="https://github.com/InjectiveLabs/injective-token-contract" category="Solidity, EVM &amp; account abstraction" kind="original" created="2019-10-28T22:37:38Z" language="Solidity">
+      <description>Injective (INJ) ERC-20 token contracts</description>
+    </repository>
+    <repository name="openzeppelin-contracts" url="https://github.com/InjectiveLabs/openzeppelin-contracts" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2020-09-14T21:32:27Z" upstream="OpenZeppelin/openzeppelin-contracts" upstream-url="https://github.com/OpenZeppelin/openzeppelin-contracts">
+      <description>OpenZeppelin Contracts is a library for secure smart contract development.</description>
+    </repository>
+    <repository name="rundler" url="https://github.com/InjectiveLabs/rundler" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2024-11-04T21:42:39Z" upstream="alchemyplatform/rundler" upstream-url="https://github.com/alchemyplatform/rundler" language="Rust">
+      <description>An ERC-4337 Bundler in Rust</description>
+    </repository>
+    <repository name="solidity-contracts" url="https://github.com/InjectiveLabs/solidity-contracts" category="Solidity, EVM &amp; account abstraction" kind="original" created="2024-09-16T21:59:20Z" language="Solidity" />
+    <repository name="stablecoin-evm" url="https://github.com/InjectiveLabs/stablecoin-evm" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2025-10-06T07:21:39Z" upstream="circlefin/stablecoin-evm" upstream-url="https://github.com/circlefin/stablecoin-evm" language="JavaScript">
+      <description>Source repository for smart contracts used by Circle's stablecoins on EVM-compatible blockchains</description>
+    </repository>
+    <repository name="truffle" url="https://github.com/InjectiveLabs/truffle" category="Solidity, EVM &amp; account abstraction" kind="fork" created="2020-04-17T20:02:06Z" upstream="ConsenSys-archive/truffle" upstream-url="https://github.com/ConsenSys-archive/truffle" upstream-archived="true" language="JavaScript">
+      <description>A tool for developing smart contracts. Crafted with the finest cacaos.</description>
+    </repository>
+    <repository name="CosmWasm101" url="https://github.com/InjectiveLabs/CosmWasm101" category="CosmWasm" kind="original" created="2023-03-06T09:30:51Z" language="Rust">
+      <description>Introduction to CosmWasm for 2023 Hackathon</description>
+    </repository>
+    <repository name="cw-counter" url="https://github.com/InjectiveLabs/cw-counter" category="CosmWasm" kind="original" created="2022-12-16T17:43:51Z" language="Rust">
+      <description>Example contract for the Docs</description>
+    </repository>
+    <repository name="cw-injective" url="https://github.com/InjectiveLabs/cw-injective" category="CosmWasm" kind="original" created="2022-01-08T21:38:50Z" language="Rust" />
+    <repository name="cw-multi-test" url="https://github.com/InjectiveLabs/cw-multi-test" category="CosmWasm" kind="fork" created="2022-11-17T14:46:38Z" upstream="CosmWasm/cw-multi-test" upstream-url="https://github.com/CosmWasm/cw-multi-test" language="Rust">
+      <description>CosmWasm multi-contract testing framework</description>
+    </repository>
+    <repository name="cw-plus" url="https://github.com/InjectiveLabs/cw-plus" category="CosmWasm" kind="fork" created="2022-04-07T15:55:39Z" upstream="CosmWasm/cw-plus" upstream-url="https://github.com/CosmWasm/cw-plus" language="Rust">
+      <description>Production Quality contracts under open source licenses</description>
+    </repository>
+    <repository name="cw-template" url="https://github.com/InjectiveLabs/cw-template" category="CosmWasm" kind="fork" created="2022-02-23T02:26:07Z" upstream="CosmWasm/cw-template" upstream-url="https://github.com/CosmWasm/cw-template">
+      <description>Quickstart template to get started writing your own cosmwasm contracts</description>
+    </repository>
+    <repository name="cw-tokens" url="https://github.com/InjectiveLabs/cw-tokens" category="CosmWasm" kind="fork" created="2022-04-18T01:03:31Z" upstream="CosmWasm/cw-tokens" upstream-url="https://github.com/CosmWasm/cw-tokens" upstream-archived="true" language="Rust">
+      <description>Examples of cw20 usage, extracted from cw-plus, maintained by the community</description>
+    </repository>
+    <repository name="cw20-adapter" url="https://github.com/InjectiveLabs/cw20-adapter" category="CosmWasm" kind="original" created="2022-11-07T11:02:58Z" language="Rust" />
+    <repository name="injective-auction-pool-PFC" url="https://github.com/InjectiveLabs/injective-auction-pool-PFC" category="CosmWasm" kind="fork" created="2025-05-22T16:03:04Z" upstream="White-Whale-Defi-Platform/injective-auction-pool" upstream-url="https://github.com/White-Whale-Defi-Platform/injective-auction-pool">
+      <description>contracts to interact with injective's burn auction</description>
+    </repository>
+    <repository name="injective-hedgefund" url="https://github.com/InjectiveLabs/injective-hedgefund" category="CosmWasm" kind="original" created="2023-03-02T05:35:43Z" language="Rust">
+      <description>Basic functionality for a CosmWasm-based semi-decentralized hedgefund incl hurdle rates</description>
+    </repository>
+    <repository name="skip-go-cosmwasm-contracts" url="https://github.com/InjectiveLabs/skip-go-cosmwasm-contracts" category="CosmWasm" kind="fork" created="2025-01-28T20:34:39Z" upstream="skip-mev/skip-go-cosmwasm-contracts" upstream-url="https://github.com/skip-mev/skip-go-cosmwasm-contracts">
+      <description>CosmWasm Contracts for Skip Go</description>
+    </repository>
+    <repository name="swap-contract" url="https://github.com/InjectiveLabs/swap-contract" category="CosmWasm" kind="original" created="2023-05-25T17:11:11Z" language="Rust" />
+    <repository name="test-tube" url="https://github.com/InjectiveLabs/test-tube" category="CosmWasm" kind="original" created="2023-05-23T09:58:52Z" language="Rust">
+      <description>Enables testing CosmWasm contracts against Injective chain without mocks!</description>
+    </repository>
+    <repository name="wasmd-archived" url="https://github.com/InjectiveLabs/wasmd-archived" category="CosmWasm" kind="fork" created="2022-05-09T18:03:42Z" upstream="CosmWasm/wasmd" upstream-url="https://github.com/CosmWasm/wasmd" language="Go">
+      <description>Basic cosmos-sdk app with web assembly smart contracts</description>
+    </repository>
+    <repository name="wasmvm" url="https://github.com/InjectiveLabs/wasmvm" category="CosmWasm" kind="fork" created="2023-12-25T13:45:50Z" upstream="CosmWasm/wasmvm" upstream-url="https://github.com/CosmWasm/wasmvm">
+      <description>Go bindings to the running cosmwasm contracts with wasmer</description>
+    </repository>
+    <repository name="wynddao" url="https://github.com/InjectiveLabs/wynddao" category="CosmWasm" kind="fork" created="2024-08-13T10:18:51Z" upstream="wynddao/wynddao" upstream-url="https://github.com/wynddao/wynddao">
+      <description>Smart contracts for the $WYND token and Wynd DAO</description>
+    </repository>
+    <repository name="block-sdk-archived" url="https://github.com/InjectiveLabs/block-sdk-archived" category="Chain core: Cosmos SDK &amp; consensus" kind="fork" created="2025-02-04T11:23:05Z" upstream="skip-mev/block-sdk" upstream-url="https://github.com/skip-mev/block-sdk" upstream-archived="true" language="Go">
+      <description>🎨 Programmable Block Builder for Cosmos Chains</description>
+    </repository>
+    <repository name="btree" url="https://github.com/InjectiveLabs/btree" category="Chain core: Cosmos SDK &amp; consensus" kind="fork" created="2025-04-01T07:36:14Z" upstream="tidwall/btree" upstream-url="https://github.com/tidwall/btree" language="Go">
+      <description>B-tree implementation for Go</description>
+    </repository>
+    <repository name="cometbft-archived" url="https://github.com/InjectiveLabs/cometbft-archived" category="Chain core: Cosmos SDK &amp; consensus" kind="fork" created="2023-03-16T14:39:03Z" upstream="cometbft/cometbft" upstream-url="https://github.com/cometbft/cometbft" language="Go">
+      <description>CometBFT: A distributed, Byzantine fault-tolerant, deterministic state machine replication engine, and fork of Tendermint Core.</description>
+    </repository>
+    <repository name="cometbft-db" url="https://github.com/InjectiveLabs/cometbft-db" category="Chain core: Cosmos SDK &amp; consensus" kind="fork" created="2025-02-14T16:49:28Z" upstream="cometbft/cometbft-db" upstream-url="https://github.com/cometbft/cometbft-db" language="Go">
+      <description>Database wrapper for CometBFT</description>
+    </repository>
+    <repository name="cosmos-sdk-archived" url="https://github.com/InjectiveLabs/cosmos-sdk-archived" category="Chain core: Cosmos SDK &amp; consensus" kind="fork" created="2021-12-22T23:17:28Z" upstream="cosmos/cosmos-sdk" upstream-url="https://github.com/cosmos/cosmos-sdk" language="Go">
+      <description>:chains: A Framework for Building High Value Public Blockchains :sparkles:</description>
+    </repository>
+    <repository name="gogoproto" url="https://github.com/InjectiveLabs/gogoproto" category="Chain core: Cosmos SDK &amp; consensus" kind="fork" created="2026-03-06T13:17:31Z" upstream="cosmos/gogoproto" upstream-url="https://github.com/cosmos/gogoproto" language="Go">
+      <description>Protocol Buffers for Go with Gadgets for Cosmos</description>
+    </repository>
+    <repository name="goleveldb" url="https://github.com/InjectiveLabs/goleveldb" category="Chain core: Cosmos SDK &amp; consensus" kind="fork" created="2022-11-16T04:38:50Z" upstream="syndtr/goleveldb" upstream-url="https://github.com/syndtr/goleveldb" language="Go">
+      <description>LevelDB key/value database in Go.</description>
+    </repository>
+    <repository name="iavl" url="https://github.com/InjectiveLabs/iavl" category="Chain core: Cosmos SDK &amp; consensus" kind="fork" created="2020-11-03T19:43:45Z" upstream="cosmos/iavl" upstream-url="https://github.com/cosmos/iavl">
+      <description>Merkleized IAVL+ Tree implementation in Go</description>
+    </repository>
+    <repository name="informal-tendermint" url="https://github.com/InjectiveLabs/informal-tendermint" category="Chain core: Cosmos SDK &amp; consensus" kind="fork" created="2023-02-16T04:09:51Z" upstream="informalsystems/tendermint" upstream-url="https://github.com/informalsystems/tendermint">
+      <description>A fork of the original Tendermint Core repository</description>
+    </repository>
+    <repository name="tendermint" url="https://github.com/InjectiveLabs/tendermint" category="Chain core: Cosmos SDK &amp; consensus" kind="fork" created="2023-02-03T03:18:15Z" upstream="tendermint/tendermint" upstream-url="https://github.com/tendermint/tendermint">
+      <description>⟁ Tendermint Core (BFT Consensus) in Go</description>
+    </repository>
+    <repository name="cardano-ibc-incubator" url="https://github.com/InjectiveLabs/cardano-ibc-incubator" category="Bridges, IBC &amp; interoperability" kind="fork" created="2026-06-15T08:37:03Z" upstream="cardano-foundation/cardano-ibc-incubator" upstream-url="https://github.com/cardano-foundation/cardano-ibc-incubator" language="TypeScript">
+      <description>Cardano implementation of IBC v1</description>
+    </repository>
+    <repository name="cosmos-gravity-bridge" url="https://github.com/InjectiveLabs/cosmos-gravity-bridge" category="Bridges, IBC &amp; interoperability" kind="fork" created="2021-03-01T12:53:14Z" upstream="althea-net/cosmos-gravity-bridge" upstream-url="https://github.com/althea-net/cosmos-gravity-bridge" language="Go">
+      <description>A CosmosSDK application for moving assets on and off of EVM based, POW chains</description>
+    </repository>
+    <repository name="cw-hyperlane" url="https://github.com/InjectiveLabs/cw-hyperlane" category="Bridges, IBC &amp; interoperability" kind="fork" created="2025-01-17T13:56:00Z" upstream="many-things/cw-hyperlane" upstream-url="https://github.com/many-things/cw-hyperlane" />
+    <repository name="hyperlane-cosmos" url="https://github.com/InjectiveLabs/hyperlane-cosmos" category="Bridges, IBC &amp; interoperability" kind="fork" created="2025-04-28T08:24:52Z" upstream="bcp-innovations/hyperlane-cosmos" upstream-url="https://github.com/bcp-innovations/hyperlane-cosmos" language="Go">
+      <description>The Cosmos SDK implementation of Hyperlane.</description>
+    </repository>
+    <repository name="hyperlane-monorepo" url="https://github.com/InjectiveLabs/hyperlane-monorepo" category="Bridges, IBC &amp; interoperability" kind="fork" created="2025-09-29T15:30:39Z" upstream="hyperlane-xyz/hyperlane-monorepo" upstream-url="https://github.com/hyperlane-xyz/hyperlane-monorepo" language="TypeScript">
+      <description>The home for Hyperlane core contracts, sdk packages, and other infrastructure</description>
+    </repository>
+    <repository name="hyperlane-monorepo2" url="https://github.com/InjectiveLabs/hyperlane-monorepo2" category="Bridges, IBC &amp; interoperability" kind="fork" created="2025-05-23T17:03:08Z" upstream="GalaxyNode/abacus-monorepo" upstream-url="https://github.com/GalaxyNode/abacus-monorepo" language="TypeScript">
+      <description>The home for Hyperlane core contracts, sdk packages, and other infrastructure</description>
+    </repository>
+    <repository name="hyperlane-registry" url="https://github.com/InjectiveLabs/hyperlane-registry" category="Bridges, IBC &amp; interoperability" kind="fork" created="2025-01-21T13:56:34Z" upstream="hyperlane-xyz/hyperlane-registry" upstream-url="https://github.com/hyperlane-xyz/hyperlane-registry">
+      <description>A collection of configs, artifacts, and schemas for Hyperlane</description>
+    </repository>
+    <repository name="ibc-apps-archived" url="https://github.com/InjectiveLabs/ibc-apps-archived" category="Bridges, IBC &amp; interoperability" kind="fork" created="2024-04-30T08:36:42Z" upstream="cosmos/ibc-apps" upstream-url="https://github.com/cosmos/ibc-apps" language="Go">
+      <description>IBC applications and middleware for Cosmos SDK chains.</description>
+    </repository>
+    <repository name="ibc-go-archived" url="https://github.com/InjectiveLabs/ibc-go-archived" category="Bridges, IBC &amp; interoperability" kind="fork" created="2023-01-06T04:52:59Z" upstream="lfdt-ibc/ibc-go" upstream-url="https://github.com/lfdt-ibc/ibc-go" language="Go">
+      <description>Interblockchain Communication Protocol (IBC) implementation in Golang.</description>
+    </repository>
+    <repository name="ibc-rs" url="https://github.com/InjectiveLabs/ibc-rs" category="Bridges, IBC &amp; interoperability" kind="fork" created="2021-08-09T00:34:43Z" upstream="informalsystems/hermes" upstream-url="https://github.com/informalsystems/hermes" language="Rust">
+      <description>IBC Relayer (Hermes) and Modules in Rust</description>
+    </repository>
+    <repository name="matic-cli" url="https://github.com/InjectiveLabs/matic-cli" category="Bridges, IBC &amp; interoperability" kind="fork" created="2020-05-30T21:27:13Z" upstream="0xPolygon/matic-cli" upstream-url="https://github.com/0xPolygon/matic-cli" upstream-archived="true">
+      <description>A CLI to setup and manage Matic validator nodes</description>
+    </repository>
+    <repository name="peggo" url="https://github.com/InjectiveLabs/peggo" category="Bridges, IBC &amp; interoperability" kind="original" created="2021-01-12T07:27:57Z" language="Go">
+      <description>Moved to injective-core repo https://github.com/InjectiveFoundation/injective-core/blob/master/peggo</description>
+    </repository>
+    <repository name="relayer" url="https://github.com/InjectiveLabs/relayer" category="Bridges, IBC &amp; interoperability" kind="fork" created="2021-07-21T01:48:32Z" upstream="bandprotocol/relayer" upstream-url="https://github.com/bandprotocol/relayer" language="Go">
+      <description>An example of a server side IBC relayer to be used for Game of Zones and beyond</description>
+    </repository>
+    <repository name="heighliner" url="https://github.com/InjectiveLabs/heighliner" category="Nodes, validators &amp; network config" kind="fork" created="2024-09-30T17:04:46Z" upstream="amygdala-labs/heighliner" upstream-url="https://github.com/amygdala-labs/heighliner">
+      <description>Repository of docker images for the node software of Cosmos chains</description>
+    </repository>
+    <repository name="horcrux" url="https://github.com/InjectiveLabs/horcrux" category="Nodes, validators &amp; network config" kind="fork" created="2025-08-01T08:07:43Z" upstream="qj0r9j0vc2/horcrux" upstream-url="https://github.com/qj0r9j0vc2/horcrux" language="Go">
+      <description>Threshold HA CometBFT/Tendermint remote signer</description>
+    </repository>
+    <repository name="injective-chain-releases" url="https://github.com/InjectiveLabs/injective-chain-releases" category="Nodes, validators &amp; network config" kind="original" created="2021-02-12T18:49:55Z" language="Shell">
+      <description>This repo contains all the published binaries of the Injective Chain</description>
+    </repository>
+    <repository name="injective-core-releases" url="https://github.com/InjectiveLabs/injective-core-releases" category="Nodes, validators &amp; network config" kind="original" created="2019-11-10T16:52:08Z" language="Shell">
+      <description>Public releases for relayerd, relayer-api and other components of injective-core</description>
+    </repository>
+    <repository name="injective-equinox-rewards" url="https://github.com/InjectiveLabs/injective-equinox-rewards" category="Nodes, validators &amp; network config" kind="original" created="2021-06-22T14:16:52Z" language="JavaScript">
+      <description>Equinox Staking rewards calculation</description>
+    </repository>
+    <repository name="mainnet-config" url="https://github.com/InjectiveLabs/mainnet-config" category="Nodes, validators &amp; network config" kind="original" created="2021-06-09T07:56:58Z" language="Shell" />
+    <repository name="mainnet-genesis" url="https://github.com/InjectiveLabs/mainnet-genesis" category="Nodes, validators &amp; network config" kind="original" created="2021-06-25T06:59:44Z">
+      <description>Genesis configuration for the Injective Protocol Mainnet</description>
+    </repository>
+    <repository name="mainnet-genesis-dryrun" url="https://github.com/InjectiveLabs/mainnet-genesis-dryrun" category="Nodes, validators &amp; network config" kind="original" created="2021-04-22T05:29:24Z" />
+    <repository name="rosetta" url="https://github.com/InjectiveLabs/rosetta" category="Nodes, validators &amp; network config" kind="fork" created="2025-03-25T11:34:40Z" upstream="cosmos/rosetta" upstream-url="https://github.com/cosmos/rosetta">
+      <description>Rosetta implementation for cosmos zones</description>
+    </repository>
+    <repository name="stitch" url="https://github.com/InjectiveLabs/stitch" category="Nodes, validators &amp; network config" kind="original" created="2026-07-23T09:09:26Z" language="Go">
+      <description>A height-aware multi-protocol gateway for Cosmos and Injective node fleets.</description>
+    </repository>
+    <repository name="testnet" url="https://github.com/InjectiveLabs/testnet" category="Nodes, validators &amp; network config" kind="original" created="2020-12-20T18:12:00Z" language="JavaScript">
+      <description>This repository contains the network config required to run an Injective testnet node</description>
+    </repository>
+    <repository name="validator-images" url="https://github.com/InjectiveLabs/validator-images" category="Nodes, validators &amp; network config" kind="fork" created="2023-06-08T22:34:22Z" upstream="aws-samples/image-optimization" upstream-url="https://github.com/aws-samples/image-optimization" language="TypeScript">
+      <description>Simple, performant and cost efficient solution for optimizing images using Amazon CloudFront, Amazon S3 and AWS Lambda</description>
+    </repository>
+    <repository name="blockscout" url="https://github.com/InjectiveLabs/blockscout" category="Indexers, explorers &amp; chain data" kind="fork" created="2020-06-01T20:06:04Z" upstream="blockscout/blockscout" upstream-url="https://github.com/blockscout/blockscout">
+      <description>Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.</description>
+    </repository>
+    <repository name="DeFi-Pulse-Adapters" url="https://github.com/InjectiveLabs/DeFi-Pulse-Adapters" category="Indexers, explorers &amp; chain data" kind="fork" created="2021-04-11T21:03:47Z" upstream="ConcourseOpen/DeFi-Pulse-Adapters" upstream-url="https://github.com/ConcourseOpen/DeFi-Pulse-Adapters">
+      <description>DeFi Pulse Adapters - Official Repository so DeFi projects can keep their metrics up to date on DeFi Pulse</description>
+    </repository>
+    <repository name="explorer-core-plugins" url="https://github.com/InjectiveLabs/explorer-core-plugins" category="Indexers, explorers &amp; chain data" kind="fork" created="2020-11-18T00:35:11Z" upstream="Alethio/explorer-core-plugins" upstream-url="https://github.com/Alethio/explorer-core-plugins" upstream-archived="true">
+      <description>Alethio Explorer core plugins that provide basic functionality</description>
+    </repository>
+    <repository name="firehose-cosmos" url="https://github.com/InjectiveLabs/firehose-cosmos" category="Indexers, explorers &amp; chain data" kind="fork" created="2023-02-23T10:17:58Z" upstream="graphprotocol/firehose-cosmos" upstream-url="https://github.com/graphprotocol/firehose-cosmos" language="Go">
+      <description>Cosmos Firehose integration</description>
+    </repository>
+    <repository name="graph-cli" url="https://github.com/InjectiveLabs/graph-cli" category="Indexers, explorers &amp; chain data" kind="fork" created="2020-09-20T13:36:14Z" upstream="graphprotocol/graph-tooling" upstream-url="https://github.com/graphprotocol/graph-tooling">
+      <description>The Graph data source runtime for mappings written in WASM</description>
+    </repository>
+    <repository name="graph-node" url="https://github.com/InjectiveLabs/graph-node" category="Indexers, explorers &amp; chain data" kind="fork" created="2020-11-23T12:29:31Z" upstream="graphprotocol/graph-node" upstream-url="https://github.com/graphprotocol/graph-node" language="Rust">
+      <description>Graph Node indexes data from blockchains such as Ethereum and serves it over GraphQL</description>
+    </repository>
+    <repository name="injective-evm-explorer" url="https://github.com/InjectiveLabs/injective-evm-explorer" category="Indexers, explorers &amp; chain data" kind="fork" created="2020-11-17T23:53:53Z" upstream="Alethio/ethereum-lite-explorer" upstream-url="https://github.com/Alethio/ethereum-lite-explorer" upstream-archived="true">
+      <description>Fork of Alethio's Ethereum Explorer that works with Injective EVM</description>
+    </repository>
+    <repository name="injective-explorer-legacy" url="https://github.com/InjectiveLabs/injective-explorer-legacy" category="Indexers, explorers &amp; chain data" kind="fork" created="2020-04-26T16:17:18Z" upstream="forbole/big-dipper" upstream-url="https://github.com/forbole/big-dipper" upstream-archived="true" language="JavaScript">
+      <description>A block explorer for Injective Chain</description>
+    </repository>
+    <repository name="injective-explorer-mintscan-backend" url="https://github.com/InjectiveLabs/injective-explorer-mintscan-backend" category="Indexers, explorers &amp; chain data" kind="fork" created="2020-11-29T14:42:28Z" upstream="cosmostation/mintscan-binance-dex-backend" upstream-url="https://github.com/cosmostation/mintscan-binance-dex-backend" language="Go">
+      <description>Mintscan Backend for Injective Chain</description>
+    </repository>
+    <repository name="injective-indexer-releases" url="https://github.com/InjectiveLabs/injective-indexer-releases" category="Indexers, explorers &amp; chain data" kind="original" created="2026-10-05T17:35:16Z" language="Makefile">
+      <description>This repository helps spin up a new injective indexer stack</description>
+    </repository>
+    <repository name="injective-lists" url="https://github.com/InjectiveLabs/injective-lists" category="Indexers, explorers &amp; chain data" kind="original" created="2023-12-28T15:24:52Z" language="TypeScript">
+      <description>A place to store JSON lists for different purposes.</description>
+    </repository>
+    <repository name="injective-token-meta" url="https://github.com/InjectiveLabs/injective-token-meta" category="Indexers, explorers &amp; chain data" kind="original" created="2021-10-08T08:33:05Z" language="Go" />
+    <repository name="old-injective-explorer" url="https://github.com/InjectiveLabs/old-injective-explorer" category="Indexers, explorers &amp; chain data" kind="original" created="2019-10-25T02:11:38Z" language="Vue">
+      <description>Blockchain explorer for Injective. Supports JSON transactions and UTF-8</description>
+    </repository>
+    <repository name="substreams-example" url="https://github.com/InjectiveLabs/substreams-example" category="Indexers, explorers &amp; chain data" kind="original" created="2023-05-15T12:45:11Z" />
+    <repository name="bandchain" url="https://github.com/InjectiveLabs/bandchain" category="Oracles &amp; trusted hardware" kind="fork" created="2021-07-27T23:11:44Z" upstream="bandprotocol/bandchain" upstream-url="https://github.com/bandprotocol/bandchain" upstream-archived="true" language="Reason">
+      <description>BandChain - Decentralized Data Delivery Network</description>
+    </repository>
+    <repository name="bandchain-packet" url="https://github.com/InjectiveLabs/bandchain-packet" category="Oracles &amp; trusted hardware" kind="fork" created="2023-03-27T09:20:50Z" upstream="bandprotocol/bandchain-packet" upstream-url="https://github.com/bandprotocol/bandchain-packet" language="Go">
+      <description>Oracle packet type using to request and get response from BandChain</description>
+    </repository>
+    <repository name="injective-band-request-parser" url="https://github.com/InjectiveLabs/injective-band-request-parser" category="Oracles &amp; trusted hardware" kind="original" created="2021-12-15T01:30:22Z" language="TypeScript" />
+    <repository name="injective-oracle-scaffold" url="https://github.com/InjectiveLabs/injective-oracle-scaffold" category="Oracles &amp; trusted hardware" kind="original" created="2021-03-25T17:56:37Z" language="JavaScript" />
+    <repository name="quex-pack" url="https://github.com/InjectiveLabs/quex-pack" category="Oracles &amp; trusted hardware" kind="fork" created="2026-08-18T00:26:12Z" upstream="quex-tech/quex-pack" upstream-url="https://github.com/quex-tech/quex-pack" language="C">
+      <description>Fork of quex-pack adapted for injective-tee-sdk</description>
+    </repository>
+    <repository name="0x-exchange-omnibus" url="https://github.com/InjectiveLabs/0x-exchange-omnibus" category="0x &amp; the original protocol" kind="original" created="2020-04-18T12:10:14Z" language="Solidity">
+      <description>0x Exchange infrastructure adapted to Solidity ^0.6.0</description>
+    </repository>
+    <repository name="0x-mesh" url="https://github.com/InjectiveLabs/0x-mesh" category="0x &amp; the original protocol" kind="fork" created="2020-08-12T18:53:42Z" upstream="0xProject/0x-mesh" upstream-url="https://github.com/0xProject/0x-mesh" upstream-archived="true" language="Go">
+      <description>A peer-to-peer network for sharing 0x orders</description>
+    </repository>
+    <repository name="0x-monorepo" url="https://github.com/InjectiveLabs/0x-monorepo" category="0x &amp; the original protocol" kind="fork" created="2020-05-31T23:55:34Z" upstream="0xProject/0x-monorepo" upstream-url="https://github.com/0xProject/0x-monorepo">
+      <description>0x protocol monorepo - includes our smart contracts and many developer tools</description>
+    </repository>
+    <repository name="injective-futures-protocol" url="https://github.com/InjectiveLabs/injective-futures-protocol" category="0x &amp; the original protocol" kind="fork" created="2019-10-05T04:08:10Z" upstream="UMAprotocol/protocol" upstream-url="https://github.com/UMAprotocol/protocol">
+      <description>Injective Fork of the UMA Protocol Running on Ethereum</description>
+    </repository>
+    <repository name="injective-protocol-specification" url="https://github.com/InjectiveLabs/injective-protocol-specification" category="0x &amp; the original protocol" kind="original" created="2019-10-19T03:44:21Z">
+      <description>Specification for Injective Protocol</description>
+    </repository>
+    <repository name="vdf" url="https://github.com/InjectiveLabs/vdf" category="0x &amp; the original protocol" kind="original" created="2018-10-29T11:31:35Z" language="Python">
+      <description>VDF Implementations</description>
+    </repository>
+    <repository name="chain-stresser" url="https://github.com/InjectiveLabs/chain-stresser" category="Testing, benchmarks &amp; chain monitoring" kind="original" created="2023-02-16T09:33:02Z" language="Go" />
+    <repository name="chainstreamer_latency_test" url="https://github.com/InjectiveLabs/chainstreamer_latency_test" category="Testing, benchmarks &amp; chain monitoring" kind="original" created="2024-01-29T09:55:21Z" language="Go" />
+    <repository name="cmt-top" url="https://github.com/InjectiveLabs/cmt-top" category="Testing, benchmarks &amp; chain monitoring" kind="original" created="2026-09-16T15:14:18Z" language="Go" />
+    <repository name="cometbft-load-test" url="https://github.com/InjectiveLabs/cometbft-load-test" category="Testing, benchmarks &amp; chain monitoring" kind="fork" created="2024-03-20T23:51:33Z" upstream="cometbft/cometbft-load-test" upstream-url="https://github.com/cometbft/cometbft-load-test">
+      <description>Load testing framework for CometBFT-based networks</description>
+    </repository>
+    <repository name="coremon" url="https://github.com/InjectiveLabs/coremon" category="Testing, benchmarks &amp; chain monitoring" kind="original" created="2024-10-03T12:57:36Z" language="Go Template">
+      <description>Precise chain monitoring tool for benchmarks and debugging the mainnet.</description>
+    </repository>
+    <repository name="devnetify-testbed" url="https://github.com/InjectiveLabs/devnetify-testbed" category="Testing, benchmarks &amp; chain monitoring" kind="original" created="2025-05-17T07:56:32Z" language="Shell">
+      <description>This repo is a demo case for the devnetify process.</description>
+    </repository>
+    <repository name="ephyra" url="https://github.com/InjectiveLabs/ephyra" category="Testing, benchmarks &amp; chain monitoring" kind="fork" created="2026-11-25T12:51:12Z" upstream="datadog-labs/ephyra" upstream-url="https://github.com/datadog-labs/ephyra">
+      <description>A property-based testing library for the LLM era</description>
+    </repository>
+    <repository name="gex" url="https://github.com/InjectiveLabs/gex" category="Testing, benchmarks &amp; chain monitoring" kind="fork" created="2025-09-17T11:30:14Z" upstream="cosmos/gex" upstream-url="https://github.com/cosmos/gex" upstream-archived="true">
+      <description>In-terminal explorer for Cosmos SDK blockchains.</description>
+    </repository>
+    <repository name="injective-starnet" url="https://github.com/InjectiveLabs/injective-starnet" category="Testing, benchmarks &amp; chain monitoring" kind="original" created="2025-02-18T14:51:22Z" language="Go">
+      <description>Starnet is galactic-scale orchestrator for distributed cosmos networks.</description>
+    </repository>
+    <repository name="injective-testing" url="https://github.com/InjectiveLabs/injective-testing" category="Testing, benchmarks &amp; chain monitoring" kind="original" created="2025-11-06T12:04:57Z" />
+    <repository name="interchaintest" url="https://github.com/InjectiveLabs/interchaintest" category="Testing, benchmarks &amp; chain monitoring" kind="fork" created="2024-10-20T00:28:09Z" upstream="amygdala-labs/interchaintest" upstream-url="https://github.com/amygdala-labs/interchaintest" language="Go">
+      <description>e2e testing framework for the interchain</description>
+    </repository>
+    <repository name="api-exchange-docs" url="https://github.com/InjectiveLabs/api-exchange-docs" category="Docs, governance &amp; brand" kind="original" created="2020-08-12T09:38:35Z" language="Shell">
+      <description>Injective Protocol Documentation</description>
+    </repository>
+    <repository name="branding" url="https://github.com/InjectiveLabs/branding" category="Docs, governance &amp; brand" kind="original" created="2019-10-19T08:32:34Z">
+      <description>Injective Logos and other media</description>
+    </repository>
+    <repository name="governance" url="https://github.com/InjectiveLabs/governance" category="Docs, governance &amp; brand" kind="original" created="2021-11-06T08:57:31Z">
+      <description>Injective Chain Governance</description>
+    </repository>
+    <repository name="inevm-docs-mintlify" url="https://github.com/InjectiveLabs/inevm-docs-mintlify" category="Docs, governance &amp; brand" kind="original" created="2025-11-03T05:16:22Z" language="MDX">
+      <description>docs.inevm.com (deprecated)</description>
+    </repository>
+    <repository name="injective-docs" url="https://github.com/InjectiveLabs/injective-docs" category="Docs, governance &amp; brand" kind="original" created="2025-10-03T13:49:14Z" language="MDX">
+      <description>documentation for injective</description>
+    </repository>
+    <repository name="injective-docs-gitbook" url="https://github.com/InjectiveLabs/injective-docs-gitbook" category="Docs, governance &amp; brand" kind="original" created="2023-02-10T05:52:37Z" language="Shell">
+      <description>Welcome to the official documentation for Injective, learn the basics of what Injective is, understand how it works and start building the most powerful financial dApps.</description>
+    </repository>
+    <repository name="Open-Grants-Program" url="https://github.com/InjectiveLabs/Open-Grants-Program" category="Docs, governance &amp; brand" kind="fork" created="2021-01-07T15:48:56Z" upstream="w3f/Grants-Program" upstream-url="https://github.com/w3f/Grants-Program" upstream-archived="true" language="Shell">
+      <description>Web3 Foundation Open Grants Program</description>
+    </repository>
+    <repository name="trading-docs" url="https://github.com/InjectiveLabs/trading-docs" category="Docs, governance &amp; brand" kind="original" created="2023-06-15T21:41:12Z" />
+    <repository name="coretracer" url="https://github.com/InjectiveLabs/coretracer" category="Observability &amp; logging" kind="original" created="2025-01-31T02:35:54Z" language="Go" />
+    <repository name="localfana" url="https://github.com/InjectiveLabs/localfana" category="Observability &amp; logging" kind="original" created="2025-11-18T23:44:30Z" language="Shell">
+      <description>Local docker compose of Grafana-stack, also Signoz \w OTEL collector.</description>
+    </repository>
+    <repository name="metrics" url="https://github.com/InjectiveLabs/metrics" category="Observability &amp; logging" kind="original" created="2022-03-16T02:56:30Z" language="Go">
+      <description>A library supports statsD metrics (datadog, telegraf)</description>
+    </repository>
+    <repository name="nuxt-bugsnag" url="https://github.com/InjectiveLabs/nuxt-bugsnag" category="Observability &amp; logging" kind="fork" created="2023-02-06T17:28:01Z" upstream="JulianMar/nuxt-bugsnag" upstream-url="https://github.com/JulianMar/nuxt-bugsnag" language="TypeScript">
+      <description>Bugsnag module for nuxt.js</description>
+    </repository>
+    <repository name="otel" url="https://github.com/InjectiveLabs/otel" category="Observability &amp; logging" kind="original" created="2026-07-29T20:14:01Z" language="Go">
+      <description>A library supports open telemetry metrics</description>
+    </repository>
+    <repository name="signoz" url="https://github.com/InjectiveLabs/signoz" category="Observability &amp; logging" kind="fork" created="2025-02-19T06:29:52Z" upstream="SigNoz/signoz" upstream-url="https://github.com/SigNoz/signoz" language="TypeScript">
+      <description>SigNoz is an open-source observability platform native to OpenTelemetry with logs, traces and metrics in a single application. An open-source alternative to DataDog, NewRelic, etc. 🔥 🖥. 👉 Open source Application Performance Monitoring (APM) &amp; Observability tool</description>
+    </repository>
+    <repository name="statsd-http-proxy" url="https://github.com/InjectiveLabs/statsd-http-proxy" category="Observability &amp; logging" kind="fork" created="2020-07-22T12:09:00Z" upstream="GoMetric/statsd-http-proxy" upstream-url="https://github.com/GoMetric/statsd-http-proxy" language="Go">
+      <description>StatsD HTTP proxy server with REST interface for using in browsers</description>
+    </repository>
+    <repository name="suplog" url="https://github.com/InjectiveLabs/suplog" category="Observability &amp; logging" kind="fork" created="2022-04-05T23:44:23Z" upstream="xlab/suplog" upstream-url="https://github.com/xlab/suplog" language="Go">
+      <description>Supercharged Go logging based on Logrus</description>
+    </repository>
+    <repository name="b" url="https://github.com/InjectiveLabs/b" category="Go libraries &amp; build tools" kind="fork" created="2020-05-20T14:46:27Z" upstream="cznic/b" upstream-url="https://github.com/cznic/b" upstream-archived="true" language="Go">
+      <description>github.com/cznic/b has moved to modernc.org/b</description>
+    </repository>
+    <repository name="ci-actions" url="https://github.com/InjectiveLabs/ci-actions" category="Go libraries &amp; build tools" kind="original" created="2026-11-03T18:07:35Z" />
+    <repository name="closer" url="https://github.com/InjectiveLabs/closer" category="Go libraries &amp; build tools" kind="fork" created="2022-04-05T23:44:13Z" upstream="xlab/closer" upstream-url="https://github.com/xlab/closer" language="Go">
+      <description>Package closer ensures a clean exit for your Go app.</description>
+    </repository>
+    <repository name="esbuild-plugins" url="https://github.com/InjectiveLabs/esbuild-plugins" category="Go libraries &amp; build tools" kind="fork" created="2022-11-15T01:59:27Z" upstream="remorses/esbuild-plugins" upstream-url="https://github.com/remorses/esbuild-plugins" language="JavaScript">
+      <description>Collection of useful esbuild js plugins</description>
+    </repository>
+    <repository name="github-fe" url="https://github.com/InjectiveLabs/github-fe" category="Go libraries &amp; build tools" kind="original" created="2025-08-28T19:04:11Z" language="JavaScript">
+      <description>Reusable github actions</description>
+    </repository>
+    <repository name="go-bip39" url="https://github.com/InjectiveLabs/go-bip39" category="Go libraries &amp; build tools" kind="original" created="2025-05-21T12:43:50Z" language="Go">
+      <description>Recovery of a deleted package</description>
+    </repository>
+    <repository name="go-cross" url="https://github.com/InjectiveLabs/go-cross" category="Go libraries &amp; build tools" kind="fork" created="2020-06-17T14:50:52Z" upstream="hinshun/go-cross" upstream-url="https://github.com/hinshun/go-cross" language="Dockerfile">
+      <description>Cross-compile golang to linux and darwin</description>
+    </repository>
+    <repository name="go-grpc-http1" url="https://github.com/InjectiveLabs/go-grpc-http1" category="Go libraries &amp; build tools" kind="fork" created="2026-02-27T19:26:35Z" upstream="stackrox/go-grpc-http1" upstream-url="https://github.com/stackrox/go-grpc-http1" language="Go">
+      <description>A gRPC via HTTP/1 Enabling Library for Go</description>
+    </repository>
+    <repository name="grpc-web" url="https://github.com/InjectiveLabs/grpc-web" category="Go libraries &amp; build tools" kind="fork" created="2023-02-20T07:55:10Z" upstream="improbable-eng/grpc-web" upstream-url="https://github.com/improbable-eng/grpc-web">
+      <description>gRPC Web implementation for Golang and TypeScript</description>
+    </repository>
+    <repository name="injective-acc-converter" url="https://github.com/InjectiveLabs/injective-acc-converter" category="Go libraries &amp; build tools" kind="original" created="2023-04-11T07:33:56Z" language="Go" />
+    <repository name="injective-cache" url="https://github.com/InjectiveLabs/injective-cache" category="Go libraries &amp; build tools" kind="original" created="2022-10-14T09:51:33Z" language="Go">
+      <description>Optional cache layer utility, switch between redis/internal memory cache</description>
+    </repository>
+    <repository name="injective-pubsub" url="https://github.com/InjectiveLabs/injective-pubsub" category="Go libraries &amp; build tools" kind="original" created="2023-07-14T12:32:29Z" language="Go" />
+    <repository name="jira-cli" url="https://github.com/InjectiveLabs/jira-cli" category="Go libraries &amp; build tools" kind="fork" created="2025-02-03T00:29:38Z" upstream="ankitpokhrel/jira-cli" upstream-url="https://github.com/ankitpokhrel/jira-cli">
+      <description>🔥 Feature-rich interactive Jira command line.</description>
+    </repository>
+    <repository name="jsonc" url="https://github.com/InjectiveLabs/jsonc" category="Go libraries &amp; build tools" kind="fork" created="2022-05-30T10:24:29Z" upstream="muhammadmuzzammil1998/jsonc" upstream-url="https://github.com/muhammadmuzzammil1998/jsonc">
+      <description>JSON with comments for Go!</description>
+    </repository>
+    <repository name="memongo" url="https://github.com/InjectiveLabs/memongo" category="Go libraries &amp; build tools" kind="fork" created="2022-12-29T04:15:02Z" upstream="tryvium-travels/memongo" upstream-url="https://github.com/tryvium-travels/memongo" language="Go">
+      <description>Easily run an in-memory MongoDB server for your Go unit tests</description>
+    </repository>
+    <repository name="serverless-geoip" url="https://github.com/InjectiveLabs/serverless-geoip" category="Go libraries &amp; build tools" kind="fork" created="2020-07-22T17:09:41Z" upstream="sbstjn/serverless-geoip" upstream-url="https://github.com/sbstjn/serverless-geoip" language="JavaScript">
+      <description>Use MaxMind GeoLite2 database with AWS Lambda</description>
+    </repository>
+    <repository name="string-decoder" url="https://github.com/InjectiveLabs/string-decoder" category="Go libraries &amp; build tools" kind="fork" created="2026-07-15T14:24:58Z" upstream="nodejs/string_decoder" upstream-url="https://github.com/nodejs/string_decoder" language="JavaScript">
+      <description>'string_decoder' module from Node.js core</description>
+    </repository>
+    <repository name="sup" url="https://github.com/InjectiveLabs/sup" category="Go libraries &amp; build tools" kind="fork" created="2019-11-04T08:54:26Z" upstream="leeif/sup" upstream-url="https://github.com/leeif/sup" language="Go">
+      <description>Super simple deployment tool - think of it like 'make' for a network of servers</description>
+    </repository>
+    <repository name="utils-go" url="https://github.com/InjectiveLabs/utils-go" category="Go libraries &amp; build tools" kind="original" created="2021-10-09T14:03:58Z" language="Go">
+      <description>utils repo for Go</description>
+    </repository>
+    <repository name="websocket" url="https://github.com/InjectiveLabs/websocket" category="Go libraries &amp; build tools" kind="fork" created="2025-05-06T05:55:17Z" upstream="coder/websocket" upstream-url="https://github.com/coder/websocket">
+      <description>Minimal and idiomatic WebSocket library for Go</description>
+    </repository>
+  </organization>
+</injective>

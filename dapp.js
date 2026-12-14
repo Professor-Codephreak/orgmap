@@ -12,10 +12,11 @@
   const bankon = D.bankon.map(([title, refs]) => ({ title, items: refs.map(([o, i]) => item(o, D.orgs[o].rows[i], true)) }));
   const all = D.domains.map(([title, about, orgs]) => ({ title, about,
     groups: orgs.map(o => ({ title: o, about: D.orgs[o].about, url: `https://github.com/${o}`, list: D.orgs[o].list, items: D.orgs[o].rows.map(r => item(o, r, false)) })) }));
+  const injective = D.injective.map(([title, rows]) => ({ title, items: rows.map(r => ({ r, text: `injective ${r[0]} ${r[1]} ${r[5]}`.toLowerCase() })) }));
   const rest = D.rest.map(([title, urls]) => ({ title, plain: true, items: urls.map(u => ({ url: u, text: u.toLowerCase() })) }));
 
   let words = [], ownOnly = false;
-  const match = i => words.every(w => i.text.includes(w)) && (!ownOnly || (i.r && i.r[3] & OWN));
+  const match = i => words.every(w => i.text.includes(w)) && (!ownOnly || (i.org && i.r[3] & OWN));
   const found = g => g.groups ? g.groups.flatMap(found) : g.items.filter(match);
 
   function repo({ org, r, showOrg }) {
@@ -63,7 +64,7 @@
 
   function render() {
     const searching = words.length > 0; let hits = 0;
-    for (const [id, groups] of [['bankon', bankon], ['all', all], ['rest', rest]]) {
+    for (const [id, groups] of [['bankon', bankon], ['all', all], ['injective', injective], ['rest', rest]]) {
       const box = $(`#${id} .list`); box.replaceChildren(); draw(box, groups);
       $(`#${id}`).hidden = !box.children.length;
       if (id !== 'bankon') hits += groups.flatMap(found).length;
@@ -73,7 +74,7 @@
   }
 
   const count = all.flatMap(found).length;
-  $('#intro').textContent = `${num(bankon.flatMap(found).length)} BANKON repositories by topic, then all ${num(count)} repositories by domain and organization. Each research fork names the project it studies.`;
+  $('#intro').textContent = `${num(bankon.flatMap(found).length)} BANKON repositories by topic, then all ${num(count)} repositories by domain and organization, then ${num(injective.flatMap(found).length)} for Injective. The map holds ${num(D.links)} GitHub links. Each research fork names the project it studies.`;
   let timer;
   const read = () => { words = $('#q').value.toLowerCase().split(/\s+/).filter(Boolean); ownOnly = $('#own').checked; render(); };
   $('#q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { history.replaceState(null, '', $('#q').value ? `#q=${encodeURIComponent($('#q').value)}` : location.pathname); read(); }, 150); });

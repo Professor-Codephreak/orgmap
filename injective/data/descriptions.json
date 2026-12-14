@@ -1,0 +1,1050 @@
+{
+  "about": {
+    "description": "What Injective is, how it performs, what you can do on it and where to get help."
+  },
+  "defi/community-buyback": {
+    "description": "How the 28-day buyback works: participants commit INJ within set limits, the INJ is burned, and they receive a pro rata share of ecosystem revenue."
+  },
+  "defi/faq": {
+    "description": "Placeholder: the page contains only \"(WIP)\".",
+    "title": "FAQ"
+  },
+  "defi/open-liquidity-program/fee-tiers": {
+    "description": "Trading-fee discounts for traders who meet staked-INJ and 28-day volume thresholds, with a link to the discount schedule."
+  },
+  "defi/open-liquidity-program/performance-tracking": {
+    "description": "Where to see OLP scores and rewards, with REST calls to query them by epoch, address or market."
+  },
+  "defi/open-liquidity-program/volatility-response-modifications": {
+    "description": "How OLP rewards are reallocated mid-epoch when market conditions change, and how changes are announced."
+  },
+  "defi/queries": {
+    "description": "Placeholder: the page contains only \"(WIP)\"."
+  },
+  "defi/tokens": {
+    "description": "Compares the token types and denoms on Injective and says which to use when."
+  },
+  "defi/tokens/cw20-standard": {
+    "description": "The CW20 token standard on Injective. Not recommended for new integrations and planned for deprecation; use TokenFactory or MTS."
+  },
+  "defi/tokens/get-inj": {
+    "description": "Placeholder: the page contains only \"(WIP)\".",
+    "title": "Get INJ"
+  },
+  "defi/trading/derivatives": {
+    "description": "Index of derivative types: perpetuals, expiry futures, election perps, pre-launch futures, index perps and iAssets."
+  },
+  "defi/trading/derivatives-election-perpetual": {
+    "description": "Perpetuals on election outcomes: how the mark price is set and how the market settles."
+  },
+  "defi/trading/derivatives-expiry-futures": {
+    "description": "Dated, margined futures with no funding payments, settled at expiry against oracle prices."
+  },
+  "defi/trading/derivatives-iassets": {
+    "description": "Synthetic derivatives on equities, commodities and FX: leverage, trading hours and how the mark price behaves when markets close."
+  },
+  "defi/trading/derivatives-index-perpetual-futures": {
+    "description": "Perpetuals that track a basket or index instead of one asset, including how the mark price works."
+  },
+  "defi/trading/derivatives-perpetuals": {
+    "description": "How perpetual futures work on Injective, including funding in place of an expiry date."
+  },
+  "defi/trading/derivatives-pre-launch-futures": {
+    "description": "Futures on tokens that have not launched, priced from a 24-hour moving average until an exchange feed exists."
+  },
+  "defi/trading/fees": {
+    "description": "How maker and taker fees work, with worked examples and the 40% share that goes to the fee recipient."
+  },
+  "defi/trading/margin": {
+    "description": "Initial and maintenance margin, leverage, and the risks of margined futures positions."
+  },
+  "defi/trading/margin-funding-rates": {
+    "description": "How hourly funding is calculated between longs and shorts, with the TWAP, interest and cap formulas."
+  },
+  "defi/trading/margin-liquidation": {
+    "description": "When a position is liquidated and how the liquidation price follows from maintenance margin."
+  },
+  "defi/trading/margin-performing-liquidations": {
+    "description": "How to liquidate underwater positions with `MsgLiquidatePosition`, for positive- and negative-equity cases."
+  },
+  "defi/trading/order-types": {
+    "description": "The order types the exchange supports and when each one executes."
+  },
+  "defi/transaction-fees": {
+    "description": "Native gas limits and INJ fees, and how gas is charged for exchange transactions."
+  },
+  "defi/transactions": {
+    "description": "What a transaction is on Injective: messages, context, signing and the flow to inclusion in a block."
+  },
+  "defi/wallet": {
+    "description": "Wallets that work with Injective: Ethereum-based, Cosmos-based, Injective-native and exchange wallets."
+  },
+  "defi/wallet/accounts": {
+    "description": "Address formats, key derivation and subaccounts, including how `inj` and `0x` addresses relate."
+  },
+  "defi/wallet/create": {
+    "description": "Create a wallet with common browser wallets or locally with the `injectived` CLI."
+  },
+  "developers-cosmwasm": {
+    "description": "Entry point for Rust/CosmWasm contracts on Injective: concepts, guides and further resources."
+  },
+  "developers-cosmwasm/cosmwasm-any": {
+    "description": "Call Injective modules from CosmWasm with protobuf `Any` messages and queries. Replaces the older `injective-cosmwasm` JSON approach."
+  },
+  "developers-cosmwasm/create-uis-guide": {
+    "description": "Connect a web front end to a deployed CosmWasm contract, with pointers to the dApp guides."
+  },
+  "developers-cosmwasm/create-your-swap-contract-guide": {
+    "description": "Deploy your own instance of Injective's atomic-order swap contract: fee recipient, tokens, buffer and messages."
+  },
+  "developers-cosmwasm/cw20-adapter": {
+    "description": "The contract that swaps CW20 tokens for native TokenFactory denoms and back. For existing CW20 assets only."
+  },
+  "developers-cosmwasm/injective-test-tube": {
+    "description": "Integration-test CosmWasm contracts against real Injective chain logic instead of mocks."
+  },
+  "developers-cosmwasm/local-development-guide": {
+    "description": "Compile, upload, instantiate and query a `cw20-base` contract on a local network, then on testnet."
+  },
+  "developers-cosmwasm/mainnet-deployment-guide": {
+    "description": "Deploy to mainnet: code-upload proposal, instantiation with or without governance, and migration."
+  },
+  "developers-cosmwasm/smart-contracts": {
+    "description": "What CosmWasm is, with links to its docs and to notable Injective contracts."
+  },
+  "developers-cosmwasm/smart-contracts/cw20-convert-market-order": {
+    "description": "TypeScript example: convert a CW20 balance to bank tokens and place a spot market order in one transaction."
+  },
+  "developers-cosmwasm/smart-contracts/injective-name-service": {
+    "description": "Resolve `.inj` names and do reverse lookups by querying the name service contracts from TypeScript."
+  },
+  "developers-cosmwasm/smart-contracts/neptune-service": {
+    "description": "Use `NeptuneService` for Neptune prices, lending rates, and deposit or withdraw messages."
+  },
+  "developers-cosmwasm/smart-contracts/your-first-smart-contract": {
+    "description": "Long tutorial: build, test, deploy and query a counter contract in Rust, then connect a front end."
+  },
+  "developers-cosmwasm/whitelisting-deployment-address-guide": {
+    "description": "Why mainnet uploads are gated, and guidelines for proposals to whitelist a deployment address."
+  },
+  "developers-defi": {
+    "description": "Entry point for exchange builders: orderbook DEXs, token and market launches, and core DeFi guides."
+  },
+  "developers-defi/denom-and-bank": {
+    "description": "Look up denom metadata and market details with `injective-lists` and the bank, spot and derivative queries."
+  },
+  "developers-defi/injective-trader": {
+    "description": "Overview of the Python trading-bot framework: quick start, architecture and configuration."
+  },
+  "developers-defi/injective-trader/simple-strategy": {
+    "description": "Run and tune the built-in market-making example: size, spreads, markets, monitoring and risk settings.",
+    "title": "Injective Trader: Getting Started"
+  },
+  "developers-defi/injective-trader/strategy-development-guide": {
+    "description": "Write custom strategies: the YAML config, direct versus authz execution, the strategy class and its update handlers.",
+    "title": "Injective Trader: Strategy Development Guide"
+  },
+  "developers-defi/liquidity-provision": {
+    "description": "Placeholder: the page contains only \"(WIP)\"."
+  },
+  "developers-defi/market-launch": {
+    "description": "Launch a trading pair without permission, assuming its token already exists on Injective."
+  },
+  "developers-defi/provider-oracle": {
+    "description": "Set up and run your own oracle provider on Injective, from governance approval to relaying prices."
+  },
+  "developers-defi/testnet-faucet-integration": {
+    "description": "The `POST` endpoint a dApp can call to send testnet funds to a user's `inj` address."
+  },
+  "developers-evm/add-injective-to-your-dapp": {
+    "description": "Code snippet for an \"Add Injective Network\" button for MetaMask and other EVM wallets."
+  },
+  "developers-evm/bank-precompile": {
+    "description": "Precompile `0x64`: mint, burn, transfer and query bank-module tokens from Solidity, plus the denom creation fee."
+  },
+  "developers-evm/dapps/connect-with-metamask": {
+    "description": "Add Injective EVM to MetaMask and connect to it from a dApp."
+  },
+  "developers-evm/dapps/connect-with-walletconnect": {
+    "description": "Add WalletConnect to a dApp so users can connect by QR code or deep link."
+  },
+  "developers-evm/evm-equivalence": {
+    "description": "How Injective's embedded EVM compares with Ethereum, including a table of estimated gas costs across chains."
+  },
+  "developers-evm/exchange-precompile": {
+    "description": "Precompile `0x65`: deposit, trade and manage orders on the native orderbook from Solidity, directly or by proxy."
+  },
+  "developers-evm/infrastructure-and-tooling": {
+    "description": "Directory of infrastructure and tooling that supports Injective EVM."
+  },
+  "developers-evm/permissioned-multivm-token": {
+    "description": "Add transfer rules to MTS tokens with the permissions module and an `IPermissionsHook` contract."
+  },
+  "developers-evm/smart-contracts/compile-foundry": {
+    "description": "Create a Foundry project, then write and compile a first contract."
+  },
+  "developers-evm/smart-contracts/compile-hardhat": {
+    "description": "Create a Hardhat project, then write and compile a first contract."
+  },
+  "developers-evm/smart-contracts/deploy-foundry": {
+    "description": "Deploy a compiled contract to Injective EVM Testnet with Foundry."
+  },
+  "developers-evm/smart-contracts/deploy-hardhat": {
+    "description": "Deploy a compiled contract to Injective EVM Testnet with a Hardhat script."
+  },
+  "developers-evm/smart-contracts/interact-foundry": {
+    "description": "Query and send transactions to a deployed contract with Foundry's `cast`."
+  },
+  "developers-evm/smart-contracts/interact-hardhat": {
+    "description": "Query and send transactions to a deployed contract from the Hardhat console."
+  },
+  "developers-evm/smart-contracts/test-foundry": {
+    "description": "Write and run Solidity tests for the tutorial contract with Foundry."
+  },
+  "developers-evm/smart-contracts/test-hardhat": {
+    "description": "Write and run JavaScript tests for the tutorial contract with Hardhat."
+  },
+  "developers-evm/smart-contracts/verify-foundry": {
+    "description": "Verify a deployed contract's source on the explorer with Foundry."
+  },
+  "developers-evm/smart-contracts/verify-hardhat": {
+    "description": "Verify a deployed contract's source on the explorer with Hardhat."
+  },
+  "developers-evm/wrapped-inj": {
+    "description": "Why wINJ exists, how it differs from wETH, and how to wrap INJ in code or through the explorer."
+  },
+  "developers-native": {
+    "description": "Entry point for building with native modules and Cosmos SDK tooling."
+  },
+  "developers-native/bridges": {
+    "description": "Index of the bridges that connect Injective to other chains.",
+    "title": "Bridges"
+  },
+  "developers-native/bridges/ethereum": {
+    "description": "How the Peggy bridge moves ERC-20 tokens both ways: contract, Peggo orchestrator and chain module."
+  },
+  "developers-native/core": {
+    "description": "Index of the Cosmos SDK modules Injective uses."
+  },
+  "developers-native/core/auth": {
+    "description": "Transaction and account types, ante handlers, vesting accounts and gas."
+  },
+  "developers-native/core/authz": {
+    "description": "Let one account grant another the right to execute specific messages for it."
+  },
+  "developers-native/core/bank": {
+    "description": "Token balances, transfers, supply tracking, denom metadata and send restrictions."
+  },
+  "developers-native/core/circuit": {
+    "description": "Circuit breaker that disables chosen messages instead of halting the chain."
+  },
+  "developers-native/core/consensus": {
+    "description": "Changes CometBFT's ABCI consensus parameters. One-line page."
+  },
+  "developers-native/core/crisis": {
+    "description": "Halts the chain when a registered invariant is broken."
+  },
+  "developers-native/core/distribution": {
+    "description": "Distributes fees and staking rewards to validators and delegators (F1 distribution)."
+  },
+  "developers-native/core/evidence": {
+    "description": "Submits and handles evidence of misbehavior such as double signing."
+  },
+  "developers-native/core/feegrant": {
+    "description": "Lets one account pay transaction fees for another, with basic, periodic and per-message allowances."
+  },
+  "developers-native/core/genutil": {
+    "description": "Genesis utilities: genesis transactions, collection, migration and validation.",
+    "title": "Genutil"
+  },
+  "developers-native/core/gov": {
+    "description": "Proposals, deposits, voting, quorum, thresholds and expedited proposals."
+  },
+  "developers-native/core/group": {
+    "description": "Onchain multisig groups with decision policies and group proposals."
+  },
+  "developers-native/core/mint": {
+    "description": "How INJ inflation and block provisions are calculated."
+  },
+  "developers-native/core/nft": {
+    "description": "NFT classes, minting and transfers, following ADR-43."
+  },
+  "developers-native/core/params": {
+    "description": "The shared parameter store. Deprecated in favor of per-module parameters."
+  },
+  "developers-native/core/slashing": {
+    "description": "Penalties for downtime and double signing, plus jailing and tombstoning.",
+    "title": "Slashing"
+  },
+  "developers-native/core/staking": {
+    "description": "Proof-of-stake validators, delegation, unbonding and redelegation."
+  },
+  "developers-native/core/upgrade": {
+    "description": "Coordinates chain software upgrades at a set height."
+  },
+  "developers-native/examples": {
+    "description": "Index of TypeScript examples that build and broadcast each module's messages."
+  },
+  "developers-native/examples/auction": {
+    "description": "Bid in the burn auction with `MsgBid`, or add to the next basket with `MsgExternalTransfer`."
+  },
+  "developers-native/examples/authz": {
+    "description": "Grant, use and revoke authorizations with `MsgGrant`, `MsgExec` and `MsgRevoke`."
+  },
+  "developers-native/examples/bank": {
+    "description": "Send tokens with `MsgSend` and `MsgMultiSend`."
+  },
+  "developers-native/examples/distribution": {
+    "description": "Withdraw delegator rewards and validator commission."
+  },
+  "developers-native/examples/exchange": {
+    "description": "Deposit, withdraw, and create, update or cancel spot and derivative orders, including batches."
+  },
+  "developers-native/examples/feegrant": {
+    "description": "Grant and revoke fee allowances."
+  },
+  "developers-native/examples/governance": {
+    "description": "Deposit, vote, and submit text, market-launch and market-parameter proposals."
+  },
+  "developers-native/examples/ibc": {
+    "description": "Transfer tokens to another Cosmos chain with `MsgTransfer`."
+  },
+  "developers-native/examples/insurance": {
+    "description": "Create, underwrite and redeem from derivative-market insurance funds."
+  },
+  "developers-native/examples/peggy": {
+    "description": "Withdraw tokens to Ethereum with `MsgSendToEth`."
+  },
+  "developers-native/examples/permissions": {
+    "description": "Create and manage permissions namespaces and roles, and claim vouchers."
+  },
+  "developers-native/examples/staking": {
+    "description": "Delegate, redelegate and cancel an unbonding delegation."
+  },
+  "developers-native/examples/token-factory": {
+    "description": "Create, mint and burn a denom, set its metadata and change its admin, with a full example."
+  },
+  "developers-native/examples/wasm": {
+    "description": "Execute CosmWasm contracts with `MsgExecuteContract` and the EIP-712-friendly `MsgExecuteContractCompat`."
+  },
+  "developers-native/injective": {
+    "description": "Index of Injective's own chain modules."
+  },
+  "developers-native/injective/auction": {
+    "description": "Auctions baskets of exchange fee revenue to the highest INJ bidder, then burns the winning bid."
+  },
+  "developers-native/injective/auction/01_state": {
+    "description": "Stored parameters, last bid, auction round, ending timestamp and last result."
+  },
+  "developers-native/injective/auction/02_messages": {
+    "description": "`MsgBid` and the checks applied to a bid."
+  },
+  "developers-native/injective/auction/03_end_block": {
+    "description": "How a round settles: winner paid out, INJ burned, next round started."
+  },
+  "developers-native/injective/auction/04_events": {
+    "description": "`EventBid` and `EventAuctionResult`."
+  },
+  "developers-native/injective/auction/05_params": {
+    "description": "Auction period and minimum next-bid increment."
+  },
+  "developers-native/injective/auction/99_errors": {
+    "description": "Error codes returned by the auction module."
+  },
+  "developers-native/injective/erc20": {
+    "description": "Pairs bank denoms with ERC-20 contracts in Injective's EVM."
+  },
+  "developers-native/injective/erc20/01_concepts": {
+    "description": "Why bank denoms are paired with ERC-20 contracts, and how creating a pair deploys one."
+  },
+  "developers-native/injective/erc20/02_state": {
+    "description": "Two lookups: denom to ERC-20 address, and the reverse."
+  },
+  "developers-native/injective/erc20/03_messages": {
+    "description": "`MsgCreateTokenPair` and `MsgDeleteTokenPair`: who may send them, validation and state changes.",
+    "title": "ERC20: Messages"
+  },
+  "developers-native/injective/erc20/04_events": {
+    "description": "`EventCreateTokenPair` and `EventDeleteTokenPair`."
+  },
+  "developers-native/injective/evm": {
+    "description": "Runs Ethereum transactions and contracts inside the Injective chain."
+  },
+  "developers-native/injective/evm/01_concepts": {
+    "description": "EVM basics, the Ethermint-based design, JSON-RPC, `StateDB`, logs and block bloom."
+  },
+  "developers-native/injective/evm/02_state": {
+    "description": "What the module stores, and how it implements go-ethereum's `StateDB`."
+  },
+  "developers-native/injective/evm/03_state_transitions": {
+    "description": "The path of an Ethereum transaction from client submission to execution."
+  },
+  "developers-native/injective/evm/04_transactions": {
+    "description": "`MsgEthereumTx` and the legacy, access-list and dynamic-fee transaction types."
+  },
+  "developers-native/injective/evm/05_abci": {
+    "description": "What the module does at genesis, at block start and at block end."
+  },
+  "developers-native/injective/evm/06_hooks": {
+    "description": "`EvmHooks`, which let contract logs trigger native module code after a transaction."
+  },
+  "developers-native/injective/evm/07_events": {
+    "description": "Events emitted for Ethereum transactions and at block end."
+  },
+  "developers-native/injective/evm/08_params": {
+    "description": "EVM denom, create and call switches, extra EIPs and the chain config."
+  },
+  "developers-native/injective/evm/09_client": {
+    "description": "CLI, JSON-RPC and gRPC commands for the module."
+  },
+  "developers-native/injective/exchange": {
+    "description": "The onchain orderbook for spot, perpetual, expiry-futures and binary-options markets."
+  },
+  "developers-native/injective/exchange/00_derivative_market_concepts": {
+    "description": "Perpetual and expiry-futures concepts: margin, funding, liquidation, settlement and market lifecycle."
+  },
+  "developers-native/injective/exchange/01_spot_market_concepts": {
+    "description": "Spot terms, order types and market lifecycle, including governance and fee-based listing."
+  },
+  "developers-native/injective/exchange/02_binary_options_markets": {
+    "description": "Binary-options markets: provider oracle, creation, state changes and settlement."
+  },
+  "developers-native/injective/exchange/02_other_concepts": {
+    "description": "Concurrent order matching, atomic market orders, trading rewards, fee discounts and stake grants."
+  },
+  "developers-native/injective/exchange/03_state": {
+    "description": "Stored markets, orderbooks, positions, funding, rewards and fee-discount data."
+  },
+  "developers-native/injective/exchange/04_state_transitions": {
+    "description": "What changes in state for each deposit, order, cancellation and launch."
+  },
+  "developers-native/injective/exchange/05_messages": {
+    "description": "Reference for the module's user messages and their fields."
+  },
+  "developers-native/injective/exchange/06_proposals": {
+    "description": "Governance proposals to launch markets and change market parameters."
+  },
+  "developers-native/injective/exchange/07_begin_block": {
+    "description": "Start-of-block work: funding, settlements, matured futures, rewards and fee-discount buckets."
+  },
+  "developers-native/injective/exchange/08_end_block": {
+    "description": "How orders match each block by Frequent Batch Auction, with trade calculations."
+  },
+  "developers-native/injective/exchange/09_events": {
+    "description": "Protobuf definitions of the module's events."
+  },
+  "developers-native/injective/exchange/10_params": {
+    "description": "Default fees, margins, funding limits, listing fees and other module settings."
+  },
+  "developers-native/injective/exchange/11_msg_privileged_execute_contract": {
+    "description": "Call a CosmWasm contract from the exchange module with privileged rights over the sender's funds."
+  },
+  "developers-native/injective/exchange/12_gas_heuristics": {
+    "description": "Gas estimates for exchange messages on v1.21.0 when fixed gas is enabled."
+  },
+  "developers-native/injective/exchange/99_errors": {
+    "description": "Error codes returned by the exchange module."
+  },
+  "developers-native/injective/insurance": {
+    "description": "Insurance funds that cover losses in derivative markets."
+  },
+  "developers-native/injective/insurance/01_state": {
+    "description": "Stored parameters, insurance funds and pending redemptions."
+  },
+  "developers-native/injective/insurance/02_state_transitions": {
+    "description": "What changes when funds are created, underwritten, redeemed or used in liquidations."
+  },
+  "developers-native/injective/insurance/03_messages": {
+    "description": "`MsgCreateInsuranceFund`, `MsgUnderwrite` and `MsgRequestRedemption`."
+  },
+  "developers-native/injective/insurance/04_end_block": {
+    "description": "Automatic payout of matured redemption requests."
+  },
+  "developers-native/injective/insurance/05_events": {
+    "description": "Events for fund creation, underwriting and redemption."
+  },
+  "developers-native/injective/insurance/06_params": {
+    "description": "The default redemption notice period (14 days in the example)."
+  },
+  "developers-native/injective/insurance/07_future_improvements": {
+    "description": "A known precision-loss edge case in share tokens."
+  },
+  "developers-native/injective/insurance/99_errors": {
+    "description": "Error codes returned by the insurance module."
+  },
+  "developers-native/injective/lanes": {
+    "description": "The mempool's four priority lanes, highest first: oracle, governance, exchange and default.",
+    "title": "Lanes: Block SDK integration"
+  },
+  "developers-native/injective/ocr": {
+    "description": "Stores Chainlink Off-Chain Reporting data onchain. No matching module directory exists in the v1.20.x source."
+  },
+  "developers-native/injective/ocr/01_concepts": {
+    "description": "OCR terms and how offchain reporting connects to the chain."
+  },
+  "developers-native/injective/ocr/02_state": {
+    "description": "Stored feed configs, transmissions, reports and payees."
+  },
+  "developers-native/injective/ocr/03_messages": {
+    "description": "Messages to create, update, fund and transmit to feeds, and to manage payees."
+  },
+  "developers-native/injective/ocr/04_proposals": {
+    "description": "Proposals that set one or several feed configs."
+  },
+  "developers-native/injective/ocr/05_begin_block": {
+    "description": "Pays out feed rewards at each payout interval."
+  },
+  "developers-native/injective/ocr/06_hooks": {
+    "description": "Hooks other modules can register, such as `AfterSetFeedConfig`.",
+    "title": "OCR: Hooks"
+  },
+  "developers-native/injective/ocr/07_events": {
+    "description": "Events for feed messages, proposals and payouts."
+  },
+  "developers-native/injective/ocr/08_params": {
+    "description": "LINK denom, payout interval and module admin."
+  },
+  "developers-native/injective/ocr/99_errors": {
+    "description": "Error codes returned by the OCR module."
+  },
+  "developers-native/injective/oracle": {
+    "description": "Brings external prices onchain, mainly for the exchange module."
+  },
+  "developers-native/injective/oracle/01_state": {
+    "description": "Stored price data for Band, Band IBC, Coinbase, Pricefeed, Provider, Pyth and Stork."
+  },
+  "developers-native/injective/oracle/02_keeper": {
+    "description": "Keeper interfaces other modules use to read and set prices."
+  },
+  "developers-native/injective/oracle/03_messages": {
+    "description": "Messages that relay prices from each supported provider."
+  },
+  "developers-native/injective/oracle/04_proposals": {
+    "description": "Proposals that grant or revoke relayer rights and manage Band requests."
+  },
+  "developers-native/injective/oracle/05_events": {
+    "description": "Events emitted for each price provider."
+  },
+  "developers-native/injective/oracle/06_future_improvements": {
+    "description": "Short list of providers considered for future support."
+  },
+  "developers-native/injective/oracle/99_errors": {
+    "description": "Error codes returned by the oracle module."
+  },
+  "developers-native/injective/peggy": {
+    "description": "The trustless ERC-20 bridge between Ethereum and Injective."
+  },
+  "developers-native/injective/peggy/01_definitions": {
+    "description": "Key bridge terms: operators, orchestrators, validator sets, batches and claims."
+  },
+  "developers-native/injective/peggy/02_workflow": {
+    "description": "End-to-end bridge lifecycle and the jobs each Peggo subprocess does."
+  },
+  "developers-native/injective/peggy/03_state": {
+    "description": "Every key-value record the module stores."
+  },
+  "developers-native/injective/peggy/04_messages": {
+    "description": "User, batch creator, oracle, signer and validator messages."
+  },
+  "developers-native/injective/peggy/05_slashing": {
+    "description": "Security risks and the conditions that get validators slashed."
+  },
+  "developers-native/injective/peggy/06_end_block": {
+    "description": "End-of-block slashing, batch timeouts, validator-set updates and pruning."
+  },
+  "developers-native/injective/peggy/07_events": {
+    "description": "Events emitted by the module's handlers and end blocker."
+  },
+  "developers-native/injective/peggy/08_params": {
+    "description": "What each bridge parameter does and how to set it."
+  },
+  "developers-native/injective/peggy/09_relay_semantics": {
+    "description": "How to order validators and choose batches when writing your own relayer."
+  },
+  "developers-native/injective/peggy/10_future_improvements": {
+    "description": "Ideas for native Ethereum signing and better validator incentives."
+  },
+  "developers-native/injective/peggy/99_errors": {
+    "description": "Error codes returned by the Peggy module."
+  },
+  "developers-native/injective/permissions/01_concepts": {
+    "description": "Namespaces, roles, actions, managers, policies and contract hooks."
+  },
+  "developers-native/injective/permissions/02_state": {
+    "description": "Stored namespaces, roles, managers and policy status, with action values."
+  },
+  "developers-native/injective/permissions/03_state_transitions": {
+    "description": "What changes when namespaces or roles are updated and vouchers claimed."
+  },
+  "developers-native/injective/permissions/04_launch_permissioned_asset": {
+    "description": "CLI and SDK walkthrough for launching a permissioned token."
+  },
+  "developers-native/injective/permissions/99_errors": {
+    "description": "Error codes returned by the permissions module."
+  },
+  "developers-native/injective/tokenfactory": {
+    "description": "Lets any account create native tokens without a contract."
+  },
+  "developers-native/injective/tokenfactory/01_concepts": {
+    "description": "How `factory/{creator}/{subdenom}` names work and what a denom admin can do."
+  },
+  "developers-native/injective/tokenfactory/02_state": {
+    "description": "Stored denom admins, creators and parameters."
+  },
+  "developers-native/injective/tokenfactory/03_messages": {
+    "description": "Create, mint, burn, change admin and set metadata, including the one-time admin-burn choice.",
+    "title": "TokenFactory: Messages"
+  },
+  "developers-native/injective/tokenfactory/04_events": {
+    "description": "Events for denom creation, minting, burning, and admin and metadata changes."
+  },
+  "developers-native/injective/tokenfactory/05_params": {
+    "description": "The denom creation fee.",
+    "title": "TokenFactory: Parameters"
+  },
+  "developers-native/injective/tokenfactory/99_errors": {
+    "description": "Error codes returned by the tokenfactory module."
+  },
+  "developers-native/injective/txfees": {
+    "description": "EIP-1559-style fee market: base-fee adjustment, gas limits and module parameters."
+  },
+  "developers-native/injective/wasmx": {
+    "description": "Runs registered CosmWasm contracts automatically at the start of each block."
+  },
+  "developers-native/injective/wasmx/01_concepts": {
+    "description": "Contract registration, begin-block execution, deactivation, fee grants and batching."
+  },
+  "developers-native/injective/wasmx/02_data": {
+    "description": "What is stored for each registered contract."
+  },
+  "developers-native/injective/wasmx/03_proposals": {
+    "description": "Proposals to register or deregister contracts and store code in batches."
+  },
+  "developers-native/injective/wasmx/04_messages": {
+    "description": "Messages to update, activate, deactivate, execute and migrate contracts."
+  },
+  "developers-native/injective/wasmx/05_params": {
+    "description": "Execution switch, block and contract gas limits, and minimum gas price.",
+    "title": "Wasmx: Parameters"
+  },
+  "developers-native/injective/wasmx/99_errors": {
+    "description": "Error codes returned by the wasmx module."
+  },
+  "developers-native/query-chain": {
+    "description": "Index of examples that query chain modules through the TypeScript SDK."
+  },
+  "developers-native/query-chain/auction": {
+    "description": "Query auction parameters, module state and the current basket."
+  },
+  "developers-native/query-chain/auth": {
+    "description": "Query auth parameters and account details."
+  },
+  "developers-native/query-chain/bank": {
+    "description": "Query balances, supply and bank parameters over gRPC or REST."
+  },
+  "developers-native/query-chain/distribution": {
+    "description": "Query distribution parameters and a delegator's rewards."
+  },
+  "developers-native/query-chain/exchange": {
+    "description": "Query exchange parameters, fee discounts, trading rewards and positions directly from the chain."
+  },
+  "developers-native/query-chain/governance": {
+    "description": "Query governance parameters, proposals, deposits, votes and tallies."
+  },
+  "developers-native/query-chain/ibc": {
+    "description": "Resolve IBC denom traces."
+  },
+  "developers-native/query-chain/insurance-funds": {
+    "description": "Query insurance funds, redemption estimates and the notice period."
+  },
+  "developers-native/query-chain/mint": {
+    "description": "Query mint parameters, inflation and annual provisions."
+  },
+  "developers-native/query-chain/oracle": {
+    "description": "Query oracle module parameters."
+  },
+  "developers-native/query-chain/peggy": {
+    "description": "Query Peggy module parameters."
+  },
+  "developers-native/query-chain/permissions": {
+    "description": "Query namespaces, roles, actors and vouchers."
+  },
+  "developers-native/query-chain/staking": {
+    "description": "Query validators, delegations, unbonding and redelegations."
+  },
+  "developers-native/query-chain/tendermint": {
+    "description": "Query the latest block and node info over REST."
+  },
+  "developers-native/query-chain/token-factory": {
+    "description": "Query the denoms an account created and a denom's admin."
+  },
+  "developers-native/query-chain/wasm": {
+    "description": "Query contract info, history, code and state."
+  },
+  "developers-native/query-chain/wasmx": {
+    "description": "Query WasmX parameters and state."
+  },
+  "developers-native/query-ethereum": {
+    "description": "Query GraphQL endpoints with `HttpClient` from `@injectivelabs/utils`, including authentication and errors."
+  },
+  "developers-native/query-indexer": {
+    "description": "Index of examples that query Injective's indexer."
+  },
+  "developers-native/query-indexer-stream": {
+    "description": "Index of examples that stream live data from the indexer."
+  },
+  "developers-native/query-indexer-stream/account": {
+    "description": "Stream subaccount balance changes with `StreamManagerV2`."
+  },
+  "developers-native/query-indexer-stream/archiver": {
+    "description": "Stream spot average-entry updates with `StreamManagerV2`."
+  },
+  "developers-native/query-indexer-stream/auction": {
+    "description": "Stream auction bids with `StreamManagerV2`."
+  },
+  "developers-native/query-indexer-stream/derivatives": {
+    "description": "Stream derivative orderbooks, orders, trades, positions and markets with `StreamManagerV2`."
+  },
+  "developers-native/query-indexer-stream/explorer": {
+    "description": "Stream blocks and transactions with `StreamManagerV2`."
+  },
+  "developers-native/query-indexer-stream/mito": {
+    "description": "Stream Mito vault, holder and staking updates with `StreamManagerV2`."
+  },
+  "developers-native/query-indexer-stream/oracle": {
+    "description": "Stream oracle prices, overall or by market, with `StreamManagerV2`."
+  },
+  "developers-native/query-indexer-stream/portfolio": {
+    "description": "Stream an account's portfolio with `StreamManagerV2`."
+  },
+  "developers-native/query-indexer-stream/spot": {
+    "description": "Stream spot orderbooks, orders, order history and trades with `StreamManagerV2`."
+  },
+  "developers-native/query-indexer-stream/trading": {
+    "description": "Stream grid-strategy updates. This stream returns raw protobuf data."
+  },
+  "developers-native/query-indexer/account": {
+    "description": "Query subaccounts, balances, balance history, rewards and order summaries. Its portfolio query is deprecated."
+  },
+  "developers-native/query-indexer/auction": {
+    "description": "Query current and past auctions."
+  },
+  "developers-native/query-indexer/derivatives": {
+    "description": "Query derivative and binary-options markets, orderbooks, orders, positions, trades and funding."
+  },
+  "developers-native/query-indexer/explorer": {
+    "description": "Query transactions, blocks, validators, Peggy and IBC transfers, and wasm contracts."
+  },
+  "developers-native/query-indexer/insurance-funds": {
+    "description": "Query insurance funds and an address's redemptions."
+  },
+  "developers-native/query-indexer/leaderboard": {
+    "description": "Query the trading leaderboard over REST."
+  },
+  "developers-native/query-indexer/markets": {
+    "description": "Query historical market data over REST."
+  },
+  "developers-native/query-indexer/mito": {
+    "description": "Query Mito vaults, prices, TVL and staking. The page marks its gRPC section outdated."
+  },
+  "developers-native/query-indexer/oracle": {
+    "description": "List oracles and fetch the oracle price for a market."
+  },
+  "developers-native/query-indexer/portfolio": {
+    "description": "Query an address's bank and subaccount balances together."
+  },
+  "developers-native/query-indexer/spot": {
+    "description": "Query spot markets, orders, order history, trades, orderbooks and market summaries."
+  },
+  "developers-native/query-indexer/transaction": {
+    "description": "Query the Web3Gateway to prepare and broadcast fee-delegated transactions."
+  },
+  "developers-native/transactions": {
+    "description": "How transactions work in the TypeScript SDK: messages, context, flow and available methods."
+  },
+  "developers-native/transactions/cosmos": {
+    "description": "Prepare, sign and broadcast with a Cosmos wallet such as Keplr."
+  },
+  "developers-native/transactions/cosmos-ledger-keplr": {
+    "description": "Sign with a Ledger device connected through Keplr, using EIP-712 data."
+  },
+  "developers-native/transactions/ethereum": {
+    "description": "Prepare, sign and broadcast with an Ethereum wallet such as MetaMask, using EIP-712."
+  },
+  "developers-native/transactions/ethereum-ledger": {
+    "description": "Sign EIP-712 transactions directly on a Ledger with Injective's own flow."
+  },
+  "developers-native/transactions/msgbroadcaster": {
+    "description": "Use `MsgBroadcaster` to prepare, sign and broadcast in one call, from a wallet or private key."
+  },
+  "developers-native/transactions/private-key": {
+    "description": "Sign and broadcast with a private key in Node.js, including `MsgBroadcasterWithPk`."
+  },
+  "developers-native/transactions/web3-gateway": {
+    "description": "Use the Web3Gateway service to pay users' gas (fee delegation) and broadcast for them."
+  },
+  "developers-native/wallets": {
+    "description": "How Injective accounts use Ethereum-style keys, with links to wallet guides."
+  },
+  "developers-native/wallets/accounts": {
+    "description": "Derive addresses from keys or mnemonics and convert between Injective, Ethereum and Cosmos formats."
+  },
+  "developers-native/wallets/connections": {
+    "description": "Connect MetaMask, Keplr and other wallets with or without `WalletStrategy`."
+  },
+  "developers-native/wallets/offchain-data": {
+    "description": "Sign and verify arbitrary data following ADR-036."
+  },
+  "developers-native/wallets/strategy": {
+    "description": "Use `@injectivelabs/wallet-strategy` to support many wallets through one interface."
+  },
+  "developers/assets/denom": {
+    "description": "The denom types on Injective and their formats: native, TokenFactory, Peggy, IBC, EVM and insurance-fund shares."
+  },
+  "developers/assets/injective-list": {
+    "description": "Use the `injective-lists` repository as the master list of token metadata."
+  },
+  "developers/assets/token-create": {
+    "description": "Short intro to creating tokens with TokenFactory, with links to the full guides."
+  },
+  "developers/concepts/cosmjs-support": {
+    "description": "Use Injective's CosmJS-style clients with Keplr or Node.js, since `@cosmjs` lacks native support."
+  },
+  "developers/concepts/trading-account": {
+    "description": "What subaccounts are, how they separate trading funds, and how their IDs are formed."
+  },
+  "developers/convert-addresses": {
+    "description": "TypeScript helpers to convert between hex, `inj` and other Cosmos addresses."
+  },
+  "developers/dapps": {
+    "description": "Start here for dApp front ends: the app generator, framework setup and example apps."
+  },
+  "developers/dapps/configure-nuxt": {
+    "description": "Set up Nuxt 3 and Vite with Injective packages and polyfills."
+  },
+  "developers/dapps/configure-react": {
+    "description": "Set up React and Vite with Injective packages and polyfills."
+  },
+  "developers/dapps/example-dex": {
+    "description": "Walkthrough of a DEX front end: wallet, market queries and orders."
+  },
+  "developers/dapps/example-smart-contract": {
+    "description": "Walkthrough of a counter dApp on CosmWasm: wallet, queries and transactions."
+  },
+  "developers/dapps/example-webpack": {
+    "description": "Run a plain HTML and Webpack example that signs a Cosmos transaction."
+  },
+  "developers/dapps/run-examples": {
+    "description": "Run the docs' TypeScript snippets in a minimal local project."
+  },
+  "developers/injectived": {
+    "description": "What the `injectived` CLI and node daemon is, with links to install and use it.",
+    "title": "injectived: Overview"
+  },
+  "developers/injectived/advanced": {
+    "description": "Reference for `injectived` commands, such as `keys`, `query`, `tx`, `start` and `rollback`.",
+    "title": "injectived: Commands"
+  },
+  "developers/injectived/install": {
+    "description": "Install from release binaries on Linux x86_64, or use the Docker image elsewhere.",
+    "title": "injectived: Install"
+  },
+  "developers/injectived/use": {
+    "description": "Configure the CLI, pick an endpoint, and generate, sign, broadcast and query transactions.",
+    "title": "injectived: Usage"
+  },
+  "infra/archival-setup": {
+    "description": "Run segmented archival nodes behind a gateway, and recover them after upgrades or halts."
+  },
+  "infra/coordinated-upgrades": {
+    "description": "Validator troubleshooting: safety rules, common failures, upgrade checklist and monitoring."
+  },
+  "infra/cosmovisor": {
+    "description": "Install Cosmovisor, lay out its folders and run it under systemd to automate upgrades.",
+    "title": "Cosmovisor Setup"
+  },
+  "infra/faq": {
+    "description": "Placeholder: the page contains only \"(WIP)\".",
+    "title": "FAQ"
+  },
+  "infra/interact-node": {
+    "description": "Index of ways to talk to a node: CLI, gRPC, Go and REST."
+  },
+  "infra/interact-node-python": {
+    "description": "Placeholder: the page contains only \"(WIP)\".",
+    "title": "Interact with a node using Python"
+  },
+  "infra/interact-node-typescript": {
+    "description": "Placeholder: the page contains only \"(WIP)\".",
+    "title": "Interact with a node using TypeScript"
+  },
+  "infra/interact-node/command-line": {
+    "description": "Short pointer to using the `injectived` CLI against a node."
+  },
+  "infra/interact-node/go": {
+    "description": "Query a node from Go, including state at a past height."
+  },
+  "infra/interact-node/grpc": {
+    "description": "Query a node with `grpcurl`, including state at a past height."
+  },
+  "infra/interact-node/rest": {
+    "description": "Query a node over REST, including past heights and CORS settings."
+  },
+  "infra/networks": {
+    "description": "Placeholder: the page contains only \"(WIP)\"."
+  },
+  "infra/premium-endpoints": {
+    "description": "Third-party providers of dedicated nodes and indexers, with a feature table."
+  },
+  "infra/public-endpoints": {
+    "description": "Mainnet RPC, REST, gRPC, EVM and indexer addresses. Not recommended for heavy production use.",
+    "title": "Mainnet Public Endpoints"
+  },
+  "infra/set-up-keyring": {
+    "description": "Choose and configure a keyring backend, then add keys."
+  },
+  "infra/upgrade-node": {
+    "description": "How coordinated upgrades work, the steps to follow and how to manage disk use.",
+    "title": "Upgrade Your Node"
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade": {
+    "description": "Verify release versions and binaries with Docker before upgrading."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.13.0": {
+    "description": "Upgrade steps for 1 Aug 2024: proposal 420, halt height 80,319,200."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.13.2": {
+    "description": "Upgrade steps for 20 Aug 2024: proposal 424, halt height 82,830,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.13.3": {
+    "description": "Non-consensus-breaking release of 19 Dec 2024 on top of v1.13.2."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.14.0": {
+    "description": "Upgrade steps for 17 Feb 2025: proposal 494, halt height 106,315,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.14.1": {
+    "description": "Upgrade steps for 4 Mar 2025: proposal 500, halt height 108,175,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.15.0": {
+    "description": "Upgrade steps for 22 Apr 2025: proposal 518, halt height 114,590,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.16.0": {
+    "description": "Upgrade steps for 31 Jul 2025: proposal 541, halt height 127,250,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.16.1": {
+    "description": "Upgrade steps for 4 Aug 2025: proposal 544, halt height 127,714,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.16.2": {
+    "description": "Upgrade steps for 19 Aug 2025: proposal 550, halt height 129,772,500."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.16.4": {
+    "description": "Upgrade steps for 25 Sep 2025: proposal 560, halt height 134,805,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.17.0": {
+    "description": "Upgrade steps for 11 Nov 2025: proposal 583, halt height 141,150,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.17.1": {
+    "description": "Upgrade steps for 3 Dec 2025: proposal 601, halt height 144,210,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-1.17.2": {
+    "description": "Upgrade steps for 18 Dec 2025: proposal 603, halt height 146,295,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-10002-rc1": {
+    "description": "Upgrade steps for 8 Nov 2021: proposal 65, halt height 4,352,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-10002-rc2": {
+    "description": "Upgrade steps for 15 Nov 2021: proposal 70, halt height 4,594,100."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-10003-rc1": {
+    "description": "Upgrade steps for 30 Dec 2021: proposal 93, halt height 6,159,200."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-10004-rc1": {
+    "description": "Upgrade steps for 25 Jan 2022: proposal 106, halt height 7,067,700."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-10004-rc1-patch": {
+    "description": "Patch steps after the network halted at block 7,941,974 on 20 Feb 2022."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-10005-rc1": {
+    "description": "Upgrade steps for 11 Apr 2022: proposal 133, halt height 9,614,200."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-10006-rc1": {
+    "description": "Upgrade steps for 5 Jul 2022: proposal 159, halt height 12,569,420."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-10007-rc1": {
+    "description": "Upgrade steps for 1 Sep 2022: proposal 170, halt height 14,731,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-10008": {
+    "description": "Upgrade steps for 21 Nov 2022: proposal 182, halt height 19,761,600."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-10009": {
+    "description": "Upgrade steps for proposal 198, halt height 24,204,000. The page says January 2022, but its binaries were built in January 2023."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-X.Y.Z": {
+    "description": "Unfilled template published by mistake: its `$VERSION` placeholders are still visible.",
+    "title": "Upgrade page template (X.Y.Z)"
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.10.0": {
+    "description": "Upgrade steps for 17 Mar 2023: proposal 207, halt height 28,864,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.11.0": {
+    "description": "Upgrade steps for 1 Jun 2023: proposal 231, halt height 34,775,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.12.0": {
+    "description": "Upgrade steps for 11 Jan 2024: proposal 314, halt height 57,076,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.12.1": {
+    "description": "Non-consensus-breaking release of 22 Jan 2024. No downtime; Peggo should be upgraded too."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.18.0": {
+    "description": "Upgrade steps for 19 Feb 2026: proposal 619, halt height 154,983,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.18.2": {
+    "description": "Upgrade steps for 9 Mar 2026: proposal 624, halt height 157,455,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.18.3": {
+    "description": "Upgrade steps for 7 Apr 2026: proposal 628, halt height 161,472,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.19.0": {
+    "description": "Upgrade steps for 28 Apr 2026: proposal 632, halt height 164,394,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.20.0": {
+    "description": "Upgrade steps for 4 Jun 2026: proposal 650, halt height 169,334,500."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.20.0-flag-changes": {
+    "description": "`injectived start` flags removed or renamed between v1.19.0 and v1.20.0. Check before upgrading."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.20.1": {
+    "description": "Upgrade steps for 2 Jul 2026: proposal 665, halt height 172,502,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.20.3": {
+    "description": "Upgrade steps for 29 Jul 2026: proposal 677, halt height 176,273,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.20.3-safeharbor.2": {
+    "description": "Upgrade steps for 2 Sep 2026: proposal 690, halt height 181,295,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.20.4": {
+    "description": "Upgrade steps for 24 Sep 2026: proposal 701, halt height 184,394,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.20.4-bl.2": {
+    "description": "Emergency patch with a consensus blocklist active from block 184,950,000, plus AppHash recovery steps."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.20.4-bl.3": {
+    "description": "Emergency binary swap with rules enforced after height 191,016,661, plus AppHash recovery steps."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.20.4-safeharbor.5": {
+    "description": "Upgrade steps for 11 Nov 2026: proposal 714, halt height 191,270,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.21.0": {
+    "description": "Upgrade steps for 24 Nov 2026: proposal 717, halt height 193,145,000."
+  },
+  "infra/validator-mainnet/canonical-chain-upgrade-v1.21.1": {
+    "description": "Upgrade targeted for 17 Dec 2026, subject to governance approval. Halt height is on the operator portal."
+  },
+  "infra/validator-mainnet/peggo": {
+    "description": "Configure and run the Peggo bridge orchestrator beside a mainnet validator.",
+    "title": "Mainnet Peggo"
+  },
+  "infra/validator-testnet/peggo": {
+    "description": "Configure the Peggo orchestrator for testnet and Sepolia, and register its keys."
+  }
+}

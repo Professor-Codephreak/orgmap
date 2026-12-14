@@ -248,6 +248,8 @@ R = ['# orgmap', '',
      'Each organization is an archive of one concept, holding original works and research forks of the upstream projects it studies.', '',
      f'**{len(groups["org"])} organizations** · **{len(groups["user"])} accounts** · **{total:,} repositories** · '
      f'**{len(groups["related"])} related organizations** · updated {now}', '',
+     '**Browse it live:** [BANKON reference](https://professor-codephreak.github.io/orgmap/), with every repository and over 11,000 GitHub links by topic and domain, with search · '
+     '[Injective developer map](https://professor-codephreak.github.io/orgmap/injective/)', '',
      '**Contents:** [At a glance](#at-a-glance) · [Concept domains](#concept-domains) · [How to read this map](#how-to-read-this-map) · [Sites](#sites) · '
      '[Accounts](#accounts) · [Organizations](#organizations) · [Related organizations](#related-organizations) · '
      '[Recently active](#recently-active) · [For agents](#for-agents) · [Regenerate](#regenerate)', '',
@@ -271,7 +273,8 @@ R = ['# orgmap', '',
      '## How to read this map', '',
      '| Path | What it holds |', '|---|---|',
      '| `README.md` | this index: every account and organization with counts and links |',
-     '| `index.html` | the BANKON reference: BANKON by topic, then everything by domain, with search. Open it from a checkout |',
+     '| `index.html` | the BANKON reference: BANKON by topic, then everything by domain, then Injective, with search ([live](https://professor-codephreak.github.io/orgmap/)) |',
+     '| `injective/` | the [Injective developer map](https://professor-codephreak.github.io/orgmap/injective/): goals, 418 docs pages, 212 repositories, networks and modules ([README](injective/README.md)) |',
      '| `ARCHIVE.md` | the concept archive: the domains, and what each organization holds and studies |',
      '| `map/<name>.md` | one page per account or organization: its concept, every original work described, every research fork with the upstream it studies |',
      '| `orgmap.json` | the same data as JSON, for scripts and agents |',
@@ -428,6 +431,7 @@ T = ['# orgmap', '',
      f'- [README.md]({RAW}/README.md): the human index',
      f'- [ARCHIVE.md]({RAW}/ARCHIVE.md): the concept archive, domain by domain',
      f'- [domains.json]({RAW}/domains.json): which domain each organization is filed under',
+     f'- [injective/README.md]({RAW}/injective/README.md): the Injective developer map, with guides in injective/docs/ and data in injective/data/',
      '- Each map page lists its original works with descriptions, and every research fork with the upstream it studies', '',
      '## Sites', '']
 T += [f'- [{h}](https://{h}): {w}' for h, w in SITES]

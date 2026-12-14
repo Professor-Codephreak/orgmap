@@ -1,0 +1,191 @@
+name,category,description,url,fork,upstream,note,language,created,pushed,stars
+injective-api-demo,SDKs & client libraries,,https://github.com/InjectiveLabs/injective-api-demo,original,,,Python,2021-07-18,2024-02-15,32
+injective-proto,SDKs & client libraries,Injective generated protobuf in one place,https://github.com/InjectiveLabs/injective-proto,original,,,Python,2023-08-05,2026-11-20,3
+injective-rust,SDKs & client libraries,Rust libraries and bindings for Injective,https://github.com/InjectiveLabs/injective-rust,original,,,Rust,2025-02-11,2026-06-15,2
+injective-ts,SDKs & client libraries,Collection of TypeScript packages that consume and interact with the Injective Chain,https://github.com/InjectiveLabs/injective-ts,original,,,TypeScript,2019-10-19,2026-12-09,156
+injective-ts-example,SDKs & client libraries,An example repository based on TypeScript on interacting with our chain,https://github.com/InjectiveLabs/injective-ts-example,original,,,TypeScript,2021-08-05,2022-04-28,3
+injective-ts-examples,SDKs & client libraries,Examples in TypeScript.,https://github.com/InjectiveLabs/injective-ts-examples,original,,,TypeScript,2023-04-25,2026-06-27,3
+injective-ts-webpack-example,SDKs & client libraries,,https://github.com/InjectiveLabs/injective-ts-webpack-example,original,,,TypeScript,2024-10-18,2024-10-18,0
+sdk-cpp,SDKs & client libraries,,https://github.com/InjectiveLabs/sdk-cpp,original,,,CMake,2022-09-22,2023-05-08,2
+sdk-go,SDKs & client libraries,"Tools to work with the Injective Chain, Injective EVM and EIP712.",https://github.com/InjectiveLabs/sdk-go,original,,,Go,2020-01-25,2026-12-07,125
+sdk-python,SDKs & client libraries,Injective Exchange API for Python clients,https://github.com/InjectiveLabs/sdk-python,original,,,Python,2021-04-20,2026-11-25,45
+sdk-python-quants,SDKs & client libraries,,https://github.com/InjectiveLabs/sdk-python-quants,original,,,Python,2026-08-28,2026-09-02,0
+agent-skills,AI & agents,Skills to use Injective chain from agents like Claude Code.,https://github.com/InjectiveLabs/agent-skills,original,,,Solidity,2026-01-23,2026-07-11,5
+design-md-injective,AI & agents,Injective DESIGN.md,https://github.com/InjectiveLabs/design-md-injective,original,,,,2026-05-21,2026-05-21,0
+iAgent,AI & agents,An agent fine tuned on the injective trading framework and docs,https://github.com/InjectiveLabs/iAgent,original,,,Python,2024-11-07,2025-03-25,53
+iagent-ts,AI & agents,,https://github.com/InjectiveLabs/iagent-ts,original,,,TypeScript,2025-01-21,2025-02-21,4
+injective-agent-sdk,AI & agents,,https://github.com/InjectiveLabs/injective-agent-sdk,original,,,TypeScript,2026-03-26,2026-04-28,3
+linear-cli,AI & agents,"linear without leaving the command line: list, start, and create PRs for linear issues. agent friendly.",https://github.com/InjectiveLabs/linear-cli,fork,schpet/linear-cli,,TypeScript,2026-02-05,2026-02-06,0
+mcp-server,AI & agents,"An MCP (Model Context Protocol) server that gives AI agents full trading capabilities on Injective — perpetual futures, spot transfers, cross-chain bridging, and raw EVM transactions.",https://github.com/InjectiveLabs/mcp-server,original,,,TypeScript,2026-02-18,2026-07-14,9
+dexterm,"Trading, market making & bots",A super-powerful command line client to InjectiveProtocol DEX,https://github.com/InjectiveLabs/dexterm,original,,,Go,2020-01-22,2020-11-03,6
+hummingbot,"Trading, market making & bots",Hummingbot is open source software that helps you build trading bots that run on any exchange or blockchain,https://github.com/InjectiveLabs/hummingbot,fork,CoinAlpha/hummingbot,,Python,2023-02-23,2023-06-19,1
+injective-cli-ts,"Trading, market making & bots",A simple CLI tool for Injective and its services.,https://github.com/InjectiveLabs/injective-cli-ts,original,,,TypeScript,2023-01-04,2024-11-25,1
+injective-guilds-service,"Trading, market making & bots",,https://github.com/InjectiveLabs/injective-guilds-service,original,,,Go,2022-03-15,2023-01-04,1
+injective-guilds-ui,"Trading, market making & bots",Trading Guilds Dashboard,https://github.com/InjectiveLabs/injective-guilds-ui,original,,,Vue,2022-03-09,2022-04-28,1
+injective-liquidator-bot,"Trading, market making & bots",A simple liquidation bot for derivative markets on Injective,https://github.com/InjectiveLabs/injective-liquidator-bot,original,,,Go,2024-01-23,2024-09-20,7
+injective-rfq-toolkit,"Trading, market making & bots",,https://github.com/InjectiveLabs/injective-rfq-toolkit,original,,,Python,2026-02-17,2026-11-26,2
+injective-trader,"Trading, market making & bots",A highly functional agent-based execution framework built on Injective Labs' SDK for Python,https://github.com/InjectiveLabs/injective-trader,original,,,Python,2025-11-19,2025-11-19,6
+market_monitor,"Trading, market making & bots",Analytics,https://github.com/InjectiveLabs/market_monitor,fork,hummingbot/hummingbot,,Python,2024-02-20,2024-04-05,0
+qa-python-injective-trading-bot,"Trading, market making & bots",QA Python Injective Trading Bot - A comprehensive trading bot for the Injective Protocol,https://github.com/InjectiveLabs/qa-python-injective-trading-bot,original,,,Python,2025-08-26,2025-10-16,0
+injective-faucet-old,"Apps, UI & wallets",Faucet for claiming testnet funds.,https://github.com/InjectiveLabs/injective-faucet-old,original,,,Vue,2021-11-16,2025-02-19,2
+injective-helix-demo,"Apps, UI & wallets",Decentralized Derivatives Trading. Any Market. Anytime. Anywhere.,https://github.com/InjectiveLabs/injective-helix-demo,original,,,Vue,2021-04-12,2026-05-13,117
+injective-lite-bridge-widget,"Apps, UI & wallets",Lite bridge widget,https://github.com/InjectiveLabs/injective-lite-bridge-widget,original,,,TypeScript,2024-08-29,2024-09-06,0
+injective-lite-bridge-widget-react,"Apps, UI & wallets",,https://github.com/InjectiveLabs/injective-lite-bridge-widget-react,original,,,TypeScript,2024-09-13,2025-12-11,0
+injective-ui,"Apps, UI & wallets",Collection of UI packages to ease development across the wide range of Injective products,https://github.com/InjectiveLabs/injective-ui,original,,,TypeScript,2022-10-25,2026-12-10,10
+keplr-wallet,"Apps, UI & wallets",Keplr is a browser extension wallet for the Inter blockchain ecosystem.,https://github.com/InjectiveLabs/keplr-wallet,fork,qhxin2/keplr-extension,,TypeScript,2022-01-18,2023-05-08,0
+lenster,"Apps, UI & wallets",Lenster is a decentralized and permissionless social media app built with Lens Protocol 🌿,https://github.com/InjectiveLabs/lenster,fork,slymnoyann/hey.xyz,,,2023-08-02,2023-08-02,3
+metamask-extension,"Apps, UI & wallets",:globe_with_meridians: :electric_plug: The MetaMask browser extension enables browsing Ethereum blockchain enabled websites,https://github.com/InjectiveLabs/metamask-extension,fork,MetaMask/metamask-extension,,JavaScript,2021-02-11,2021-06-05,32
+pdaas,"Apps, UI & wallets",perp dex as a service,https://github.com/InjectiveLabs/pdaas,original,,,Vue,2025-10-06,2026-05-13,8
+shared-packages,"Apps, UI & wallets",,https://github.com/InjectiveLabs/shared-packages,original,,,,2024-06-07,2025-03-25,0
+strapi-cloud-template-blog-e55b87c64b,"Apps, UI & wallets",,https://github.com/InjectiveLabs/strapi-cloud-template-blog-e55b87c64b,original,,,JavaScript,2025-04-10,2025-04-10,0
+trezor-firmware,"Apps, UI & wallets",:lock: Trezor Firmware Monorepo,https://github.com/InjectiveLabs/trezor-firmware,fork,trezor/trezor-firmware,,,2021-04-12,2021-12-07,1
+awesome-injective,"Templates, examples & tutorials",A curated list of awesome injective libraries and software,https://github.com/InjectiveLabs/awesome-injective,original,,,,2024-08-01,2026-10-14,0
+inj-examples,"Templates, examples & tutorials",Templates and Examples for Injective Developers,https://github.com/InjectiveLabs/inj-examples,original,,,TypeScript,2026-08-29,2026-11-24,0
+injective-create-app-template-nuxt-basic-starter,"Templates, examples & tutorials",,https://github.com/InjectiveLabs/injective-create-app-template-nuxt-basic-starter,original,,,Vue,2023-07-11,2025-03-20,0
+injective-create-app-template-nuxt-full-starter,"Templates, examples & tutorials",,https://github.com/InjectiveLabs/injective-create-app-template-nuxt-full-starter,original,,,TypeScript,2023-07-11,2025-03-20,0
+injective-create-app-template-nuxt-sc-counter,"Templates, examples & tutorials",,https://github.com/InjectiveLabs/injective-create-app-template-nuxt-sc-counter,original,,,TypeScript,2023-07-12,2025-03-20,0
+injective-create-app-template-react-basic-starter,"Templates, examples & tutorials",,https://github.com/InjectiveLabs/injective-create-app-template-react-basic-starter,original,,,TypeScript,2023-07-11,2025-03-20,0
+injective-create-app-template-react-full-starter,"Templates, examples & tutorials",,https://github.com/InjectiveLabs/injective-create-app-template-react-full-starter,original,,,TypeScript,2023-07-11,2025-03-20,0
+injective-create-app-template-react-sc-counter,"Templates, examples & tutorials",,https://github.com/InjectiveLabs/injective-create-app-template-react-sc-counter,original,,,TypeScript,2023-07-12,2025-03-20,0
+injective-create-app-template-vue-turnkey,"Templates, examples & tutorials",,https://github.com/InjectiveLabs/injective-create-app-template-vue-turnkey,original,,,TypeScript,2025-04-29,2025-05-20,0
+injective-simple-sc-counter-ui,"Templates, examples & tutorials",,https://github.com/InjectiveLabs/injective-simple-sc-counter-ui,original,,,TypeScript,2023-03-15,2023-04-05,3
+pryntr-bot,"Templates, examples & tutorials",,https://github.com/InjectiveLabs/pryntr-bot,original,,,TypeScript,2026-08-30,2026-09-04,0
+account-abstraction,"Solidity, EVM & account abstraction",,https://github.com/InjectiveLabs/account-abstraction,fork,eth-infinitism/account-abstraction,,,2024-11-04,2024-08-28,0
+bundler-spec-tests,"Solidity, EVM & account abstraction",Bundler specification test suites,https://github.com/InjectiveLabs/bundler-spec-tests,fork,alchemyplatform/bundler-spec-tests,upstream archived,,2024-11-04,2024-09-17,0
+dstoken,"Solidity, EVM & account abstraction",DSToken - The DS Protocol implementation,https://github.com/InjectiveLabs/dstoken,fork,securitize-io/dstoken,,TypeScript,2026-05-12,2026-09-28,0
+etherman,"Solidity, EVM & account abstraction","Etherman is a CLI tool for managing and testing Solidity contract deployments, written in pure Go.",https://github.com/InjectiveLabs/etherman,original,,,Go,2020-08-30,2025-07-21,10
+ethermint,"Solidity, EVM & account abstraction",,https://github.com/InjectiveLabs/ethermint,fork,crypto-org-chain/ethermint,,Go,2024-02-19,2024-11-19,2
+evm-gateway,"Solidity, EVM & account abstraction",A standalone Injective EVM JSON-RPC server.,https://github.com/InjectiveLabs/evm-gateway,original,,,Go,2026-03-25,2026-12-04,2
+evmos,"Solidity, EVM & account abstraction","Evmos is the first decentralized EVM chain on the Cosmos Network. It's implementing the first EVM stack focused on native, cross-chain applications. Evmos is the flagship implementation of Ethermint, an EVM library built for the Cosmos Network by the Evmos Core Developement Team.",https://github.com/InjectiveLabs/evmos,fork,evmos/evmos,,,2024-01-13,2024-01-23,0
+foundry,"Solidity, EVM & account abstraction","Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.",https://github.com/InjectiveLabs/foundry,fork,foundry-rs/foundry,,Rust,2025-11-03,2026-01-08,0
+go-ethereum-archived,"Solidity, EVM & account abstraction",Official Go implementation of the Ethereum protocol,https://github.com/InjectiveLabs/go-ethereum-archived,fork,ethereum/go-ethereum,,Go,2020-08-31,2026-09-07,6
+go-ethereum-hdwallet,"Solidity, EVM & account abstraction",Ethereum HD Wallet derivations in Go (golang),https://github.com/InjectiveLabs/go-ethereum-hdwallet,fork,miguelmota/go-ethereum-hdwallet,,,2023-03-23,2023-03-23,0
+injective-token-contract,"Solidity, EVM & account abstraction",Injective (INJ) ERC-20 token contracts,https://github.com/InjectiveLabs/injective-token-contract,original,,,Solidity,2019-10-28,2023-05-07,11
+openzeppelin-contracts,"Solidity, EVM & account abstraction",OpenZeppelin Contracts is a library for secure smart contract development.,https://github.com/InjectiveLabs/openzeppelin-contracts,fork,OpenZeppelin/openzeppelin-contracts,,,2020-09-14,2020-09-14,2
+rundler,"Solidity, EVM & account abstraction",An ERC-4337 Bundler in Rust,https://github.com/InjectiveLabs/rundler,fork,alchemyplatform/rundler,,Rust,2024-11-04,2026-08-03,0
+solidity-contracts,"Solidity, EVM & account abstraction",,https://github.com/InjectiveLabs/solidity-contracts,original,,,Solidity,2024-09-16,2026-12-04,0
+stablecoin-evm,"Solidity, EVM & account abstraction",Source repository for smart contracts used by Circle's stablecoins on EVM-compatible blockchains,https://github.com/InjectiveLabs/stablecoin-evm,fork,circlefin/stablecoin-evm,,JavaScript,2025-10-06,2025-10-31,0
+truffle,"Solidity, EVM & account abstraction",A tool for developing smart contracts. Crafted with the finest cacaos.,https://github.com/InjectiveLabs/truffle,fork,ConsenSys-archive/truffle,upstream archived,JavaScript,2020-04-17,2020-10-29,1
+CosmWasm101,CosmWasm,Introduction to CosmWasm for 2023 Hackathon,https://github.com/InjectiveLabs/CosmWasm101,original,,,Rust,2023-03-06,2023-03-09,5
+cw-counter,CosmWasm,Example contract for the Docs,https://github.com/InjectiveLabs/cw-counter,original,,,Rust,2022-12-16,2022-12-28,1
+cw-injective,CosmWasm,,https://github.com/InjectiveLabs/cw-injective,original,,,Rust,2022-01-08,2026-06-15,25
+cw-multi-test,CosmWasm,CosmWasm multi-contract testing framework,https://github.com/InjectiveLabs/cw-multi-test,fork,CosmWasm/cw-multi-test,,Rust,2022-11-17,2022-12-15,0
+cw-plus,CosmWasm,Production Quality contracts under open source licenses,https://github.com/InjectiveLabs/cw-plus,fork,CosmWasm/cw-plus,,Rust,2022-04-07,2022-11-10,0
+cw-template,CosmWasm,Quickstart template to get started writing your own cosmwasm contracts,https://github.com/InjectiveLabs/cw-template,fork,CosmWasm/cw-template,,,2022-02-23,2022-02-23,1
+cw-tokens,CosmWasm,"Examples of cw20 usage, extracted from cw-plus, maintained by the community",https://github.com/InjectiveLabs/cw-tokens,fork,CosmWasm/cw-tokens,upstream archived,Rust,2022-04-18,2022-07-18,0
+cw20-adapter,CosmWasm,,https://github.com/InjectiveLabs/cw20-adapter,original,,,Rust,2022-11-07,2026-08-23,3
+injective-auction-pool-PFC,CosmWasm,contracts to interact with injective's burn auction,https://github.com/InjectiveLabs/injective-auction-pool-PFC,fork,White-Whale-Defi-Platform/injective-auction-pool,,,2025-05-22,2025-03-11,0
+injective-hedgefund,CosmWasm,Basic functionality for a CosmWasm-based semi-decentralized hedgefund incl hurdle rates,https://github.com/InjectiveLabs/injective-hedgefund,original,,,Rust,2023-03-02,2023-03-24,2
+skip-go-cosmwasm-contracts,CosmWasm,CosmWasm Contracts for Skip Go,https://github.com/InjectiveLabs/skip-go-cosmwasm-contracts,fork,skip-mev/skip-go-cosmwasm-contracts,,,2025-01-28,2025-01-14,0
+swap-contract,CosmWasm,,https://github.com/InjectiveLabs/swap-contract,original,,,Rust,2023-05-25,2026-08-03,8
+test-tube,CosmWasm,Enables testing CosmWasm contracts against Injective chain without mocks!,https://github.com/InjectiveLabs/test-tube,original,,,Rust,2023-05-23,2026-06-15,8
+wasmd-archived,CosmWasm,Basic cosmos-sdk app with web assembly smart contracts,https://github.com/InjectiveLabs/wasmd-archived,fork,CosmWasm/wasmd,,Go,2022-05-09,2026-04-11,1
+wasmvm,CosmWasm,Go bindings to the running cosmwasm contracts with wasmer,https://github.com/InjectiveLabs/wasmvm,fork,CosmWasm/wasmvm,,,2023-12-25,2023-12-25,0
+wynddao,CosmWasm,Smart contracts for the $WYND token and Wynd DAO,https://github.com/InjectiveLabs/wynddao,fork,wynddao/wynddao,,,2024-08-13,2024-08-13,0
+block-sdk-archived,Chain core: Cosmos SDK & consensus,🎨 Programmable Block Builder for Cosmos Chains,https://github.com/InjectiveLabs/block-sdk-archived,fork,skip-mev/block-sdk,upstream archived,Go,2025-02-04,2026-06-23,0
+btree,Chain core: Cosmos SDK & consensus,B-tree implementation for Go,https://github.com/InjectiveLabs/btree,fork,tidwall/btree,,Go,2025-04-01,2025-04-02,0
+cometbft-archived,Chain core: Cosmos SDK & consensus,"CometBFT: A distributed, Byzantine fault-tolerant, deterministic state machine replication engine, and fork of Tendermint Core.",https://github.com/InjectiveLabs/cometbft-archived,fork,cometbft/cometbft,,Go,2023-03-16,2026-08-18,2
+cometbft-db,Chain core: Cosmos SDK & consensus,Database wrapper for CometBFT,https://github.com/InjectiveLabs/cometbft-db,fork,cometbft/cometbft-db,,Go,2025-02-14,2025-03-17,0
+cosmos-sdk-archived,Chain core: Cosmos SDK & consensus,:chains: A Framework for Building High Value Public Blockchains :sparkles:,https://github.com/InjectiveLabs/cosmos-sdk-archived,fork,cosmos/cosmos-sdk,,Go,2021-12-22,2026-09-04,4
+gogoproto,Chain core: Cosmos SDK & consensus,Protocol Buffers for Go with Gadgets for Cosmos,https://github.com/InjectiveLabs/gogoproto,fork,cosmos/gogoproto,,Go,2026-03-06,2026-03-24,0
+goleveldb,Chain core: Cosmos SDK & consensus,LevelDB key/value database in Go.,https://github.com/InjectiveLabs/goleveldb,fork,syndtr/goleveldb,,Go,2022-11-16,2022-11-16,0
+iavl,Chain core: Cosmos SDK & consensus,Merkleized IAVL+ Tree implementation in Go,https://github.com/InjectiveLabs/iavl,fork,cosmos/iavl,,,2020-11-03,2026-10-18,0
+informal-tendermint,Chain core: Cosmos SDK & consensus,A fork of the original Tendermint Core repository,https://github.com/InjectiveLabs/informal-tendermint,fork,informalsystems/tendermint,,,2023-02-16,2023-02-16,0
+tendermint,Chain core: Cosmos SDK & consensus,⟁ Tendermint Core (BFT Consensus) in Go,https://github.com/InjectiveLabs/tendermint,fork,tendermint/tendermint,,,2023-02-03,2023-03-01,0
+cardano-ibc-incubator,"Bridges, IBC & interoperability",Cardano implementation of IBC v1,https://github.com/InjectiveLabs/cardano-ibc-incubator,fork,cardano-foundation/cardano-ibc-incubator,,TypeScript,2026-06-15,2026-12-06,1
+cosmos-gravity-bridge,"Bridges, IBC & interoperability","A CosmosSDK application for moving assets on and off of EVM based, POW chains",https://github.com/InjectiveLabs/cosmos-gravity-bridge,fork,althea-net/cosmos-gravity-bridge,,Go,2021-03-01,2021-03-10,1
+cw-hyperlane,"Bridges, IBC & interoperability",,https://github.com/InjectiveLabs/cw-hyperlane,fork,many-things/cw-hyperlane,,,2025-01-17,2025-01-21,0
+hyperlane-cosmos,"Bridges, IBC & interoperability",The Cosmos SDK implementation of Hyperlane.,https://github.com/InjectiveLabs/hyperlane-cosmos,fork,bcp-innovations/hyperlane-cosmos,,Go,2025-04-28,2025-10-13,0
+hyperlane-monorepo,"Bridges, IBC & interoperability","The home for Hyperlane core contracts, sdk packages, and other infrastructure",https://github.com/InjectiveLabs/hyperlane-monorepo,fork,hyperlane-xyz/hyperlane-monorepo,,TypeScript,2025-09-29,2025-10-13,1
+hyperlane-monorepo2,"Bridges, IBC & interoperability","The home for Hyperlane core contracts, sdk packages, and other infrastructure",https://github.com/InjectiveLabs/hyperlane-monorepo2,fork,GalaxyNode/abacus-monorepo,,TypeScript,2025-05-23,2025-09-23,0
+hyperlane-registry,"Bridges, IBC & interoperability","A collection of configs, artifacts, and schemas for Hyperlane",https://github.com/InjectiveLabs/hyperlane-registry,fork,hyperlane-xyz/hyperlane-registry,,,2025-01-21,2025-01-21,0
+ibc-apps-archived,"Bridges, IBC & interoperability",IBC applications and middleware for Cosmos SDK chains.,https://github.com/InjectiveLabs/ibc-apps-archived,fork,cosmos/ibc-apps,,Go,2024-04-30,2026-08-20,0
+ibc-go-archived,"Bridges, IBC & interoperability",Interblockchain Communication Protocol (IBC) implementation in Golang.,https://github.com/InjectiveLabs/ibc-go-archived,fork,lfdt-ibc/ibc-go,,Go,2023-01-06,2026-04-11,0
+ibc-rs,"Bridges, IBC & interoperability",IBC Relayer (Hermes) and Modules in Rust,https://github.com/InjectiveLabs/ibc-rs,fork,informalsystems/hermes,,Rust,2021-08-09,2022-06-27,0
+matic-cli,"Bridges, IBC & interoperability",A CLI to setup and manage Matic validator nodes,https://github.com/InjectiveLabs/matic-cli,fork,0xPolygon/matic-cli,upstream archived,,2020-05-30,2020-05-27,1
+peggo,"Bridges, IBC & interoperability",Moved to injective-core repo https://github.com/InjectiveFoundation/injective-core/blob/master/peggo,https://github.com/InjectiveLabs/peggo,original,,,Go,2021-01-12,2025-05-27,39
+relayer,"Bridges, IBC & interoperability",An example of a server side IBC relayer to be used for Game of Zones and beyond,https://github.com/InjectiveLabs/relayer,fork,bandprotocol/relayer,,Go,2021-07-21,2021-08-05,0
+heighliner,"Nodes, validators & network config",Repository of docker images for the node software of Cosmos chains,https://github.com/InjectiveLabs/heighliner,fork,amygdala-labs/heighliner,,,2024-09-30,2024-09-26,0
+horcrux,"Nodes, validators & network config",Threshold HA CometBFT/Tendermint remote signer,https://github.com/InjectiveLabs/horcrux,fork,qj0r9j0vc2/horcrux,,Go,2025-08-01,2025-08-02,0
+injective-chain-releases,"Nodes, validators & network config",This repo contains all the published binaries of the Injective Chain,https://github.com/InjectiveLabs/injective-chain-releases,original,,,Shell,2021-02-12,2026-09-21,65
+injective-core-releases,"Nodes, validators & network config","Public releases for relayerd, relayer-api and other components of injective-core",https://github.com/InjectiveLabs/injective-core-releases,original,,,Shell,2019-11-10,2019-11-10,2
+injective-equinox-rewards,"Nodes, validators & network config",Equinox Staking rewards calculation,https://github.com/InjectiveLabs/injective-equinox-rewards,original,,,JavaScript,2021-06-22,2021-09-27,0
+mainnet-config,"Nodes, validators & network config",,https://github.com/InjectiveLabs/mainnet-config,original,,,Shell,2021-06-09,2026-06-04,2
+mainnet-genesis,"Nodes, validators & network config",Genesis configuration for the Injective Protocol Mainnet,https://github.com/InjectiveLabs/mainnet-genesis,original,,,,2021-06-25,2021-07-26,2
+mainnet-genesis-dryrun,"Nodes, validators & network config",,https://github.com/InjectiveLabs/mainnet-genesis-dryrun,original,,,,2021-04-22,2021-06-25,0
+rosetta,"Nodes, validators & network config",Rosetta implementation for cosmos zones,https://github.com/InjectiveLabs/rosetta,fork,cosmos/rosetta,,,2025-03-25,2025-03-25,0
+stitch,"Nodes, validators & network config",A height-aware multi-protocol gateway for Cosmos and Injective node fleets.,https://github.com/InjectiveLabs/stitch,original,,,Go,2026-07-23,2026-12-01,0
+testnet,"Nodes, validators & network config",This repository contains the network config required to run an Injective testnet node,https://github.com/InjectiveLabs/testnet,original,,,JavaScript,2020-12-20,2026-06-04,7
+validator-images,"Nodes, validators & network config","Simple, performant and cost efficient solution for optimizing images using Amazon CloudFront, Amazon S3 and AWS Lambda",https://github.com/InjectiveLabs/validator-images,fork,aws-samples/image-optimization,,TypeScript,2023-06-08,2023-06-08,1
+blockscout,"Indexers, explorers & chain data",Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.,https://github.com/InjectiveLabs/blockscout,fork,blockscout/blockscout,,,2020-06-01,2020-06-01,1
+DeFi-Pulse-Adapters,"Indexers, explorers & chain data",DeFi Pulse Adapters - Official Repository so DeFi projects can keep their metrics up to date on DeFi Pulse,https://github.com/InjectiveLabs/DeFi-Pulse-Adapters,fork,ConcourseOpen/DeFi-Pulse-Adapters,,,2021-04-11,2021-04-14,0
+explorer-core-plugins,"Indexers, explorers & chain data",Alethio Explorer core plugins that provide basic functionality,https://github.com/InjectiveLabs/explorer-core-plugins,fork,Alethio/explorer-core-plugins,upstream archived,,2020-11-18,2020-11-18,0
+firehose-cosmos,"Indexers, explorers & chain data",Cosmos Firehose integration,https://github.com/InjectiveLabs/firehose-cosmos,fork,graphprotocol/firehose-cosmos,,Go,2023-02-23,2023-03-02,0
+graph-cli,"Indexers, explorers & chain data",The Graph data source runtime for mappings written in WASM,https://github.com/InjectiveLabs/graph-cli,fork,graphprotocol/graph-tooling,,,2020-09-20,2020-09-16,2
+graph-node,"Indexers, explorers & chain data",Graph Node indexes data from blockchains such as Ethereum and serves it over GraphQL,https://github.com/InjectiveLabs/graph-node,fork,graphprotocol/graph-node,,Rust,2020-11-23,2023-03-01,0
+injective-evm-explorer,"Indexers, explorers & chain data",Fork of Alethio's Ethereum Explorer that works with Injective EVM,https://github.com/InjectiveLabs/injective-evm-explorer,fork,Alethio/ethereum-lite-explorer,upstream archived,,2020-11-17,2020-11-18,1
+injective-explorer-legacy,"Indexers, explorers & chain data",A block explorer for Injective Chain,https://github.com/InjectiveLabs/injective-explorer-legacy,fork,forbole/big-dipper,upstream archived,JavaScript,2020-04-26,2020-11-13,0
+injective-explorer-mintscan-backend,"Indexers, explorers & chain data",Mintscan Backend for Injective Chain,https://github.com/InjectiveLabs/injective-explorer-mintscan-backend,fork,cosmostation/mintscan-binance-dex-backend,,Go,2020-11-29,2021-08-02,1
+injective-indexer-releases,"Indexers, explorers & chain data",This repository helps spin up a new injective indexer stack,https://github.com/InjectiveLabs/injective-indexer-releases,original,,,Makefile,2026-10-05,2026-11-19,0
+injective-lists,"Indexers, explorers & chain data",A place to store JSON lists for different purposes.,https://github.com/InjectiveLabs/injective-lists,original,,,TypeScript,2023-12-28,2026-12-14,15
+injective-token-meta,"Indexers, explorers & chain data",,https://github.com/InjectiveLabs/injective-token-meta,original,,,Go,2021-10-08,2021-12-05,0
+old-injective-explorer,"Indexers, explorers & chain data",Blockchain explorer for Injective. Supports JSON transactions and UTF-8,https://github.com/InjectiveLabs/old-injective-explorer,original,,,Vue,2019-10-25,2019-11-10,1
+substreams-example,"Indexers, explorers & chain data",,https://github.com/InjectiveLabs/substreams-example,original,,,,2023-05-15,2023-05-11,1
+bandchain,Oracles & trusted hardware,BandChain - Decentralized Data Delivery Network,https://github.com/InjectiveLabs/bandchain,fork,bandprotocol/bandchain,upstream archived,Reason,2021-07-27,2021-07-28,0
+bandchain-packet,Oracles & trusted hardware,Oracle packet type using to request and get response from BandChain,https://github.com/InjectiveLabs/bandchain-packet,fork,bandprotocol/bandchain-packet,,Go,2023-03-27,2025-01-29,0
+injective-band-request-parser,Oracles & trusted hardware,,https://github.com/InjectiveLabs/injective-band-request-parser,original,,,TypeScript,2021-12-15,2021-12-15,0
+injective-oracle-scaffold,Oracles & trusted hardware,,https://github.com/InjectiveLabs/injective-oracle-scaffold,original,,,JavaScript,2021-03-25,2021-03-25,0
+quex-pack,Oracles & trusted hardware,Fork of quex-pack adapted for injective-tee-sdk,https://github.com/InjectiveLabs/quex-pack,fork,quex-tech/quex-pack,,C,2026-08-18,2026-12-02,0
+0x-exchange-omnibus,0x & the original protocol,0x Exchange infrastructure adapted to Solidity ^0.6.0,https://github.com/InjectiveLabs/0x-exchange-omnibus,original,,,Solidity,2020-04-18,2021-06-12,10
+0x-mesh,0x & the original protocol,A peer-to-peer network for sharing 0x orders,https://github.com/InjectiveLabs/0x-mesh,fork,0xProject/0x-mesh,upstream archived,Go,2020-08-12,2020-10-27,2
+0x-monorepo,0x & the original protocol,0x protocol monorepo - includes our smart contracts and many developer tools,https://github.com/InjectiveLabs/0x-monorepo,fork,0xProject/0x-monorepo,,,2020-05-31,2020-11-02,2
+injective-futures-protocol,0x & the original protocol,Injective Fork of the UMA Protocol Running on Ethereum,https://github.com/InjectiveLabs/injective-futures-protocol,fork,UMAprotocol/protocol,,,2019-10-05,2019-10-03,2
+injective-protocol-specification,0x & the original protocol,Specification for Injective Protocol,https://github.com/InjectiveLabs/injective-protocol-specification,original,,,,2019-10-19,2020-09-18,3
+vdf,0x & the original protocol,VDF Implementations,https://github.com/InjectiveLabs/vdf,original,,,Python,2018-10-29,2019-10-25,2
+chain-stresser,"Testing, benchmarks & chain monitoring",,https://github.com/InjectiveLabs/chain-stresser,original,,,Go,2023-02-16,2026-11-24,1
+chainstreamer_latency_test,"Testing, benchmarks & chain monitoring",,https://github.com/InjectiveLabs/chainstreamer_latency_test,original,,,Go,2024-01-29,2024-02-14,0
+cmt-top,"Testing, benchmarks & chain monitoring",,https://github.com/InjectiveLabs/cmt-top,original,,,Go,2026-09-16,2026-09-22,0
+cometbft-load-test,"Testing, benchmarks & chain monitoring",Load testing framework for CometBFT-based networks,https://github.com/InjectiveLabs/cometbft-load-test,fork,cometbft/cometbft-load-test,,,2024-03-20,2025-02-06,0
+coremon,"Testing, benchmarks & chain monitoring",Precise chain monitoring tool for benchmarks and debugging the mainnet.,https://github.com/InjectiveLabs/coremon,original,,,Go Template,2024-10-03,2026-11-24,0
+devnetify-testbed,"Testing, benchmarks & chain monitoring",This repo is a demo case for the devnetify process.,https://github.com/InjectiveLabs/devnetify-testbed,original,,,Shell,2025-05-17,2026-11-24,0
+ephyra,"Testing, benchmarks & chain monitoring",A property-based testing library for the LLM era,https://github.com/InjectiveLabs/ephyra,fork,datadog-labs/ephyra,,,2026-11-25,2026-11-19,0
+gex,"Testing, benchmarks & chain monitoring",In-terminal explorer for Cosmos SDK blockchains.,https://github.com/InjectiveLabs/gex,fork,cosmos/gex,upstream archived,,2025-09-17,2024-03-26,0
+injective-starnet,"Testing, benchmarks & chain monitoring",Starnet is galactic-scale orchestrator for distributed cosmos networks.,https://github.com/InjectiveLabs/injective-starnet,original,,,Go,2025-02-18,2025-05-29,0
+injective-testing,"Testing, benchmarks & chain monitoring",,https://github.com/InjectiveLabs/injective-testing,original,,,,2025-11-06,2025-11-06,0
+interchaintest,"Testing, benchmarks & chain monitoring",e2e testing framework for the interchain,https://github.com/InjectiveLabs/interchaintest,fork,amygdala-labs/interchaintest,,Go,2024-10-20,2026-12-09,0
+api-exchange-docs,"Docs, governance & brand",Injective Protocol Documentation,https://github.com/InjectiveLabs/api-exchange-docs,original,,,Shell,2020-08-12,2026-11-20,16
+branding,"Docs, governance & brand",Injective Logos and other media,https://github.com/InjectiveLabs/branding,original,,,,2019-10-19,2019-10-19,1
+governance,"Docs, governance & brand",Injective Chain Governance,https://github.com/InjectiveLabs/governance,original,,,,2021-11-06,2021-11-12,0
+inevm-docs-mintlify,"Docs, governance & brand",docs.inevm.com (deprecated),https://github.com/InjectiveLabs/inevm-docs-mintlify,original,,,MDX,2025-11-03,2025-11-03,0
+injective-docs,"Docs, governance & brand",documentation for injective,https://github.com/InjectiveLabs/injective-docs,original,,,MDX,2025-10-03,2026-12-13,1
+injective-docs-gitbook,"Docs, governance & brand","Welcome to the official documentation for Injective, learn the basics of what Injective is, understand how it works and start building the most powerful financial dApps.",https://github.com/InjectiveLabs/injective-docs-gitbook,original,,,Shell,2023-02-10,2025-12-04,3
+Open-Grants-Program,"Docs, governance & brand",Web3 Foundation Open Grants Program,https://github.com/InjectiveLabs/Open-Grants-Program,fork,w3f/Grants-Program,upstream archived,Shell,2021-01-07,2021-01-18,0
+trading-docs,"Docs, governance & brand",,https://github.com/InjectiveLabs/trading-docs,original,,,,2023-06-15,2025-07-30,0
+coretracer,Observability & logging,,https://github.com/InjectiveLabs/coretracer,original,,,Go,2025-01-31,2026-02-09,0
+localfana,Observability & logging,"Local docker compose of Grafana-stack, also Signoz \w OTEL collector.",https://github.com/InjectiveLabs/localfana,original,,,Shell,2025-11-18,2026-04-04,0
+metrics,Observability & logging,"A library supports statsD metrics (datadog, telegraf)",https://github.com/InjectiveLabs/metrics,original,,,Go,2022-03-16,2026-11-26,0
+nuxt-bugsnag,Observability & logging,Bugsnag module for nuxt.js,https://github.com/InjectiveLabs/nuxt-bugsnag,fork,JulianMar/nuxt-bugsnag,,TypeScript,2023-02-06,2024-11-13,0
+otel,Observability & logging,A library supports open telemetry metrics,https://github.com/InjectiveLabs/otel,original,,,Go,2026-07-29,2026-10-16,0
+signoz,Observability & logging,"SigNoz is an open-source observability platform native to OpenTelemetry with logs, traces and metrics in a single application. An open-source alternative to DataDog, NewRelic, etc. 🔥 🖥. 👉 Open source Application Performance Monitoring (APM) & Observability tool",https://github.com/InjectiveLabs/signoz,fork,SigNoz/signoz,,TypeScript,2025-02-19,2026-03-06,0
+statsd-http-proxy,Observability & logging,StatsD HTTP proxy server with REST interface for using in browsers,https://github.com/InjectiveLabs/statsd-http-proxy,fork,GoMetric/statsd-http-proxy,,Go,2020-07-22,2022-04-29,3
+suplog,Observability & logging,Supercharged Go logging based on Logrus,https://github.com/InjectiveLabs/suplog,fork,xlab/suplog,,Go,2022-04-05,2026-06-12,0
+b,Go libraries & build tools,github.com/cznic/b has moved to modernc.org/b,https://github.com/InjectiveLabs/b,fork,cznic/b,upstream archived,Go,2020-05-20,2020-05-20,1
+ci-actions,Go libraries & build tools,,https://github.com/InjectiveLabs/ci-actions,original,,,,2026-11-03,2026-11-03,0
+closer,Go libraries & build tools,Package closer ensures a clean exit for your Go app.,https://github.com/InjectiveLabs/closer,fork,xlab/closer,,Go,2022-04-05,2024-03-22,0
+esbuild-plugins,Go libraries & build tools,Collection of useful esbuild js plugins,https://github.com/InjectiveLabs/esbuild-plugins,fork,remorses/esbuild-plugins,,JavaScript,2022-11-15,2023-02-01,0
+github-fe,Go libraries & build tools,Reusable github actions,https://github.com/InjectiveLabs/github-fe,original,,,JavaScript,2025-08-28,2026-11-24,0
+go-bip39,Go libraries & build tools,Recovery of a deleted package,https://github.com/InjectiveLabs/go-bip39,original,,,Go,2025-05-21,2025-05-21,0
+go-cross,Go libraries & build tools,Cross-compile golang to linux and darwin,https://github.com/InjectiveLabs/go-cross,fork,hinshun/go-cross,,Dockerfile,2020-06-17,2021-06-23,3
+go-grpc-http1,Go libraries & build tools,A gRPC via HTTP/1 Enabling Library for Go,https://github.com/InjectiveLabs/go-grpc-http1,fork,stackrox/go-grpc-http1,,Go,2026-02-27,2026-11-16,0
+grpc-web,Go libraries & build tools,gRPC Web implementation for Golang and TypeScript,https://github.com/InjectiveLabs/grpc-web,fork,improbable-eng/grpc-web,,,2023-02-20,2023-02-17,0
+injective-acc-converter,Go libraries & build tools,,https://github.com/InjectiveLabs/injective-acc-converter,original,,,Go,2023-04-11,2023-04-11,0
+injective-cache,Go libraries & build tools,"Optional cache layer utility, switch between redis/internal memory cache",https://github.com/InjectiveLabs/injective-cache,original,,,Go,2022-10-14,2026-04-14,1
+injective-pubsub,Go libraries & build tools,,https://github.com/InjectiveLabs/injective-pubsub,original,,,Go,2023-07-14,2023-07-22,0
+jira-cli,Go libraries & build tools,🔥 Feature-rich interactive Jira command line.,https://github.com/InjectiveLabs/jira-cli,fork,ankitpokhrel/jira-cli,,,2025-02-03,2025-01-16,0
+jsonc,Go libraries & build tools,JSON with comments for Go!,https://github.com/InjectiveLabs/jsonc,fork,muhammadmuzzammil1998/jsonc,,,2022-05-30,2022-03-25,0
+memongo,Go libraries & build tools,Easily run an in-memory MongoDB server for your Go unit tests,https://github.com/InjectiveLabs/memongo,fork,tryvium-travels/memongo,,Go,2022-12-29,2023-01-29,0
+serverless-geoip,Go libraries & build tools,Use MaxMind GeoLite2 database with AWS Lambda,https://github.com/InjectiveLabs/serverless-geoip,fork,sbstjn/serverless-geoip,,JavaScript,2020-07-22,2020-11-10,0
+string-decoder,Go libraries & build tools,'string_decoder' module from Node.js core,https://github.com/InjectiveLabs/string-decoder,fork,nodejs/string_decoder,,JavaScript,2026-07-15,2026-07-15,0
+sup,Go libraries & build tools,Super simple deployment tool - think of it like 'make' for a network of servers,https://github.com/InjectiveLabs/sup,fork,leeif/sup,,Go,2019-11-04,2025-01-31,2
+utils-go,Go libraries & build tools,utils repo for Go,https://github.com/InjectiveLabs/utils-go,original,,,Go,2021-10-09,2024-08-13,0
+websocket,Go libraries & build tools,Minimal and idiomatic WebSocket library for Go,https://github.com/InjectiveLabs/websocket,fork,coder/websocket,,,2025-05-06,2025-05-06,0

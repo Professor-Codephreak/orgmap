@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Find the right Injective docs page, repository or endpoint.">
+<title>Injective developer map</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 3h6v3H1zM3 8h4v3H3z' fill='%230a7d62'/%3E%3Cpath d='M9 3h4v3H9zM9 8h6v3H9z' fill='%23b02e5f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styled.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="home" href="#home">Injective developer map</a>
+  <form class="search" role="search">
+    <label class="hidden" for="q">Search docs, code and guides</label>
+    <input id="q" type="search" placeholder="Search docs, code and guides" autocomplete="off" spellcheck="false">
+    <kbd aria-hidden="true">/</kbd>
+  </form>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<div class="frame">
+  <nav id="nav" aria-label="Map"></nav>
+  <main id="main" tabindex="-1">
+    <noscript>
+      <h1>Injective developer map</h1>
+      <p>This view needs JavaScript. The same content is in <a href="README.md">README.md</a> and the <a href="docs/">docs folder</a>.</p>
+    </noscript>
+  </main>
+</div>
+<p id="status" class="hidden" role="status"></p>
+<script src="data/view.js"></script>
+<script src="dapp.js"></script>
+</body>
+</html>

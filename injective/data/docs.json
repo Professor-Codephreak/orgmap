@@ -1,0 +1,4182 @@
+[
+ {
+  "url": "https://docs.injective.network/about",
+  "path": "about",
+  "section": "Start here",
+  "title": "About Injective",
+  "description": "What Injective is, how it performs, what you can do on it and where to get help.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/add-network-to-wallet",
+  "path": "add-network-to-wallet",
+  "section": "Start here",
+  "title": "Add Network to Your Wallet",
+  "description": "Add Injective networks to your browser wallet in one click. Interactive wallet options for Injective EVM (MetaMask and Trust Wallet) and Injective native (Keplr), covering mainnet and testnet.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/build-index",
+  "path": "build-index",
+  "section": "Start here",
+  "title": "Overview",
+  "description": "Start developing on Injective using EVM, Wasm VM, native modules, or AI tooling",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/contributing",
+  "path": "contributing",
+  "section": "Start here",
+  "title": "About These Docs",
+  "description": "The Injective developer documentation is written and maintained by Injective Labs' Developer Relations team.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-03-30"
+ },
+ {
+  "url": "https://docs.injective.network/defi/bridge",
+  "path": "defi/bridge",
+  "section": "DeFi and trading concepts",
+  "title": "Bridge",
+  "description": "How to bridge assets to and from Injective via IBC, the Injective Bridge, and supported networks including Ethereum and Solana.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-03-31"
+ },
+ {
+  "url": "https://docs.injective.network/defi/community-buyback",
+  "path": "defi/community-buyback",
+  "section": "DeFi and trading concepts",
+  "title": "Community Buyback",
+  "description": "How the 28-day buyback works: participants commit INJ within set limits, the INJ is burned, and they receive a pro rata share of ecosystem revenue.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/faq",
+  "path": "defi/faq",
+  "section": "DeFi and trading concepts",
+  "title": "FAQ",
+  "description": "Placeholder: the page contains only \"(WIP)\".",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/governance",
+  "path": "defi/governance",
+  "section": "DeFi and trading concepts",
+  "title": "Governance",
+  "description": "How on-chain governance works on Injective, including proposal submission, voting thresholds (quorum and approval), and parameter change procedures.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-10"
+ },
+ {
+  "url": "https://docs.injective.network/defi",
+  "path": "defi",
+  "section": "DeFi and trading concepts",
+  "title": "Overview",
+  "description": "Overview of decentralized finance features on Injective for developers and traders, including trading instruments, staking, governance, and token standards",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/defi/open-liquidity-program/eligibility",
+  "path": "defi/open-liquidity-program/eligibility",
+  "section": "Open Liquidity Program",
+  "title": "Eligibility",
+  "description": "How to Qualify and Remain Qualified for OLP Rewards",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-07"
+ },
+ {
+  "url": "https://docs.injective.network/defi/open-liquidity-program/epochs",
+  "path": "defi/open-liquidity-program/epochs",
+  "section": "Open Liquidity Program",
+  "title": "Epochs",
+  "description": "OLP Epoch Duration and Schedule",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-26"
+ },
+ {
+  "url": "https://docs.injective.network/defi/open-liquidity-program/fee-tiers",
+  "path": "defi/open-liquidity-program/fee-tiers",
+  "section": "Open Liquidity Program",
+  "title": "Fee Tiers",
+  "description": "Trading-fee discounts for traders who meet staked-INJ and 28-day volume thresholds, with a link to the discount schedule.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/open-liquidity-program/flexible-reward-allocations",
+  "path": "defi/open-liquidity-program/flexible-reward-allocations",
+  "section": "Open Liquidity Program",
+  "title": "Flexible Reward Allocations",
+  "description": "OLP Reward Allocations to Markets and Institutional Liquidity Providers",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-06-09"
+ },
+ {
+  "url": "https://docs.injective.network/defi/open-liquidity-program/formula-parameters",
+  "path": "defi/open-liquidity-program/formula-parameters",
+  "section": "Open Liquidity Program",
+  "title": "Formula Parameters",
+  "description": "Values for OLP Formula Parameters",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-06-09"
+ },
+ {
+  "url": "https://docs.injective.network/defi/open-liquidity-program/introduction",
+  "path": "defi/open-liquidity-program/introduction",
+  "section": "Open Liquidity Program",
+  "title": "Introduction",
+  "description": "Injective's market-maker incentive program, the Open Liquidity Program (OLP): How epochs, scoring, fee tiers, and reward disbursements work.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-06-25"
+ },
+ {
+  "url": "https://docs.injective.network/defi/open-liquidity-program/performance-tracking",
+  "path": "defi/open-liquidity-program/performance-tracking",
+  "section": "Open Liquidity Program",
+  "title": "Performance Tracking",
+  "description": "Where to see OLP scores and rewards, with REST calls to query them by epoch, address or market.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-01-22"
+ },
+ {
+  "url": "https://docs.injective.network/defi/open-liquidity-program/reward-allocations",
+  "path": "defi/open-liquidity-program/reward-allocations",
+  "section": "Open Liquidity Program",
+  "title": "Reward Allocations",
+  "description": "OLP Reward Allocations",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-09-24"
+ },
+ {
+  "url": "https://docs.injective.network/defi/open-liquidity-program/reward-disbursements",
+  "path": "defi/open-liquidity-program/reward-disbursements",
+  "section": "Open Liquidity Program",
+  "title": "Reward Disbursements",
+  "description": "How OLP Rewards Are Disbursed",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-01-22"
+ },
+ {
+  "url": "https://docs.injective.network/defi/open-liquidity-program/scoring",
+  "path": "defi/open-liquidity-program/scoring",
+  "section": "Open Liquidity Program",
+  "title": "Scoring Formula/Methodology",
+  "description": "Scoring a Market Maker's Epoch Performance in a Single Market",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/defi/open-liquidity-program/volatility-response-modifications",
+  "path": "defi/open-liquidity-program/volatility-response-modifications",
+  "section": "Open Liquidity Program",
+  "title": "Volatility Response Modifications (VRMs)",
+  "description": "How OLP rewards are reallocated mid-epoch when market conditions change, and how changes are announced.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/queries",
+  "path": "defi/queries",
+  "section": "DeFi and trading concepts",
+  "title": "Queries",
+  "description": "Placeholder: the page contains only \"(WIP)\".",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/staking",
+  "path": "defi/staking",
+  "section": "DeFi and trading concepts",
+  "title": "Staking",
+  "description": "How to stake INJ, delegate to validators, and earn staking rewards on the Injective network.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-03-31"
+ },
+ {
+  "url": "https://docs.injective.network/defi/tokens/cw20-standard",
+  "path": "defi/tokens/cw20-standard",
+  "section": "DeFi and trading concepts",
+  "title": "CW20 Standard",
+  "description": "The CW20 token standard on Injective. Not recommended for new integrations and planned for deprecation; use TokenFactory or MTS.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-26"
+ },
+ {
+  "url": "https://docs.injective.network/defi/tokens/get-inj",
+  "path": "defi/tokens/get-inj",
+  "section": "DeFi and trading concepts",
+  "title": "Get INJ",
+  "description": "Placeholder: the page contains only \"(WIP)\".",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/tokens",
+  "path": "defi/tokens",
+  "section": "DeFi and trading concepts",
+  "title": "Token Standards",
+  "description": "Compares the token types and denoms on Injective and says which to use when.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/defi/tokens/inj-coin",
+  "path": "defi/tokens/inj-coin",
+  "section": "DeFi and trading concepts",
+  "title": "INJ coin",
+  "description": "The native INJ token: its utility, staking mechanics, and role in Injective's fee and governance model.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-26"
+ },
+ {
+  "url": "https://docs.injective.network/defi/tokens/token-factory",
+  "path": "defi/tokens/token-factory",
+  "section": "DeFi and trading concepts",
+  "title": "Token Factory",
+  "description": "Create and manage native tokens on Injective without deploying a smart contract, with on-chain admin control over supply, metadata and permissions.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/24-5-equity-feeds",
+  "path": "defi/trading/24-5-equity-feeds",
+  "section": "DeFi and trading concepts",
+  "title": "24/5 Equity Feeds",
+  "description": "How 24/5 pricing for onchain equities works on Injective.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-02-10"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/derivatives",
+  "path": "defi/trading/derivatives",
+  "section": "DeFi and trading concepts",
+  "title": "Derivatives",
+  "description": "Index of derivative types: perpetuals, expiry futures, election perps, pre-launch futures, index perps and iAssets.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/derivatives-election-perpetual",
+  "path": "defi/trading/derivatives-election-perpetual",
+  "section": "DeFi and trading concepts",
+  "title": "Election Perpetual",
+  "description": "Perpetuals on election outcomes: how the mark price is set and how the market settles.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/derivatives-expiry-futures",
+  "path": "defi/trading/derivatives-expiry-futures",
+  "section": "DeFi and trading concepts",
+  "title": "Expiry Futures",
+  "description": "Dated, margined futures with no funding payments, settled at expiry against oracle prices.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-01-22"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/derivatives-iassets",
+  "path": "defi/trading/derivatives-iassets",
+  "section": "DeFi and trading concepts",
+  "title": "iAssets",
+  "description": "Synthetic derivatives on equities, commodities and FX: leverage, trading hours and how the mark price behaves when markets close.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/derivatives-index-perpetual-futures",
+  "path": "defi/trading/derivatives-index-perpetual-futures",
+  "section": "DeFi and trading concepts",
+  "title": "Index Perpetual Futures",
+  "description": "Perpetuals that track a basket or index instead of one asset, including how the mark price works.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/derivatives-perpetuals",
+  "path": "defi/trading/derivatives-perpetuals",
+  "section": "DeFi and trading concepts",
+  "title": "Perpetuals",
+  "description": "How perpetual futures work on Injective, including funding in place of an expiry date.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-06-09"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/derivatives-pre-launch-futures",
+  "path": "defi/trading/derivatives-pre-launch-futures",
+  "section": "DeFi and trading concepts",
+  "title": "Pre-Launch Futures",
+  "description": "Futures on tokens that have not launched, priced from a 24-hour moving average until an exchange feed exists.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-06-09"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/fees",
+  "path": "defi/trading/fees",
+  "section": "DeFi and trading concepts",
+  "title": "Trading Fees and Rebates",
+  "description": "How maker and taker fees work, with worked examples and the 40% share that goes to the fee recipient.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading",
+  "path": "defi/trading",
+  "section": "DeFi and trading concepts",
+  "title": "Trading",
+  "description": "Documentation for Injective's on-chain orderbook exchange, covering spot markets, perpetual futures, expiry futures, and order types.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/margin",
+  "path": "defi/trading/margin",
+  "section": "DeFi and trading concepts",
+  "title": "Margin Trading",
+  "description": "Initial and maintenance margin, leverage, and the risks of margined futures positions.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/margin-funding-rates",
+  "path": "defi/trading/margin-funding-rates",
+  "section": "DeFi and trading concepts",
+  "title": "Funding Rates",
+  "description": "How hourly funding is calculated between longs and shorts, with the TWAP, interest and cap formulas.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/margin-liquidation",
+  "path": "defi/trading/margin-liquidation",
+  "section": "DeFi and trading concepts",
+  "title": "Liquidation",
+  "description": "When a position is liquidated and how the liquidation price follows from maintenance margin.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/margin-performing-liquidations",
+  "path": "defi/trading/margin-performing-liquidations",
+  "section": "DeFi and trading concepts",
+  "title": "Performing Liquidations",
+  "description": "How to liquidate underwater positions with `MsgLiquidatePosition`, for positive- and negative-equity cases.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/oracle-feed-sources",
+  "path": "defi/trading/oracle-feed-sources",
+  "section": "DeFi and trading concepts",
+  "title": "Oracle Feed Sources",
+  "description": "Oracle feed sources and contract specifications for non-crypto perpetual markets on Injective.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-12"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/order-types",
+  "path": "defi/trading/order-types",
+  "section": "DeFi and trading concepts",
+  "title": "Order Types",
+  "description": "The order types the exchange supports and when each one executes.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/price-tick-size",
+  "path": "defi/trading/price-tick-size",
+  "section": "DeFi and trading concepts",
+  "title": "Price Tick Size",
+  "description": "Check allowed order price increments for Injective spot and derivative markets.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/defi/trading/quantity-tick-size",
+  "path": "defi/trading/quantity-tick-size",
+  "section": "DeFi and trading concepts",
+  "title": "Quantity Tick Size",
+  "description": "Check allowed order quantity increments for Injective spot and derivative markets.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/defi/transaction-fees",
+  "path": "defi/transaction-fees",
+  "section": "DeFi and trading concepts",
+  "title": "Gas and Fees",
+  "description": "Native gas limits and INJ fees, and how gas is charged for exchange transactions.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/defi/transactions",
+  "path": "defi/transactions",
+  "section": "DeFi and trading concepts",
+  "title": "Transactions",
+  "description": "What a transaction is on Injective: messages, context, signing and the flow to inclusion in a block.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/defi/wallet/accounts",
+  "path": "defi/wallet/accounts",
+  "section": "DeFi and trading concepts",
+  "title": "Accounts",
+  "description": "Address formats, key derivation and subaccounts, including how `inj` and `0x` addresses relate.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/defi/wallet/create",
+  "path": "defi/wallet/create",
+  "section": "DeFi and trading concepts",
+  "title": "Create a wallet",
+  "description": "Create a wallet with common browser wallets or locally with the `injectived` CLI.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-01-22"
+ },
+ {
+  "url": "https://docs.injective.network/defi/wallet",
+  "path": "defi/wallet",
+  "section": "DeFi and trading concepts",
+  "title": "Wallet",
+  "description": "Wallets that work with Injective: Ethereum-based, Cosmos-based, Injective-native and exchange wallets.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-ai/ai-sdk",
+  "path": "developers-ai/ai-sdk",
+  "section": "AI developers",
+  "title": "AI SDK",
+  "description": "Install the Injective AI SDK to get the Injective CLI, MCP servers, and agent skills in one package.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-ai/documentation-mcp",
+  "path": "developers-ai/documentation-mcp",
+  "section": "AI developers",
+  "title": "Injective Documentation MCP Server",
+  "description": "Connect AI agents and AI assistants to Injective documentation over MCP for context aware and up-to-date access to Injective's knowledge base.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-ai",
+  "path": "developers-ai",
+  "section": "AI developers",
+  "title": "AI developers",
+  "description": "How to build AI-powered applications and agents on Injective, including generative AI tools, MCP servers, and agent skills.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-07-14"
+ },
+ {
+  "url": "https://docs.injective.network/developers-ai/injective-cli-skill",
+  "path": "developers-ai/injective-cli-skill",
+  "section": "AI developers",
+  "title": "Injective CLI Agent Skill",
+  "description": "An AI agent skill for executing Injective CLI commands programmatically via natural language.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-03-31"
+ },
+ {
+  "url": "https://docs.injective.network/developers-ai/injective-evm-developer-skill",
+  "path": "developers-ai/injective-evm-developer-skill",
+  "section": "AI developers",
+  "title": "Injective EVM Developer Agent Skill",
+  "description": "An AI agent skill that assists you to build EVM smart contracts and dApps on Injective. Builds on VM developer fundamentals, and adds Injective-specific help.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-03-31"
+ },
+ {
+  "url": "https://docs.injective.network/developers-ai/injective-mcp-servers-skill",
+  "path": "developers-ai/injective-mcp-servers-skill",
+  "section": "AI developers",
+  "title": "Injective MCP Servers Skill",
+  "description": "An AI agent skill that assists you to connect to Injective's MCP servers.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-03-31"
+ },
+ {
+  "url": "https://docs.injective.network/developers-ai/injective-trading-skills",
+  "path": "developers-ai/injective-trading-skills",
+  "section": "AI developers",
+  "title": "Injective Trading Skills",
+  "description": "A collection of AI agent skills for interacting with Injective's exchange module: Placing orders, querying markets, and managing positions.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-ai/mcp",
+  "path": "developers-ai/mcp",
+  "section": "AI developers",
+  "title": "Injective MCP Server",
+  "description": "Connect AI agents and AI assistants to Injective queries and transactions over MCP for natural language operations on the Injective network.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-ai/x402",
+  "path": "developers-ai/x402",
+  "section": "AI developers",
+  "title": "x402",
+  "description": "Use x402 on Injective. Stablecoin payment rails for both humans and AI agents.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/cosmwasm-any",
+  "path": "developers-cosmwasm/cosmwasm-any",
+  "section": "CosmWasm developers",
+  "title": "Using Injective Modules and Queries in CosmWasm",
+  "description": "Call Injective modules from CosmWasm with protobuf `Any` messages and queries. Replaces the older `injective-cosmwasm` JSON approach.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/create-uis-guide",
+  "path": "developers-cosmwasm/create-uis-guide",
+  "section": "CosmWasm developers",
+  "title": "Creating UIs",
+  "description": "Connect a web front end to a deployed CosmWasm contract, with pointers to the dApp guides.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/create-your-swap-contract-guide",
+  "path": "developers-cosmwasm/create-your-swap-contract-guide",
+  "section": "CosmWasm developers",
+  "title": "Create your Swap Contract",
+  "description": "Deploy your own instance of Injective's atomic-order swap contract: fee recipient, tokens, buffer and messages.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/cw20-adapter",
+  "path": "developers-cosmwasm/cw20-adapter",
+  "section": "CosmWasm developers",
+  "title": "CW20 Adapter",
+  "description": "The contract that swaps CW20 tokens for native TokenFactory denoms and back. For existing CW20 assets only.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-26"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm",
+  "path": "developers-cosmwasm",
+  "section": "CosmWasm developers",
+  "title": "Overview",
+  "description": "Entry point for Rust/CosmWasm contracts on Injective: concepts, guides and further resources.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/injective-test-tube",
+  "path": "developers-cosmwasm/injective-test-tube",
+  "section": "CosmWasm developers",
+  "title": "Injective Test Tube",
+  "description": "Integration-test CosmWasm contracts against real Injective chain logic instead of mocks.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/local-development-guide",
+  "path": "developers-cosmwasm/local-development-guide",
+  "section": "CosmWasm developers",
+  "title": "Local Development",
+  "description": "Compile, upload, instantiate and query a `cw20-base` contract on a local network, then on testnet.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/mainnet-deployment-guide",
+  "path": "developers-cosmwasm/mainnet-deployment-guide",
+  "section": "CosmWasm developers",
+  "title": "Mainnet Deployment",
+  "description": "Deploy to mainnet: code-upload proposal, instantiation with or without governance, and migration.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/smart-contracts/cw20-convert-market-order",
+  "path": "developers-cosmwasm/smart-contracts/cw20-convert-market-order",
+  "section": "CosmWasm developers",
+  "title": "CW20 to Bank & Market Order in One Transaction",
+  "description": "TypeScript example: convert a CW20 balance to bank tokens and place a spot market order in one transaction.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/smart-contracts",
+  "path": "developers-cosmwasm/smart-contracts",
+  "section": "CosmWasm developers",
+  "title": "CosmWasm Smart Contracts",
+  "description": "What CosmWasm is, with links to its docs and to notable Injective contracts.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/smart-contracts/injective-name-service",
+  "path": "developers-cosmwasm/smart-contracts/injective-name-service",
+  "section": "CosmWasm developers",
+  "title": "Injective Name Service",
+  "description": "Resolve `.inj` names and do reverse lookups by querying the name service contracts from TypeScript.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/smart-contracts/neptune-service",
+  "path": "developers-cosmwasm/smart-contracts/neptune-service",
+  "section": "CosmWasm developers",
+  "title": "NeptuneService",
+  "description": "Use `NeptuneService` for Neptune prices, lending rates, and deposit or withdraw messages.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/smart-contracts/your-first-smart-contract",
+  "path": "developers-cosmwasm/smart-contracts/your-first-smart-contract",
+  "section": "CosmWasm developers",
+  "title": "Your First CosmWasm Smart Contract",
+  "description": "Long tutorial: build, test, deploy and query a counter contract in Rust, then connect a front end.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-cosmwasm/whitelisting-deployment-address-guide",
+  "path": "developers-cosmwasm/whitelisting-deployment-address-guide",
+  "section": "CosmWasm developers",
+  "title": "Whitelisting deployment address",
+  "description": "Why mainnet uploads are gated, and guidelines for proposals to whitelist a deployment address.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/bridge-deploy",
+  "path": "developers-defi/bridge-deploy",
+  "section": "DeFi developers",
+  "title": "Bridge & Deploy a Token",
+  "description": "Bring an existing ERC-20 from Ethereum to Injective via Peggy, create an MTS token pair, and launch a spot market.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/defi-integration",
+  "path": "developers-defi/defi-integration",
+  "section": "DeFi developers",
+  "title": "DeFi Integration",
+  "description": "Build lending protocols, collateralized borrowing, vault strategies, and yield products on Injective using native modules and EVM precompiles.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/denom-and-bank",
+  "path": "developers-defi/denom-and-bank",
+  "section": "DeFi developers",
+  "title": "Denom Metadata",
+  "description": "Look up denom metadata and market details with `injective-lists` and the bank, spot and derivative queries.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/exchange-overview",
+  "path": "developers-defi/exchange-overview",
+  "section": "DeFi developers",
+  "title": "Exchange & Trading",
+  "description": "Launch tokens, markets, oracles, and trading infrastructure on Injective's native on-chain orderbook.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi",
+  "path": "developers-defi",
+  "section": "DeFi developers",
+  "title": "Overview",
+  "description": "Entry point for exchange builders: orderbook DEXs, token and market launches, and core DeFi guides.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/injective-trader",
+  "path": "developers-defi/injective-trader",
+  "section": "DeFi developers",
+  "title": "Injective Trader",
+  "description": "Overview of the Python trading-bot framework: quick start, architecture and configuration.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/injective-trader/simple-strategy",
+  "path": "developers-defi/injective-trader/simple-strategy",
+  "section": "DeFi developers",
+  "title": "Injective Trader: Getting Started",
+  "description": "Run and tune the built-in market-making example: size, spreads, markets, monitoring and risk settings.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/injective-trader/strategy-development-guide",
+  "path": "developers-defi/injective-trader/strategy-development-guide",
+  "section": "DeFi developers",
+  "title": "Injective Trader: Strategy Development Guide",
+  "description": "Write custom strategies: the YAML config, direct versus authz execution, the strategy class and its update handlers.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/integrator-guide",
+  "path": "developers-defi/integrator-guide",
+  "section": "DeFi developers",
+  "title": "Build on Injective",
+  "description": "Choose your use case. Bridge an existing token, issue permissioned assets, build with stablecoins, or launch an exchange.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/liquidity-provision",
+  "path": "developers-defi/liquidity-provision",
+  "section": "DeFi developers",
+  "title": "Liquidity provision",
+  "description": "Placeholder: the page contains only \"(WIP)\".",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/market-launch",
+  "path": "developers-defi/market-launch",
+  "section": "DeFi developers",
+  "title": "Launch a Market",
+  "description": "Launch a trading pair without permission, assuming its token already exists on Injective.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/permissioned-assets",
+  "path": "developers-defi/permissioned-assets",
+  "section": "DeFi developers",
+  "title": "Issue Permissioned Assets",
+  "description": "Issue compliance-gated tokens on Injective with role-based access control, KYC hooks, and consortium governance.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/provider-oracle",
+  "path": "developers-defi/provider-oracle",
+  "section": "DeFi developers",
+  "title": "Provider Oracle",
+  "description": "Set up and run your own oracle provider on Injective, from governance approval to relaying prices.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/testnet-faucet-integration",
+  "path": "developers-defi/testnet-faucet-integration",
+  "section": "DeFi developers",
+  "title": "Testnet Faucet Integration",
+  "description": "The `POST` endpoint a dApp can call to send testnet funds to a user's `inj` address.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/token-launch",
+  "path": "developers-defi/token-launch",
+  "section": "DeFi developers",
+  "title": "Launch a Token",
+  "description": "Token origins on Injective, TokenFactory denom creation, metadata, supply, EVM access and listing.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/usdc-cctp-tutorial",
+  "path": "developers-defi/usdc-cctp-tutorial",
+  "section": "DeFi developers",
+  "title": "USDC + CCTP Guide",
+  "description": "How Circle CCTP V2 burns, attests, and mints native USDC across networks on Injective.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-defi/usdc-stablecoin",
+  "path": "developers-defi/usdc-stablecoin",
+  "section": "DeFi developers",
+  "title": "USDC on Injective",
+  "description": "USDC stablecoin contract addresses, CCTP integration details, and testnet faucet information for building with USDC on Injective.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/add-injective-to-your-dapp",
+  "path": "developers-evm/add-injective-to-your-dapp",
+  "section": "EVM developers",
+  "title": "Add Injective to Your dApp",
+  "description": "Code snippet for an \"Add Injective Network\" button for MetaMask and other EVM wallets.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/alchemy-rpc-setup",
+  "path": "developers-evm/alchemy-rpc-setup",
+  "section": "EVM developers",
+  "title": "Alchemy RPC Setup",
+  "description": "Connect to Injective EVM mainnet and testnet via Alchemy JSON-RPC endpoints.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-05-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/bank-precompile",
+  "path": "developers-evm/bank-precompile",
+  "section": "EVM developers",
+  "title": "Bank Precompile",
+  "description": "Precompile `0x64`: mint, burn, transfer and query bank-module tokens from Solidity, plus the denom creation fee.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/dapps/connect-with-metamask",
+  "path": "developers-evm/dapps/connect-with-metamask",
+  "section": "EVM developers",
+  "title": "Connect with MetaMask",
+  "description": "Add Injective EVM to MetaMask and connect to it from a dApp.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/dapps/connect-with-walletconnect",
+  "path": "developers-evm/dapps/connect-with-walletconnect",
+  "section": "EVM developers",
+  "title": "Connect with WalletConnect",
+  "description": "Add WalletConnect to a dApp so users can connect by QR code or deep link.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/dapps",
+  "path": "developers-evm/dapps",
+  "section": "EVM developers",
+  "title": "Your First EVM dApp",
+  "description": "Step-by-step guide to creating dApps for EVM smart contracts on Injective using Metamask, WalletConnect, ethers.js, and viem.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-03-31"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/erc20-module",
+  "path": "developers-evm/erc20-module",
+  "section": "EVM developers",
+  "title": "ERC20 Module",
+  "description": "How bank denoms are paired to ERC20 contracts, which template is deployed, what pair creation validates, and how mint and burn authority works.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/evm-equivalence",
+  "path": "developers-evm/evm-equivalence",
+  "section": "EVM developers",
+  "title": "EVM Equivalence",
+  "description": "How Injective's embedded EVM compares with Ethereum, including a table of estimated gas costs across chains.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/evm-gateway",
+  "path": "developers-evm/evm-gateway",
+  "section": "EVM developers",
+  "title": "EVM Gateway",
+  "description": "Run Injective's standalone EVM JSON-RPC gateway for Ethereum-compatible RPC access to Injective EVM data.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/evm-integrations-cheat-sheet",
+  "path": "developers-evm/evm-integrations-cheat-sheet",
+  "section": "EVM developers",
+  "title": "EVM Integrations Cheat Sheet",
+  "description": "Looking to build a production application on Injective's EVM Mainnet? Handy references to get your integrations up to speed. Suitable for both greenfield deployments and cross-chain deployments.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/evm-integrations-faq",
+  "path": "developers-evm/evm-integrations-faq",
+  "section": "EVM developers",
+  "title": "EVM Integrations FAQ",
+  "description": "Frequently asked questions about integrating with Injective's EVM.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-26"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/exchange-precompile",
+  "path": "developers-evm/exchange-precompile",
+  "section": "EVM developers",
+  "title": "Exchange Precompile",
+  "description": "Precompile `0x65`: deposit, trade and manage orders on the native orderbook from Solidity, directly or by proxy.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/ibc-precompile",
+  "path": "developers-evm/ibc-precompile",
+  "section": "EVM developers",
+  "title": "IBC Precompile",
+  "description": "Initiate ICS-20 transfers from Solidity through the IBC precompile at 0x69, and receive inbound ICS-20 transfers in an EVM contract through the EVM hooks memo.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-25"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm",
+  "path": "developers-evm",
+  "section": "EVM developers",
+  "title": "Overview",
+  "description": "How to build on Injective using Solidity and standard Ethereum tooling MetaMask, Hardhat, Foundry, viem, ethers.js, and Remix are all compatible.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/infrastructure-and-tooling",
+  "path": "developers-evm/infrastructure-and-tooling",
+  "section": "EVM developers",
+  "title": "Infrastructure & Tooling",
+  "description": "Directory of infrastructure and tooling that supports Injective EVM.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-07"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/local-development",
+  "path": "developers-evm/local-development",
+  "section": "EVM developers",
+  "title": "Local EVM Development",
+  "description": "Start the bootstrapped Injective EVM localnet from inj-examples and connect your wallet and development tools.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/multivm-token-standard",
+  "path": "developers-evm/multivm-token-standard",
+  "section": "EVM developers",
+  "title": "MultiVM Token Standard",
+  "description": "One token, one balance across Injective's native layer and EVM.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/network-information",
+  "path": "developers-evm/network-information",
+  "section": "EVM developers",
+  "title": "EVM Network Information",
+  "description": "Essential information about the Injective EVM network. Chain IDs, RPC endpoints, block explorer URLs, and network configuration for Injective's EVM layer.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/oracle-precompile",
+  "path": "developers-evm/oracle-precompile",
+  "section": "EVM developers",
+  "title": "Oracle Precompile",
+  "description": "Approaches for querying price data on Injective, including native oracle queries, off-chain Pyth, and on-chain Pyth via EVM.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/permissioned-multivm-token",
+  "path": "developers-evm/permissioned-multivm-token",
+  "section": "EVM developers",
+  "title": "Permissioned MTS Tokens",
+  "description": "Add transfer rules to MTS tokens with the permissions module and an `IPermissionsHook` contract.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-02-13"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/precompiles",
+  "path": "developers-evm/precompiles",
+  "section": "EVM developers",
+  "title": "Precompiles",
+  "description": "Precompiles that expose Injective-specific modules (exchange, staking, governance) to the Injective EVM, which allows Solidity smart contracts to have direct access to Injective's powerful native modules.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/smart-contracts/compile-foundry",
+  "path": "developers-evm/smart-contracts/compile-foundry",
+  "section": "EVM developers",
+  "title": "Set up Foundry and compile a smart contract",
+  "description": "Create a Foundry project, then write and compile a first contract.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/smart-contracts/compile-hardhat",
+  "path": "developers-evm/smart-contracts/compile-hardhat",
+  "section": "EVM developers",
+  "title": "Set up Hardhat and compile a smart contract",
+  "description": "Create a Hardhat project, then write and compile a first contract.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/smart-contracts/deploy-foundry",
+  "path": "developers-evm/smart-contracts/deploy-foundry",
+  "section": "EVM developers",
+  "title": "Deploy a smart contract using Foundry",
+  "description": "Deploy a compiled contract to Injective EVM Testnet with Foundry.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/smart-contracts/deploy-hardhat",
+  "path": "developers-evm/smart-contracts/deploy-hardhat",
+  "section": "EVM developers",
+  "title": "Deploy a smart contract using Hardhat",
+  "description": "Deploy a compiled contract to Injective EVM Testnet with a Hardhat script.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/smart-contracts",
+  "path": "developers-evm/smart-contracts",
+  "section": "EVM developers",
+  "title": "Your First EVM Smart Contract",
+  "description": "Step-by-step guide to creating a EVM smart contracts on Injective using Hardhat or Foundry development frameworks. Including set up, compilation, testing, deploying, verifying, and interacting with Solidity smart contracts.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-03-31"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/smart-contracts/interact-foundry",
+  "path": "developers-evm/smart-contracts/interact-foundry",
+  "section": "EVM developers",
+  "title": "Interact with a smart contract using Foundry",
+  "description": "Query and send transactions to a deployed contract with Foundry's `cast`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/smart-contracts/interact-hardhat",
+  "path": "developers-evm/smart-contracts/interact-hardhat",
+  "section": "EVM developers",
+  "title": "Interact with a smart contract using Hardhat",
+  "description": "Query and send transactions to a deployed contract from the Hardhat console.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/smart-contracts/test-foundry",
+  "path": "developers-evm/smart-contracts/test-foundry",
+  "section": "EVM developers",
+  "title": "Test a smart contract using Foundry",
+  "description": "Write and run Solidity tests for the tutorial contract with Foundry.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/smart-contracts/test-hardhat",
+  "path": "developers-evm/smart-contracts/test-hardhat",
+  "section": "EVM developers",
+  "title": "Test a smart contract using Hardhat",
+  "description": "Write and run JavaScript tests for the tutorial contract with Hardhat.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/smart-contracts/verify-foundry",
+  "path": "developers-evm/smart-contracts/verify-foundry",
+  "section": "EVM developers",
+  "title": "Verify a smart contract using Foundry",
+  "description": "Verify a deployed contract's source on the explorer with Foundry.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/smart-contracts/verify-hardhat",
+  "path": "developers-evm/smart-contracts/verify-hardhat",
+  "section": "EVM developers",
+  "title": "Verify a smart contract using Hardhat",
+  "description": "Verify a deployed contract's source on the explorer with Hardhat.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/swap-precompile",
+  "path": "developers-evm/swap-precompile",
+  "section": "EVM developers",
+  "title": "Swap Precompile",
+  "description": "Quote and execute native spot swaps with the EVM precompile at 0x68.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-evm/wrapped-inj",
+  "path": "developers-evm/wrapped-inj",
+  "section": "EVM developers",
+  "title": "Wrapped INJ (wINJ)",
+  "description": "Why wINJ exists, how it differs from wETH, and how to wrap INJ in code or through the explorer.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/bridges",
+  "path": "developers-native/bridges",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Bridges",
+  "description": "Index of the bridges that connect Injective to other chains.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/bridges/ethereum",
+  "path": "developers-native/bridges/ethereum",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Ethereum Bridge",
+  "description": "How the Peggy bridge moves ERC-20 tokens both ways: contract, Peggo orchestrator and chain module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core",
+  "path": "developers-native/core",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Core",
+  "description": "Index of the Cosmos SDK modules Injective uses.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/auth",
+  "path": "developers-native/core/auth",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Auth",
+  "description": "Transaction and account types, ante handlers, vesting accounts and gas.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/authz",
+  "path": "developers-native/core/authz",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Authz",
+  "description": "Let one account grant another the right to execute specific messages for it.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/bank",
+  "path": "developers-native/core/bank",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Bank",
+  "description": "Token balances, transfers, supply tracking, denom metadata and send restrictions.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/circuit",
+  "path": "developers-native/core/circuit",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "x/circuit",
+  "description": "Circuit breaker that disables chosen messages instead of halting the chain.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/consensus",
+  "path": "developers-native/core/consensus",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Consensus",
+  "description": "Changes CometBFT's ABCI consensus parameters. One-line page.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/crisis",
+  "path": "developers-native/core/crisis",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Crisis",
+  "description": "Halts the chain when a registered invariant is broken.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/distribution",
+  "path": "developers-native/core/distribution",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Distribution",
+  "description": "Distributes fees and staking rewards to validators and delegators (F1 distribution).",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/evidence",
+  "path": "developers-native/core/evidence",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Evidence",
+  "description": "Submits and handles evidence of misbehavior such as double signing.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/feegrant",
+  "path": "developers-native/core/feegrant",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Feegrant",
+  "description": "Lets one account pay transaction fees for another, with basic, periodic and per-message allowances.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/genutil",
+  "path": "developers-native/core/genutil",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Genutil",
+  "description": "Genesis utilities: genesis transactions, collection, migration and validation.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/gov",
+  "path": "developers-native/core/gov",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Gov",
+  "description": "Proposals, deposits, voting, quorum, thresholds and expedited proposals.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/group",
+  "path": "developers-native/core/group",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Group",
+  "description": "Onchain multisig groups with decision policies and group proposals.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/mint",
+  "path": "developers-native/core/mint",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Mint",
+  "description": "How INJ inflation and block provisions are calculated.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/nft",
+  "path": "developers-native/core/nft",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Nft",
+  "description": "NFT classes, minting and transfers, following ADR-43.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/params",
+  "path": "developers-native/core/params",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Params",
+  "description": "The shared parameter store. Deprecated in favor of per-module parameters.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/slashing",
+  "path": "developers-native/core/slashing",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Slashing",
+  "description": "Penalties for downtime and double signing, plus jailing and tombstoning.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/staking",
+  "path": "developers-native/core/staking",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Staking",
+  "description": "Proof-of-stake validators, delegation, unbonding and redelegation.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/core/upgrade",
+  "path": "developers-native/core/upgrade",
+  "section": "Chain modules: Cosmos SDK core",
+  "title": "Upgrade",
+  "description": "Coordinates chain software upgrades at a set height.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/developer-setup/local-network",
+  "path": "developers-native/developer-setup/local-network",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Run a Local Node",
+  "description": "Configure genesis and start a single-validator Injective chain for native development.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples",
+  "path": "developers-native/examples",
+  "section": "Native: transaction examples",
+  "title": "Core Modules",
+  "description": "Index of TypeScript examples that build and broadcast each module's messages.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/auction",
+  "path": "developers-native/examples/auction",
+  "section": "Native: transaction examples",
+  "title": "Auction",
+  "description": "Bid in the burn auction with `MsgBid`, or add to the next basket with `MsgExternalTransfer`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/authz",
+  "path": "developers-native/examples/authz",
+  "section": "Native: transaction examples",
+  "title": "AuthZ",
+  "description": "Grant, use and revoke authorizations with `MsgGrant`, `MsgExec` and `MsgRevoke`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/bank",
+  "path": "developers-native/examples/bank",
+  "section": "Native: transaction examples",
+  "title": "Bank",
+  "description": "Send tokens with `MsgSend` and `MsgMultiSend`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/distribution",
+  "path": "developers-native/examples/distribution",
+  "section": "Native: transaction examples",
+  "title": "Distribution",
+  "description": "Withdraw delegator rewards and validator commission.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/exchange",
+  "path": "developers-native/examples/exchange",
+  "section": "Native: transaction examples",
+  "title": "Exchange",
+  "description": "Deposit, withdraw, and create, update or cancel spot and derivative orders, including batches.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/feegrant",
+  "path": "developers-native/examples/feegrant",
+  "section": "Native: transaction examples",
+  "title": "Fee Grant",
+  "description": "Grant and revoke fee allowances.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/governance",
+  "path": "developers-native/examples/governance",
+  "section": "Native: transaction examples",
+  "title": "Governance",
+  "description": "Deposit, vote, and submit text, market-launch and market-parameter proposals.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/ibc",
+  "path": "developers-native/examples/ibc",
+  "section": "Native: transaction examples",
+  "title": "IBC",
+  "description": "Transfer tokens to another Cosmos chain with `MsgTransfer`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/insurance",
+  "path": "developers-native/examples/insurance",
+  "section": "Native: transaction examples",
+  "title": "Insurance",
+  "description": "Create, underwrite and redeem from derivative-market insurance funds.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/peggy",
+  "path": "developers-native/examples/peggy",
+  "section": "Native: transaction examples",
+  "title": "Peggy",
+  "description": "Withdraw tokens to Ethereum with `MsgSendToEth`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/permissions",
+  "path": "developers-native/examples/permissions",
+  "section": "Native: transaction examples",
+  "title": "Permissions",
+  "description": "Create and manage permissions namespaces and roles, and claim vouchers.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/staking",
+  "path": "developers-native/examples/staking",
+  "section": "Native: transaction examples",
+  "title": "Staking",
+  "description": "Delegate, redelegate and cancel an unbonding delegation.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/token-factory",
+  "path": "developers-native/examples/token-factory",
+  "section": "Native: transaction examples",
+  "title": "Token Factory",
+  "description": "Create, mint and burn a denom, set its metadata and change its admin, with a full example.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/examples/wasm",
+  "path": "developers-native/examples/wasm",
+  "section": "Native: transaction examples",
+  "title": "Wasm",
+  "description": "Execute CosmWasm contracts with `MsgExecuteContract` and the EIP-712-friendly `MsgExecuteContractCompat`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native",
+  "path": "developers-native",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Overview",
+  "description": "Entry point for building with native modules and Cosmos SDK tooling.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective",
+  "path": "developers-native/injective",
+  "section": "Chain modules: Injective",
+  "title": "Injective",
+  "description": "Index of Injective's own chain modules.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/auction/01_state",
+  "path": "developers-native/injective/auction/01_state",
+  "section": "Chain modules: Injective",
+  "title": "Auction: State",
+  "description": "Stored parameters, last bid, auction round, ending timestamp and last result.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/auction/02_messages",
+  "path": "developers-native/injective/auction/02_messages",
+  "section": "Chain modules: Injective",
+  "title": "Auction: Messages",
+  "description": "`MsgBid` and the checks applied to a bid.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/auction/03_end_block",
+  "path": "developers-native/injective/auction/03_end_block",
+  "section": "Chain modules: Injective",
+  "title": "Auction: End-Block",
+  "description": "How a round settles: winner paid out, INJ burned, next round started.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/auction/04_events",
+  "path": "developers-native/injective/auction/04_events",
+  "section": "Chain modules: Injective",
+  "title": "Auction: Events",
+  "description": "`EventBid` and `EventAuctionResult`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/auction/05_params",
+  "path": "developers-native/injective/auction/05_params",
+  "section": "Chain modules: Injective",
+  "title": "Auction: Parameters",
+  "description": "Auction period and minimum next-bid increment.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/auction/99_errors",
+  "path": "developers-native/injective/auction/99_errors",
+  "section": "Chain modules: Injective",
+  "title": "Auction: Error Codes",
+  "description": "Error codes returned by the auction module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/auction",
+  "path": "developers-native/injective/auction",
+  "section": "Chain modules: Injective",
+  "title": "Auction",
+  "description": "Auctions baskets of exchange fee revenue to the highest INJ bidder, then burns the winning bid.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/erc20/01_concepts",
+  "path": "developers-native/injective/erc20/01_concepts",
+  "section": "Chain modules: Injective",
+  "title": "ERC20: Concepts",
+  "description": "Why bank denoms are paired with ERC-20 contracts, and how creating a pair deploys one.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/erc20/02_state",
+  "path": "developers-native/injective/erc20/02_state",
+  "section": "Chain modules: Injective",
+  "title": "ERC20: State",
+  "description": "Two lookups: denom to ERC-20 address, and the reverse.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/erc20/03_messages",
+  "path": "developers-native/injective/erc20/03_messages",
+  "section": "Chain modules: Injective",
+  "title": "ERC20: Messages",
+  "description": "`MsgCreateTokenPair` and `MsgDeleteTokenPair`: who may send them, validation and state changes.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/erc20/04_events",
+  "path": "developers-native/injective/erc20/04_events",
+  "section": "Chain modules: Injective",
+  "title": "ERC20: Events",
+  "description": "`EventCreateTokenPair` and `EventDeleteTokenPair`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/erc20",
+  "path": "developers-native/injective/erc20",
+  "section": "Chain modules: Injective",
+  "title": "ERC20",
+  "description": "Pairs bank denoms with ERC-20 contracts in Injective's EVM.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/evm/01_concepts",
+  "path": "developers-native/injective/evm/01_concepts",
+  "section": "Chain modules: Injective",
+  "title": "EVM: Concepts",
+  "description": "EVM basics, the Ethermint-based design, JSON-RPC, `StateDB`, logs and block bloom.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/evm/02_state",
+  "path": "developers-native/injective/evm/02_state",
+  "section": "Chain modules: Injective",
+  "title": "EVM: State",
+  "description": "What the module stores, and how it implements go-ethereum's `StateDB`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/evm/03_state_transitions",
+  "path": "developers-native/injective/evm/03_state_transitions",
+  "section": "Chain modules: Injective",
+  "title": "EVM: State Transitions",
+  "description": "The path of an Ethereum transaction from client submission to execution.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/evm/04_transactions",
+  "path": "developers-native/injective/evm/04_transactions",
+  "section": "Chain modules: Injective",
+  "title": "EVM: Transactions",
+  "description": "`MsgEthereumTx` and the legacy, access-list and dynamic-fee transaction types.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/evm/05_abci",
+  "path": "developers-native/injective/evm/05_abci",
+  "section": "Chain modules: Injective",
+  "title": "EVM: Application Blockchain Interface (ABCI)",
+  "description": "What the module does at genesis, at block start and at block end.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/evm/06_hooks",
+  "path": "developers-native/injective/evm/06_hooks",
+  "section": "Chain modules: Injective",
+  "title": "EVM: Hooks",
+  "description": "`EvmHooks`, which let contract logs trigger native module code after a transaction.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/evm/07_events",
+  "path": "developers-native/injective/evm/07_events",
+  "section": "Chain modules: Injective",
+  "title": "EVM: Events",
+  "description": "Events emitted for Ethereum transactions and at block end.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/evm/08_params",
+  "path": "developers-native/injective/evm/08_params",
+  "section": "Chain modules: Injective",
+  "title": "EVM: Parameters",
+  "description": "EVM denom, create and call switches, extra EIPs and the chain config.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/evm/09_client",
+  "path": "developers-native/injective/evm/09_client",
+  "section": "Chain modules: Injective",
+  "title": "EVM: Client",
+  "description": "CLI, JSON-RPC and gRPC commands for the module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/evm",
+  "path": "developers-native/injective/evm",
+  "section": "Chain modules: Injective",
+  "title": "EVM",
+  "description": "Runs Ethereum transactions and contracts inside the Injective chain.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/00_derivative_market_concepts",
+  "path": "developers-native/injective/exchange/00_derivative_market_concepts",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: Derivative Market Concept",
+  "description": "Perpetual and expiry-futures concepts: margin, funding, liquidation, settlement and market lifecycle.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/01_spot_market_concepts",
+  "path": "developers-native/injective/exchange/01_spot_market_concepts",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: Spot Market Concepts",
+  "description": "Spot terms, order types and market lifecycle, including governance and fee-based listing.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/02_binary_options_markets",
+  "path": "developers-native/injective/exchange/02_binary_options_markets",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: Binary Options Markets",
+  "description": "Binary-options markets: provider oracle, creation, state changes and settlement.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/02_other_concepts",
+  "path": "developers-native/injective/exchange/02_other_concepts",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: Other Concepts",
+  "description": "Concurrent order matching, atomic market orders, trading rewards, fee discounts and stake grants.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/03_state",
+  "path": "developers-native/injective/exchange/03_state",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: State",
+  "description": "Stored markets, orderbooks, positions, funding, rewards and fee-discount data.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/04_state_transitions",
+  "path": "developers-native/injective/exchange/04_state_transitions",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: State Transitions",
+  "description": "What changes in state for each deposit, order, cancellation and launch.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/05_messages",
+  "path": "developers-native/injective/exchange/05_messages",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: Messages",
+  "description": "Reference for the module's user messages and their fields.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/06_proposals",
+  "path": "developers-native/injective/exchange/06_proposals",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: Governance Proposals",
+  "description": "Governance proposals to launch markets and change market parameters.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/07_begin_block",
+  "path": "developers-native/injective/exchange/07_begin_block",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: BeginBlocker",
+  "description": "Start-of-block work: funding, settlements, matured futures, rewards and fee-discount buckets.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/08_end_block",
+  "path": "developers-native/injective/exchange/08_end_block",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: EndBlocker",
+  "description": "How orders match each block by Frequent Batch Auction, with trade calculations.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/09_events",
+  "path": "developers-native/injective/exchange/09_events",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: Events",
+  "description": "Protobuf definitions of the module's events.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/10_params",
+  "path": "developers-native/injective/exchange/10_params",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: Parameters",
+  "description": "Default fees, margins, funding limits, listing fees and other module settings.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/11_msg_privileged_execute_contract",
+  "path": "developers-native/injective/exchange/11_msg_privileged_execute_contract",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: MsgPrivilegedExecuteContract",
+  "description": "Call a CosmWasm contract from the exchange module with privileged rights over the sender's funds.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/12_gas_heuristics",
+  "path": "developers-native/injective/exchange/12_gas_heuristics",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: Gas Heuristics",
+  "description": "Gas estimates for exchange messages on v1.21.0 when fixed gas is enabled.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange/99_errors",
+  "path": "developers-native/injective/exchange/99_errors",
+  "section": "Chain modules: Injective",
+  "title": "Exchange: Error Codes",
+  "description": "Error codes returned by the exchange module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/exchange",
+  "path": "developers-native/injective/exchange",
+  "section": "Chain modules: Injective",
+  "title": "Exchange",
+  "description": "The onchain orderbook for spot, perpetual, expiry-futures and binary-options markets.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/insurance/01_state",
+  "path": "developers-native/injective/insurance/01_state",
+  "section": "Chain modules: Injective",
+  "title": "Insurance: State",
+  "description": "Stored parameters, insurance funds and pending redemptions.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/insurance/02_state_transitions",
+  "path": "developers-native/injective/insurance/02_state_transitions",
+  "section": "Chain modules: Injective",
+  "title": "Insurance: State Transitions",
+  "description": "What changes when funds are created, underwritten, redeemed or used in liquidations.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/insurance/03_messages",
+  "path": "developers-native/injective/insurance/03_messages",
+  "section": "Chain modules: Injective",
+  "title": "Insurance: Messages",
+  "description": "`MsgCreateInsuranceFund`, `MsgUnderwrite` and `MsgRequestRedemption`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/insurance/04_end_block",
+  "path": "developers-native/injective/insurance/04_end_block",
+  "section": "Chain modules: Injective",
+  "title": "Insurance: End-Block",
+  "description": "Automatic payout of matured redemption requests.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/insurance/05_events",
+  "path": "developers-native/injective/insurance/05_events",
+  "section": "Chain modules: Injective",
+  "title": "Insurance: Events",
+  "description": "Events for fund creation, underwriting and redemption.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/insurance/06_params",
+  "path": "developers-native/injective/insurance/06_params",
+  "section": "Chain modules: Injective",
+  "title": "Insurance: Parameters",
+  "description": "The default redemption notice period (14 days in the example).",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/insurance/07_future_improvements",
+  "path": "developers-native/injective/insurance/07_future_improvements",
+  "section": "Chain modules: Injective",
+  "title": "Insurance: Future Improvements",
+  "description": "A known precision-loss edge case in share tokens.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/insurance/99_errors",
+  "path": "developers-native/injective/insurance/99_errors",
+  "section": "Chain modules: Injective",
+  "title": "Insurance: Error Codes",
+  "description": "Error codes returned by the insurance module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/insurance",
+  "path": "developers-native/injective/insurance",
+  "section": "Chain modules: Injective",
+  "title": "Insurance",
+  "description": "Insurance funds that cover losses in derivative markets.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/lanes",
+  "path": "developers-native/injective/lanes",
+  "section": "Chain modules: Injective",
+  "title": "Lanes: Block SDK integration",
+  "description": "The mempool's four priority lanes, highest first: oracle, governance, exchange and default.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/ocr/01_concepts",
+  "path": "developers-native/injective/ocr/01_concepts",
+  "section": "Chain modules: Injective",
+  "title": "OCR: Concepts",
+  "description": "OCR terms and how offchain reporting connects to the chain.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/ocr/02_state",
+  "path": "developers-native/injective/ocr/02_state",
+  "section": "Chain modules: Injective",
+  "title": "OCR: State",
+  "description": "Stored feed configs, transmissions, reports and payees.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/ocr/03_messages",
+  "path": "developers-native/injective/ocr/03_messages",
+  "section": "Chain modules: Injective",
+  "title": "OCR: Messages",
+  "description": "Messages to create, update, fund and transmit to feeds, and to manage payees.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/ocr/04_proposals",
+  "path": "developers-native/injective/ocr/04_proposals",
+  "section": "Chain modules: Injective",
+  "title": "OCR: Governance Proposals",
+  "description": "Proposals that set one or several feed configs.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/ocr/05_begin_block",
+  "path": "developers-native/injective/ocr/05_begin_block",
+  "section": "Chain modules: Injective",
+  "title": "OCR: Begin-Block",
+  "description": "Pays out feed rewards at each payout interval.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/ocr/06_hooks",
+  "path": "developers-native/injective/ocr/06_hooks",
+  "section": "Chain modules: Injective",
+  "title": "OCR: Hooks",
+  "description": "Hooks other modules can register, such as `AfterSetFeedConfig`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/ocr/07_events",
+  "path": "developers-native/injective/ocr/07_events",
+  "section": "Chain modules: Injective",
+  "title": "OCR: Events",
+  "description": "Events for feed messages, proposals and payouts.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/ocr/08_params",
+  "path": "developers-native/injective/ocr/08_params",
+  "section": "Chain modules: Injective",
+  "title": "OCR: Params",
+  "description": "LINK denom, payout interval and module admin.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/ocr/99_errors",
+  "path": "developers-native/injective/ocr/99_errors",
+  "section": "Chain modules: Injective",
+  "title": "OCR: Error Codes",
+  "description": "Error codes returned by the OCR module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/ocr",
+  "path": "developers-native/injective/ocr",
+  "section": "Chain modules: Injective",
+  "title": "OCR",
+  "description": "Stores Chainlink Off-Chain Reporting data onchain. No matching module directory exists in the v1.20.x source.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/oracle/01_state",
+  "path": "developers-native/injective/oracle/01_state",
+  "section": "Chain modules: Injective",
+  "title": "Oracle: State",
+  "description": "Stored price data for Band, Band IBC, Coinbase, Pricefeed, Provider, Pyth and Stork.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/oracle/02_keeper",
+  "path": "developers-native/injective/oracle/02_keeper",
+  "section": "Chain modules: Injective",
+  "title": "Oracle: Keepers",
+  "description": "Keeper interfaces other modules use to read and set prices.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/oracle/03_messages",
+  "path": "developers-native/injective/oracle/03_messages",
+  "section": "Chain modules: Injective",
+  "title": "Oracle: Messages",
+  "description": "Messages that relay prices from each supported provider.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/oracle/04_proposals",
+  "path": "developers-native/injective/oracle/04_proposals",
+  "section": "Chain modules: Injective",
+  "title": "Oracle: Governance Proposals",
+  "description": "Proposals that grant or revoke relayer rights and manage Band requests.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/oracle/05_events",
+  "path": "developers-native/injective/oracle/05_events",
+  "section": "Chain modules: Injective",
+  "title": "Oracle: Events",
+  "description": "Events emitted for each price provider.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/oracle/06_future_improvements",
+  "path": "developers-native/injective/oracle/06_future_improvements",
+  "section": "Chain modules: Injective",
+  "title": "Oracle: Future Improvements",
+  "description": "Short list of providers considered for future support.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/oracle/99_errors",
+  "path": "developers-native/injective/oracle/99_errors",
+  "section": "Chain modules: Injective",
+  "title": "Oracle: Error Codes",
+  "description": "Error codes returned by the oracle module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/oracle",
+  "path": "developers-native/injective/oracle",
+  "section": "Chain modules: Injective",
+  "title": "Oracle",
+  "description": "Brings external prices onchain, mainly for the exchange module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy/01_definitions",
+  "path": "developers-native/injective/peggy/01_definitions",
+  "section": "Chain modules: Injective",
+  "title": "Peggy: Definitions",
+  "description": "Key bridge terms: operators, orchestrators, validator sets, batches and claims.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy/02_workflow",
+  "path": "developers-native/injective/peggy/02_workflow",
+  "section": "Chain modules: Injective",
+  "title": "Peggy: Workflow",
+  "description": "End-to-end bridge lifecycle and the jobs each Peggo subprocess does.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy/03_state",
+  "path": "developers-native/injective/peggy/03_state",
+  "section": "Chain modules: Injective",
+  "title": "Peggy: State",
+  "description": "Every key-value record the module stores.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy/04_messages",
+  "path": "developers-native/injective/peggy/04_messages",
+  "section": "Chain modules: Injective",
+  "title": "Peggy: Messages",
+  "description": "User, batch creator, oracle, signer and validator messages.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy/05_slashing",
+  "path": "developers-native/injective/peggy/05_slashing",
+  "section": "Chain modules: Injective",
+  "title": "Peggy: Slashing",
+  "description": "Security risks and the conditions that get validators slashed.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy/06_end_block",
+  "path": "developers-native/injective/peggy/06_end_block",
+  "section": "Chain modules: Injective",
+  "title": "Peggy: End-Block",
+  "description": "End-of-block slashing, batch timeouts, validator-set updates and pruning.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy/07_events",
+  "path": "developers-native/injective/peggy/07_events",
+  "section": "Chain modules: Injective",
+  "title": "Peggy: Events",
+  "description": "Events emitted by the module's handlers and end blocker.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy/08_params",
+  "path": "developers-native/injective/peggy/08_params",
+  "section": "Chain modules: Injective",
+  "title": "Peggy: Parameters",
+  "description": "What each bridge parameter does and how to set it.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy/09_relay_semantics",
+  "path": "developers-native/injective/peggy/09_relay_semantics",
+  "section": "Chain modules: Injective",
+  "title": "Peggy: Relay Semantics",
+  "description": "How to order validators and choose batches when writing your own relayer.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy/10_future_improvements",
+  "path": "developers-native/injective/peggy/10_future_improvements",
+  "section": "Chain modules: Injective",
+  "title": "Peggy: Future Improvements",
+  "description": "Ideas for native Ethereum signing and better validator incentives.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy/99_errors",
+  "path": "developers-native/injective/peggy/99_errors",
+  "section": "Chain modules: Injective",
+  "title": "Peggy: Error Codes",
+  "description": "Error codes returned by the Peggy module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/peggy",
+  "path": "developers-native/injective/peggy",
+  "section": "Chain modules: Injective",
+  "title": "Peggy",
+  "description": "The trustless ERC-20 bridge between Ethereum and Injective.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/permissions/01_concepts",
+  "path": "developers-native/injective/permissions/01_concepts",
+  "section": "Chain modules: Injective",
+  "title": "Permissions: Key Concepts",
+  "description": "Namespaces, roles, actions, managers, policies and contract hooks.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/permissions/02_state",
+  "path": "developers-native/injective/permissions/02_state",
+  "section": "Chain modules: Injective",
+  "title": "Permissions: State",
+  "description": "Stored namespaces, roles, managers and policy status, with action values.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/permissions/03_state_transitions",
+  "path": "developers-native/injective/permissions/03_state_transitions",
+  "section": "Chain modules: Injective",
+  "title": "Permissions: State Transitions",
+  "description": "What changes when namespaces or roles are updated and vouchers claimed.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/permissions/04_launch_permissioned_asset",
+  "path": "developers-native/injective/permissions/04_launch_permissioned_asset",
+  "section": "Chain modules: Injective",
+  "title": "Permissions: How to Launch Permissioned Assets",
+  "description": "CLI and SDK walkthrough for launching a permissioned token.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/permissions/99_errors",
+  "path": "developers-native/injective/permissions/99_errors",
+  "section": "Chain modules: Injective",
+  "title": "Permissions: Error Codes",
+  "description": "Error codes returned by the permissions module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/permissions",
+  "path": "developers-native/injective/permissions",
+  "section": "Chain modules: Injective",
+  "title": "Permissions",
+  "description": "Native role-based access control for permissioned assets on Injective. Issue regulated stablecoins, tokenized securities, or consortium digital money with compliance controls built into the chain.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/tokenfactory/01_concepts",
+  "path": "developers-native/injective/tokenfactory/01_concepts",
+  "section": "Chain modules: Injective",
+  "title": "TokenFactory: Concepts",
+  "description": "How `factory/{creator}/{subdenom}` names work and what a denom admin can do.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/tokenfactory/02_state",
+  "path": "developers-native/injective/tokenfactory/02_state",
+  "section": "Chain modules: Injective",
+  "title": "TokenFactory: State",
+  "description": "Stored denom admins, creators and parameters.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/tokenfactory/03_messages",
+  "path": "developers-native/injective/tokenfactory/03_messages",
+  "section": "Chain modules: Injective",
+  "title": "TokenFactory: Messages",
+  "description": "Create, mint, burn, change admin and set metadata, including the one-time admin-burn choice.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/tokenfactory/04_events",
+  "path": "developers-native/injective/tokenfactory/04_events",
+  "section": "Chain modules: Injective",
+  "title": "TokenFactory: Events",
+  "description": "Events for denom creation, minting, burning, and admin and metadata changes.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/tokenfactory/05_params",
+  "path": "developers-native/injective/tokenfactory/05_params",
+  "section": "Chain modules: Injective",
+  "title": "TokenFactory: Parameters",
+  "description": "The denom creation fee.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/tokenfactory/99_errors",
+  "path": "developers-native/injective/tokenfactory/99_errors",
+  "section": "Chain modules: Injective",
+  "title": "TokenFactory: Error Codes",
+  "description": "Error codes returned by the tokenfactory module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/tokenfactory",
+  "path": "developers-native/injective/tokenfactory",
+  "section": "Chain modules: Injective",
+  "title": "TokenFactory",
+  "description": "Lets any account create native tokens without a contract.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/txfees",
+  "path": "developers-native/injective/txfees",
+  "section": "Chain modules: Injective",
+  "title": "Txfees",
+  "description": "EIP-1559-style fee market: base-fee adjustment, gas limits and module parameters.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/wasmx/01_concepts",
+  "path": "developers-native/injective/wasmx/01_concepts",
+  "section": "Chain modules: Injective",
+  "title": "Wasmx: Concepts",
+  "description": "Contract registration, begin-block execution, deactivation, fee grants and batching.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/wasmx/02_data",
+  "path": "developers-native/injective/wasmx/02_data",
+  "section": "Chain modules: Injective",
+  "title": "Wasmx: Data",
+  "description": "What is stored for each registered contract.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/wasmx/03_proposals",
+  "path": "developers-native/injective/wasmx/03_proposals",
+  "section": "Chain modules: Injective",
+  "title": "Wasmx: Governance Proposals",
+  "description": "Proposals to register or deregister contracts and store code in batches.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/wasmx/04_messages",
+  "path": "developers-native/injective/wasmx/04_messages",
+  "section": "Chain modules: Injective",
+  "title": "Wasmx: Messages",
+  "description": "Messages to update, activate, deactivate, execute and migrate contracts.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/wasmx/05_params",
+  "path": "developers-native/injective/wasmx/05_params",
+  "section": "Chain modules: Injective",
+  "title": "Wasmx: Parameters",
+  "description": "Execution switch, block and contract gas limits, and minimum gas price.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/wasmx/99_errors",
+  "path": "developers-native/injective/wasmx/99_errors",
+  "section": "Chain modules: Injective",
+  "title": "Wasmx: Error Codes",
+  "description": "Error codes returned by the wasmx module.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/injective/wasmx",
+  "path": "developers-native/injective/wasmx",
+  "section": "Chain modules: Injective",
+  "title": "Wasmx",
+  "description": "Runs registered CosmWasm contracts automatically at the start of each block.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain",
+  "path": "developers-native/query-chain",
+  "section": "Native: chain queries",
+  "title": "Querying the Chain",
+  "description": "Index of examples that query chain modules through the TypeScript SDK.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/auction",
+  "path": "developers-native/query-chain/auction",
+  "section": "Native: chain queries",
+  "title": "Auction",
+  "description": "Query auction parameters, module state and the current basket.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/auth",
+  "path": "developers-native/query-chain/auth",
+  "section": "Native: chain queries",
+  "title": "Auth",
+  "description": "Query auth parameters and account details.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/bank",
+  "path": "developers-native/query-chain/bank",
+  "section": "Native: chain queries",
+  "title": "Bank",
+  "description": "Query balances, supply and bank parameters over gRPC or REST.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/distribution",
+  "path": "developers-native/query-chain/distribution",
+  "section": "Native: chain queries",
+  "title": "Distribution",
+  "description": "Query distribution parameters and a delegator's rewards.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/exchange",
+  "path": "developers-native/query-chain/exchange",
+  "section": "Native: chain queries",
+  "title": "Exchange",
+  "description": "Query exchange parameters, fee discounts, trading rewards and positions directly from the chain.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/governance",
+  "path": "developers-native/query-chain/governance",
+  "section": "Native: chain queries",
+  "title": "Governance",
+  "description": "Query governance parameters, proposals, deposits, votes and tallies.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/ibc",
+  "path": "developers-native/query-chain/ibc",
+  "section": "Native: chain queries",
+  "title": "IBC",
+  "description": "Resolve IBC denom traces.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/insurance-funds",
+  "path": "developers-native/query-chain/insurance-funds",
+  "section": "Native: chain queries",
+  "title": "Insurance Funds",
+  "description": "Query insurance funds, redemption estimates and the notice period.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/mint",
+  "path": "developers-native/query-chain/mint",
+  "section": "Native: chain queries",
+  "title": "Mint",
+  "description": "Query mint parameters, inflation and annual provisions.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/oracle",
+  "path": "developers-native/query-chain/oracle",
+  "section": "Native: chain queries",
+  "title": "Oracle",
+  "description": "Query oracle module parameters.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/peggy",
+  "path": "developers-native/query-chain/peggy",
+  "section": "Native: chain queries",
+  "title": "Peggy",
+  "description": "Query Peggy module parameters.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/permissions",
+  "path": "developers-native/query-chain/permissions",
+  "section": "Native: chain queries",
+  "title": "Permissions",
+  "description": "Query namespaces, roles, actors and vouchers.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/staking",
+  "path": "developers-native/query-chain/staking",
+  "section": "Native: chain queries",
+  "title": "Staking",
+  "description": "Query validators, delegations, unbonding and redelegations.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/tendermint",
+  "path": "developers-native/query-chain/tendermint",
+  "section": "Native: chain queries",
+  "title": "Tendermint",
+  "description": "Query the latest block and node info over REST.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/token-factory",
+  "path": "developers-native/query-chain/token-factory",
+  "section": "Native: chain queries",
+  "title": "Token Factory",
+  "description": "Query the denoms an account created and a denom's admin.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/wasm",
+  "path": "developers-native/query-chain/wasm",
+  "section": "Native: chain queries",
+  "title": "Wasm",
+  "description": "Query contract info, history, code and state.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-chain/wasmx",
+  "path": "developers-native/query-chain/wasmx",
+  "section": "Native: chain queries",
+  "title": "WasmX",
+  "description": "Query WasmX parameters and state.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-ethereum",
+  "path": "developers-native/query-ethereum",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Querying GraphQL Endpoints",
+  "description": "Query GraphQL endpoints with `HttpClient` from `@injectivelabs/utils`, including authentication and errors.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer",
+  "path": "developers-native/query-indexer",
+  "section": "Native: indexer queries",
+  "title": "Querying the Indexer",
+  "description": "Index of examples that query Injective's indexer.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer-stream",
+  "path": "developers-native/query-indexer-stream",
+  "section": "Native: indexer streams",
+  "title": "Streaming the Indexer",
+  "description": "Index of examples that stream live data from the indexer.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer-stream/account",
+  "path": "developers-native/query-indexer-stream/account",
+  "section": "Native: indexer streams",
+  "title": "Account",
+  "description": "Stream subaccount balance changes with `StreamManagerV2`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer-stream/archiver",
+  "path": "developers-native/query-indexer-stream/archiver",
+  "section": "Native: indexer streams",
+  "title": "Archiver",
+  "description": "Stream spot average-entry updates with `StreamManagerV2`.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer-stream/auction",
+  "path": "developers-native/query-indexer-stream/auction",
+  "section": "Native: indexer streams",
+  "title": "Auction",
+  "description": "Stream auction bids with `StreamManagerV2`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer-stream/derivatives",
+  "path": "developers-native/query-indexer-stream/derivatives",
+  "section": "Native: indexer streams",
+  "title": "Derivatives",
+  "description": "Stream derivative orderbooks, orders, trades, positions and markets with `StreamManagerV2`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer-stream/explorer",
+  "path": "developers-native/query-indexer-stream/explorer",
+  "section": "Native: indexer streams",
+  "title": "Explorer",
+  "description": "Stream blocks and transactions with `StreamManagerV2`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer-stream/mito",
+  "path": "developers-native/query-indexer-stream/mito",
+  "section": "Native: indexer streams",
+  "title": "Mito",
+  "description": "Stream Mito vault, holder and staking updates with `StreamManagerV2`.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer-stream/oracle",
+  "path": "developers-native/query-indexer-stream/oracle",
+  "section": "Native: indexer streams",
+  "title": "Oracle",
+  "description": "Stream oracle prices, overall or by market, with `StreamManagerV2`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer-stream/portfolio",
+  "path": "developers-native/query-indexer-stream/portfolio",
+  "section": "Native: indexer streams",
+  "title": "Portfolio",
+  "description": "Stream an account's portfolio with `StreamManagerV2`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer-stream/spot",
+  "path": "developers-native/query-indexer-stream/spot",
+  "section": "Native: indexer streams",
+  "title": "Spot",
+  "description": "Stream spot orderbooks, orders, order history and trades with `StreamManagerV2`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer-stream/trading",
+  "path": "developers-native/query-indexer-stream/trading",
+  "section": "Native: indexer streams",
+  "title": "Trading",
+  "description": "Stream grid-strategy updates. This stream returns raw protobuf data.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/account",
+  "path": "developers-native/query-indexer/account",
+  "section": "Native: indexer queries",
+  "title": "Account",
+  "description": "Query subaccounts, balances, balance history, rewards and order summaries. Its portfolio query is deprecated.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/auction",
+  "path": "developers-native/query-indexer/auction",
+  "section": "Native: indexer queries",
+  "title": "Auction",
+  "description": "Query current and past auctions.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/derivatives",
+  "path": "developers-native/query-indexer/derivatives",
+  "section": "Native: indexer queries",
+  "title": "Derivatives",
+  "description": "Query derivative and binary-options markets, orderbooks, orders, positions, trades and funding.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/explorer",
+  "path": "developers-native/query-indexer/explorer",
+  "section": "Native: indexer queries",
+  "title": "Explorer",
+  "description": "Query transactions, blocks, validators, Peggy and IBC transfers, and wasm contracts.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/insurance-funds",
+  "path": "developers-native/query-indexer/insurance-funds",
+  "section": "Native: indexer queries",
+  "title": "Insurance Funds",
+  "description": "Query insurance funds and an address's redemptions.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/leaderboard",
+  "path": "developers-native/query-indexer/leaderboard",
+  "section": "Native: indexer queries",
+  "title": "Leaderboard",
+  "description": "Query the trading leaderboard over REST.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/markets",
+  "path": "developers-native/query-indexer/markets",
+  "section": "Native: indexer queries",
+  "title": "Markets",
+  "description": "Query historical market data over REST.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/mito",
+  "path": "developers-native/query-indexer/mito",
+  "section": "Native: indexer queries",
+  "title": "Mito",
+  "description": "Query Mito vaults, prices, TVL and staking. The page marks its gRPC section outdated.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/oracle",
+  "path": "developers-native/query-indexer/oracle",
+  "section": "Native: indexer queries",
+  "title": "Oracle",
+  "description": "List oracles and fetch the oracle price for a market.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/portfolio",
+  "path": "developers-native/query-indexer/portfolio",
+  "section": "Native: indexer queries",
+  "title": "Portfolio",
+  "description": "Query an address's bank and subaccount balances together.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/spot",
+  "path": "developers-native/query-indexer/spot",
+  "section": "Native: indexer queries",
+  "title": "Spot",
+  "description": "Query spot markets, orders, order history, trades, orderbooks and market summaries.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/query-indexer/transaction",
+  "path": "developers-native/query-indexer/transaction",
+  "section": "Native: indexer queries",
+  "title": "Web3 Gateway Transactions",
+  "description": "Query the Web3Gateway to prepare and broadcast fee-delegated transactions.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/transactions",
+  "path": "developers-native/transactions",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Transactions",
+  "description": "How transactions work in the TypeScript SDK: messages, context, flow and available methods.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/transactions/cosmos",
+  "path": "developers-native/transactions/cosmos",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Cosmos Transactions",
+  "description": "Prepare, sign and broadcast with a Cosmos wallet such as Keplr.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/transactions/cosmos-ledger-keplr",
+  "path": "developers-native/transactions/cosmos-ledger-keplr",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Ledger through Keplr Wallet Transaction",
+  "description": "Sign with a Ledger device connected through Keplr, using EIP-712 data.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/transactions/ethereum",
+  "path": "developers-native/transactions/ethereum",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Ethereum Transaction",
+  "description": "Prepare, sign and broadcast with an Ethereum wallet such as MetaMask, using EIP-712.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/transactions/ethereum-ledger",
+  "path": "developers-native/transactions/ethereum-ledger",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Ethereum Ledger Transaction",
+  "description": "Sign EIP-712 transactions directly on a Ledger with Injective's own flow.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/transactions/msgbroadcaster",
+  "path": "developers-native/transactions/msgbroadcaster",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "MsgBroadcaster Transaction",
+  "description": "Use `MsgBroadcaster` to prepare, sign and broadcast in one call, from a wallet or private key.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/transactions/private-key",
+  "path": "developers-native/transactions/private-key",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Private Key Transaction",
+  "description": "Sign and broadcast with a private key in Node.js, including `MsgBroadcasterWithPk`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/transactions/web3-gateway",
+  "path": "developers-native/transactions/web3-gateway",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Web3 Gateway Transaction",
+  "description": "Use the Web3Gateway service to pay users' gas (fee delegation) and broadcast for them.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/wallets",
+  "path": "developers-native/wallets",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Wallets",
+  "description": "How Injective accounts use Ethereum-style keys, with links to wallet guides.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/wallets/accounts",
+  "path": "developers-native/wallets/accounts",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Accounts",
+  "description": "Derive addresses from keys or mnemonics and convert between Injective, Ethereum and Cosmos formats.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/wallets/connections",
+  "path": "developers-native/wallets/connections",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Wallet Connections",
+  "description": "Connect MetaMask, Keplr and other wallets with or without `WalletStrategy`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/wallets/offchain-data",
+  "path": "developers-native/wallets/offchain-data",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Offchain (Arbitrary) Data",
+  "description": "Sign and verify arbitrary data following ADR-036.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers-native/wallets/strategy",
+  "path": "developers-native/wallets/strategy",
+  "section": "Native: overview, wallets, bridges, transactions",
+  "title": "Wallet Strategy",
+  "description": "Use `@injectivelabs/wallet-strategy` to support many wallets through one interface.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers/assets/denom",
+  "path": "developers/assets/denom",
+  "section": "General developer guides",
+  "title": "Denom",
+  "description": "The denom types on Injective and their formats: native, TokenFactory, Peggy, IBC, EVM and insurance-fund shares.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-26"
+ },
+ {
+  "url": "https://docs.injective.network/developers/assets",
+  "path": "developers/assets",
+  "section": "General developer guides",
+  "title": "Assets",
+  "description": "Token denoms, metadata, and asset registry on Injective",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-09-03"
+ },
+ {
+  "url": "https://docs.injective.network/developers/assets/injective-list",
+  "path": "developers/assets/injective-list",
+  "section": "General developer guides",
+  "title": "Injective List",
+  "description": "Use the `injective-lists` repository as the master list of token metadata.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers/assets/token-create",
+  "path": "developers/assets/token-create",
+  "section": "General developer guides",
+  "title": "Creating Tokens",
+  "description": "Short intro to creating tokens with TokenFactory, with links to the full guides.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-26"
+ },
+ {
+  "url": "https://docs.injective.network/developers/assets/token-metadata",
+  "path": "developers/assets/token-metadata",
+  "section": "General developer guides",
+  "title": "Token Metadata",
+  "description": "How to set token metadata on Injective - on-chain (bank module) and off-chain (injective-lists) - for each denom type.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers/concepts/cosmjs-support",
+  "path": "developers/concepts/cosmjs-support",
+  "section": "General developer guides",
+  "title": "CosmJs Support",
+  "description": "Use Injective's CosmJS-style clients with Keplr or Node.js, since `@cosmjs` lacks native support.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers/concepts/indexer-api",
+  "path": "developers/concepts/indexer-api",
+  "section": "General developer guides",
+  "title": "Indexer API",
+  "description": "How the Injective Indexer works and how to run the Docker Compose stack.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers/concepts/trading-account",
+  "path": "developers/concepts/trading-account",
+  "section": "General developer guides",
+  "title": "Trading Account",
+  "description": "What subaccounts are, how they separate trading funds, and how their IDs are formed.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers/convert-addresses",
+  "path": "developers/convert-addresses",
+  "section": "General developer guides",
+  "title": "Convert addresses",
+  "description": "TypeScript helpers to convert between hex, `inj` and other Cosmos addresses.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers/dapps/configure-nuxt",
+  "path": "developers/dapps/configure-nuxt",
+  "section": "General developer guides",
+  "title": "Configuring Nuxt",
+  "description": "Set up Nuxt 3 and Vite with Injective packages and polyfills.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers/dapps/configure-react",
+  "path": "developers/dapps/configure-react",
+  "section": "General developer guides",
+  "title": "Configuring React",
+  "description": "Set up React and Vite with Injective packages and polyfills.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers/dapps/example-dex",
+  "path": "developers/dapps/example-dex",
+  "section": "General developer guides",
+  "title": "DEX",
+  "description": "Walkthrough of a DEX front end: wallet, market queries and orders.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers/dapps/example-smart-contract",
+  "path": "developers/dapps/example-smart-contract",
+  "section": "General developer guides",
+  "title": "Smart Contract",
+  "description": "Walkthrough of a counter dApp on CosmWasm: wallet, queries and transactions.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers/dapps/example-webpack",
+  "path": "developers/dapps/example-webpack",
+  "section": "General developer guides",
+  "title": "Simple HTML example with Webpack",
+  "description": "Run a plain HTML and Webpack example that signs a Cosmos transaction.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/developers/dapps",
+  "path": "developers/dapps",
+  "section": "General developer guides",
+  "title": "Building dApps",
+  "description": "Start here for dApp front ends: the app generator, framework setup and example apps.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/developers/dapps/run-examples",
+  "path": "developers/dapps/run-examples",
+  "section": "General developer guides",
+  "title": "Running examples",
+  "description": "Run the docs' TypeScript snippets in a minimal local project.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-01-22"
+ },
+ {
+  "url": "https://docs.injective.network/developers/injectived/advanced",
+  "path": "developers/injectived/advanced",
+  "section": "General developer guides",
+  "title": "injectived: Commands",
+  "description": "Reference for `injectived` commands, such as `keys`, `query`, `tx`, `start` and `rollback`.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers/injectived",
+  "path": "developers/injectived",
+  "section": "General developer guides",
+  "title": "injectived: Overview",
+  "description": "What the `injectived` CLI and node daemon is, with links to install and use it.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers/injectived/install",
+  "path": "developers/injectived/install",
+  "section": "General developer guides",
+  "title": "injectived: Install",
+  "description": "Install from release binaries on Linux x86_64, or use the Docker image elsewhere.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers/injectived/use",
+  "path": "developers/injectived/use",
+  "section": "General developer guides",
+  "title": "injectived: Usage",
+  "description": "Configure the CLI, pick an endpoint, and generate, sign, broadcast and query transactions.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers/setup",
+  "path": "developers/setup",
+  "section": "General developer guides",
+  "title": "Developer Setup",
+  "description": "Choose an EVM or native Injective development environment.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/developers/testnet-proposals",
+  "path": "developers/testnet-proposals",
+  "section": "General developer guides",
+  "title": "Testnet Proposals",
+  "description": "How to submit and coordinate governance proposals on Injective testnet.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-09-09"
+ },
+ {
+  "url": "https://docs.injective.network/glossary",
+  "path": "glossary",
+  "section": "Start here",
+  "title": "Glossary",
+  "description": "Pocket-sized cheat sheet for Injective. Use this glossary to learn about terms specific to Injective.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-03-31"
+ },
+ {
+  "url": "https://docs.injective.network",
+  "path": "",
+  "section": "Start here",
+  "title": "Quickstart",
+  "description": "Get started building on or operating Injective",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/infra/archival-setup",
+  "path": "infra/archival-setup",
+  "section": "Infrastructure",
+  "title": "Archival Node Setup and Recovery",
+  "description": "Run segmented archival nodes behind a gateway, and recover them after upgrades or halts.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/infra/coordinated-upgrades",
+  "path": "infra/coordinated-upgrades",
+  "section": "Infrastructure",
+  "title": "Validator Troubleshooting",
+  "description": "Validator troubleshooting: safety rules, common failures, upgrade checklist and monitoring.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/cosmovisor",
+  "path": "infra/cosmovisor",
+  "section": "Infrastructure",
+  "title": "Cosmovisor Setup",
+  "description": "Install Cosmovisor, lay out its folders and run it under systemd to automate upgrades.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/faq",
+  "path": "infra/faq",
+  "section": "Infrastructure",
+  "title": "FAQ",
+  "description": "Placeholder: the page contains only \"(WIP)\".",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/hardware",
+  "path": "infra/hardware",
+  "section": "Infrastructure",
+  "title": "Hardware Requirements",
+  "description": "Minimum and recommended hardware specifications for running Injective nodes",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra",
+  "path": "infra",
+  "section": "Infrastructure",
+  "title": "Overview",
+  "description": "Run, upgrade, and maintain Injective validator nodes, sentry nodes, and supporting infrastructure.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/interact-node-python",
+  "path": "infra/interact-node-python",
+  "section": "Infrastructure",
+  "title": "Interact with a node using Python",
+  "description": "Placeholder: the page contains only \"(WIP)\".",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/interact-node-typescript",
+  "path": "infra/interact-node-typescript",
+  "section": "Infrastructure",
+  "title": "Interact with a node using TypeScript",
+  "description": "Placeholder: the page contains only \"(WIP)\".",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/interact-node/command-line",
+  "path": "infra/interact-node/command-line",
+  "section": "Infrastructure",
+  "title": "Interact with a node using the CLI",
+  "description": "Short pointer to using the `injectived` CLI against a node.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/interact-node/go",
+  "path": "infra/interact-node/go",
+  "section": "Infrastructure",
+  "title": "Interact with a node programmatically with Go",
+  "description": "Query a node from Go, including state at a past height.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/interact-node/grpc",
+  "path": "infra/interact-node/grpc",
+  "section": "Infrastructure",
+  "title": "Interact with a node using gRPC",
+  "description": "Query a node with `grpcurl`, including state at a past height.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/interact-node",
+  "path": "infra/interact-node",
+  "section": "Infrastructure",
+  "title": "Interact with nodes",
+  "description": "Index of ways to talk to a node: CLI, gRPC, Go and REST.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/interact-node/rest",
+  "path": "infra/interact-node/rest",
+  "section": "Infrastructure",
+  "title": "Interact with a node using REST Endpoints",
+  "description": "Query a node over REST, including past heights and CORS settings.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/join-a-network",
+  "path": "infra/join-a-network",
+  "section": "Infrastructure",
+  "title": "Run a Testnet Node",
+  "description": "Set up and sync an Injective node on the public testnet.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/network-architecture",
+  "path": "infra/network-architecture",
+  "section": "Infrastructure",
+  "title": "Network Architecture",
+  "description": "How Injective validators, sentries, relayers, light clients, and API services work together.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/infra/networks",
+  "path": "infra/networks",
+  "section": "Infrastructure",
+  "title": "Networks",
+  "description": "Placeholder: the page contains only \"(WIP)\".",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/premium-endpoints",
+  "path": "infra/premium-endpoints",
+  "section": "Infrastructure",
+  "title": "Premium Endpoints",
+  "description": "Third-party providers of dedicated nodes and indexers, with a feature table.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/infra/public-endpoints",
+  "path": "infra/public-endpoints",
+  "section": "Infrastructure",
+  "title": "Mainnet Public Endpoints",
+  "description": "Mainnet RPC, REST, gRPC, EVM and indexer addresses. Not recommended for heavy production use.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/run-node",
+  "path": "infra/run-node",
+  "section": "Infrastructure",
+  "title": "Run a Mainnet Node",
+  "description": "Install, configure, and sync a full node or validator on Injective Mainnet.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/set-up-keyring",
+  "path": "infra/set-up-keyring",
+  "section": "Infrastructure",
+  "title": "Setting up the keyring",
+  "description": "Choose and configure a keyring backend, then add keys.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/software-compatibility",
+  "path": "infra/software-compatibility",
+  "section": "Infrastructure",
+  "title": "Software Compatibility",
+  "description": "Indexer, EVM Gateway, and SDK versions by Injective Mainnet upgrade.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-12-10"
+ },
+ {
+  "url": "https://docs.injective.network/infra/upgrade-node",
+  "path": "infra/upgrade-node",
+  "section": "Infrastructure",
+  "title": "Upgrade Your Node",
+  "description": "How coordinated upgrades work, the steps to follow and how to manage disk use.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-12-10"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Validating Upgrade Releases",
+  "description": "Verify release versions and binaries with Docker before upgrading.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.13.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.13.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.13.0",
+  "description": "Upgrade steps for 1 Aug 2024: proposal 420, halt height 80,319,200.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.13.2",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.13.2",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.13.2",
+  "description": "Upgrade steps for 20 Aug 2024: proposal 424, halt height 82,830,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.13.3",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.13.3",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.13.3",
+  "description": "Non-consensus-breaking release of 19 Dec 2024 on top of v1.13.2.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.14.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.14.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.14.0",
+  "description": "Upgrade steps for 17 Feb 2025: proposal 494, halt height 106,315,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.14.1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.14.1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.14.1",
+  "description": "Upgrade steps for 4 Mar 2025: proposal 500, halt height 108,175,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.15.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.15.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.15.0",
+  "description": "Upgrade steps for 22 Apr 2025: proposal 518, halt height 114,590,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.16.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.16.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.16.0",
+  "description": "Upgrade steps for 31 Jul 2025: proposal 541, halt height 127,250,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.16.1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.16.1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.16.1",
+  "description": "Upgrade steps for 4 Aug 2025: proposal 544, halt height 127,714,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.16.2",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.16.2",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.16.2",
+  "description": "Upgrade steps for 19 Aug 2025: proposal 550, halt height 129,772,500.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.16.4",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.16.4",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.16.4",
+  "description": "Upgrade steps for 25 Sep 2025: proposal 560, halt height 134,805,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.17.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.17.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.17.0",
+  "description": "Upgrade steps for 11 Nov 2025: proposal 583, halt height 141,150,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.17.1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.17.1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.17.1",
+  "description": "Upgrade steps for 3 Dec 2025: proposal 601, halt height 144,210,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-1.17.2",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-1.17.2",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.17.2",
+  "description": "Upgrade steps for 18 Dec 2025: proposal 603, halt height 146,295,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-10002-rc1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-10002-rc1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to 10002-rc1",
+  "description": "Upgrade steps for 8 Nov 2021: proposal 65, halt height 4,352,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-10002-rc2",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-10002-rc2",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to 10002-rc2",
+  "description": "Upgrade steps for 15 Nov 2021: proposal 70, halt height 4,594,100.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-10003-rc1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-10003-rc1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to 10003-rc1",
+  "description": "Upgrade steps for 30 Dec 2021: proposal 93, halt height 6,159,200.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-10004-rc1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-10004-rc1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to 10004-rc1",
+  "description": "Upgrade steps for 25 Jan 2022: proposal 106, halt height 7,067,700.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-10004-rc1-patch",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-10004-rc1-patch",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to 10004-rc1-patch",
+  "description": "Patch steps after the network halted at block 7,941,974 on 20 Feb 2022.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-10005-rc1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-10005-rc1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to 10005-rc1",
+  "description": "Upgrade steps for 11 Apr 2022: proposal 133, halt height 9,614,200.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-10006-rc1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-10006-rc1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to 10006-rc1",
+  "description": "Upgrade steps for 5 Jul 2022: proposal 159, halt height 12,569,420.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-25"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-10007-rc1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-10007-rc1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to 10007-rc1",
+  "description": "Upgrade steps for 1 Sep 2022: proposal 170, halt height 14,731,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-25"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-10008",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-10008",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to 10008 - Camelot",
+  "description": "Upgrade steps for 21 Nov 2022: proposal 182, halt height 19,761,600.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-25"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-10009",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-10009",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to 10009",
+  "description": "Upgrade steps for proposal 198, halt height 24,204,000. The page says January 2022, but its binaries were built in January 2023.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-X.Y.Z",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-X.Y.Z",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade page template (X.Y.Z)",
+  "description": "Unfilled template published by mistake: its `$VERSION` placeholders are still visible.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.10.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.10.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.10",
+  "description": "Upgrade steps for 17 Mar 2023: proposal 207, halt height 28,864,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.11.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.11.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.11",
+  "description": "Upgrade steps for 1 Jun 2023: proposal 231, halt height 34,775,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.12.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.12.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.12.0",
+  "description": "Upgrade steps for 11 Jan 2024: proposal 314, halt height 57,076,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.12.1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.12.1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.12.1",
+  "description": "Non-consensus-breaking release of 22 Jan 2024. No downtime; Peggo should be upgraded too.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.18.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.18.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.18.0",
+  "description": "Upgrade steps for 19 Feb 2026: proposal 619, halt height 154,983,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.18.2",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.18.2",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.18.2",
+  "description": "Upgrade steps for 9 Mar 2026: proposal 624, halt height 157,455,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.18.3",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.18.3",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.18.3",
+  "description": "Upgrade steps for 7 Apr 2026: proposal 628, halt height 161,472,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.19.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.19.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.19.0",
+  "description": "Upgrade steps for 28 Apr 2026: proposal 632, halt height 164,394,000.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.20.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.20.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.20.0",
+  "description": "Upgrade steps for 4 Jun 2026: proposal 650, halt height 169,334,500.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-10-11"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.20.0-flag-changes",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.20.0-flag-changes",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Injectived Startup Flag Changes for v1.20.0",
+  "description": "`injectived start` flags removed or renamed between v1.19.0 and v1.20.0. Check before upgrading.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.20.1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.20.1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.20.1",
+  "description": "Upgrade steps for 2 Jul 2026: proposal 665, halt height 172,502,000.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-06-29"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.20.3",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.20.3",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.20.3",
+  "description": "Upgrade steps for 29 Jul 2026: proposal 677, halt height 176,273,000.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-07-25"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.20.3-safeharbor.2",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.20.3-safeharbor.2",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.20.3-safeharbor.2",
+  "description": "Upgrade steps for 2 Sep 2026: proposal 690, halt height 181,295,000.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-09-02"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.20.4",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.20.4",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.20.4",
+  "description": "Upgrade steps for 24 Sep 2026: proposal 701, halt height 184,394,000.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.20.4-bl.2",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.20.4-bl.2",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Emergency upgrade to v1.20.4-bl.2",
+  "description": "Emergency patch with a consensus blocklist active from block 184,950,000, plus AppHash recovery steps.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.20.4-bl.3",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.20.4-bl.3",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Emergency upgrade to v1.20.4-bl.3",
+  "description": "Emergency binary swap with rules enforced after height 191,016,661, plus AppHash recovery steps.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.20.4-safeharbor.5",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.20.4-safeharbor.5",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.20.4-safeharbor.5",
+  "description": "Upgrade steps for 11 Nov 2026: proposal 714, halt height 191,270,000.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.21.0",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.21.0",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.21.0",
+  "description": "Upgrade steps for 24 Nov 2026: proposal 717, halt height 193,145,000.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-23"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/canonical-chain-upgrade-v1.21.1",
+  "path": "infra/validator-mainnet/canonical-chain-upgrade-v1.21.1",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Upgrade to v1.21.1",
+  "description": "Upgrade targeted for 17 Dec 2026, subject to governance approval. Halt height is on the operator portal.",
+  "description_source": "written",
+  "in_llms_txt": false,
+  "lastmod": "2026-12-10"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet",
+  "path": "infra/validator-mainnet",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Mainnet Validators",
+  "description": "Step-by-step guide to setting up and running a validator node on Injective Mainnet. Includes hardware requirements, key management, and commission configuration.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-mainnet/peggo",
+  "path": "infra/validator-mainnet/peggo",
+  "section": "Infrastructure: mainnet validators and upgrades",
+  "title": "Mainnet Peggo",
+  "description": "Configure and run the Peggo bridge orchestrator beside a mainnet validator.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-testnet",
+  "path": "infra/validator-testnet",
+  "section": "Testnet",
+  "title": "Testnet Validators",
+  "description": "Step-by-step guide to setting up and running a validator node on Injective testnet. Includes hardware requirements, key management, and commission configuration.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/infra/validator-testnet/peggo",
+  "path": "infra/validator-testnet/peggo",
+  "section": "Testnet",
+  "title": "Testnet Peggo",
+  "description": "Configure the Peggo orchestrator for testnet and Sepolia, and register its keys.",
+  "description_source": "written",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-10"
+ },
+ {
+  "url": "https://docs.injective.network/infra/websocket-server",
+  "path": "infra/websocket-server",
+  "section": "Infrastructure",
+  "title": "WebSocket server",
+  "description": "Stream real-time Injective chain events over WebSocket using the Chain Stream WebSocket server",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/references",
+  "path": "references",
+  "section": "Start here",
+  "title": "References",
+  "description": "Important references and links for the Injective Ecosystem",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/resources-index",
+  "path": "resources-index",
+  "section": "Start here",
+  "title": "Resources",
+  "description": "Tools, explorers, and infrastructure resources for the Injective network.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-21"
+ },
+ {
+  "url": "https://docs.injective.network/sdks-index",
+  "path": "sdks-index",
+  "section": "Start here",
+  "title": "SDKs",
+  "description": "Official Injective SDKs and client libraries for building on the network.",
+  "description_source": "page",
+  "in_llms_txt": true,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/testnet",
+  "path": "testnet",
+  "section": "Testnet",
+  "title": "Injective Testnet",
+  "description": "Connect to Injective Testnet and test tokens, bridges, native swaps, and IBC integrations.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ },
+ {
+  "url": "https://docs.injective.network/testnet/public-endpoints",
+  "path": "testnet/public-endpoints",
+  "section": "Testnet",
+  "title": "Testnet Public Endpoints",
+  "description": "Public REST, RPC, WebSocket, gRPC, and indexer endpoints for Injective Testnet.",
+  "description_source": "page",
+  "in_llms_txt": false,
+  "lastmod": "2026-11-19"
+ }
+]

@@ -80,10 +80,18 @@ for u in links:
     kind = 'People and organizations upstream' if len(p) == 1 else 'Upstream repositories' if len(p) == 2 else 'Files, folders and lists'
     rest[kind].append(u)
 
-out = {'generated': org['generated'], 'links': len(links), 'homes': HOMES, 'bankon': bankon, 'domains': domains, 'orgs': orgs, 'rest': sorted(rest.items())}
+# Injective: the repositories of the developer map in injective/, in its own categories.
+view = json.loads((ROOT / 'injective/data/view.js').read_text().removeprefix('window.VIEW = ').rstrip().rstrip(';'))
+injective = {}
+for r in view['repos']:
+    flags = (not r['isFork']) | bool(r['archived']) * 4
+    injective.setdefault(r['group'], []).append([r['name'], r['desc'][:260], r['url'], int(flags), r['lang'], r['fork'], ''])
+injective = list(injective.items())
+
+out = {'generated': org['generated'], 'links': len(links), 'homes': HOMES, 'bankon': bankon, 'injective': injective, 'domains': domains, 'orgs': orgs, 'rest': sorted(rest.items())}
 shown = used | {u for v in rest.values() for u in v}
 missing = LINKS - shown
 if missing: raise SystemExit(f'{len(missing)} links left out, e.g. {sorted(missing)[:3]}')
 text = json.dumps(out, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 (ROOT / 'reference.js').write_text('window.REFERENCE = ' + text + ';\n')
-print(f"{len(links)} links, all included · {sum(len(v) for _, v in bankon)} BANKON repositories in {len(bankon)} topics · {len(domains)} domains · {sum(map(len, rest.values()))} other links · {len(text) // 1024} KB")
+print(f"{len(links)} links, all included · {sum(len(v) for _, v in bankon)} BANKON repositories in {len(bankon)} topics · {len(domains)} domains · {sum(len(v) for _, v in injective)} Injective repositories · {sum(map(len, rest.values()))} other links · {len(text) // 1024} KB")

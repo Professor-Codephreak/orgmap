@@ -6,6 +6,8 @@
 
 **101 organizations** · **4 accounts** · **5,053 repositories** · **11 related organizations** · updated 2026-12-14
 
+**Browse it live:** [BANKON reference](https://professor-codephreak.github.io/orgmap/), with every repository and over 11,000 GitHub links by topic and domain, with search · [Injective developer map](https://professor-codephreak.github.io/orgmap/injective/)
+
 **Contents:** [At a glance](#at-a-glance) · [Concept domains](#concept-domains) · [How to read this map](#how-to-read-this-map) · [Sites](#sites) · [Accounts](#accounts) · [Organizations](#organizations) · [Related organizations](#related-organizations) · [Recently active](#recently-active) · [For agents](#for-agents) · [Regenerate](#regenerate)
 
 ## At a glance
@@ -51,7 +53,8 @@ The organizations fall into 12 concept domains. The full [concept archive](ARCHI
 | Path | What it holds |
 |---|---|
 | `README.md` | this index: every account and organization with counts and links |
-| `index.html` | the BANKON reference: BANKON by topic, then everything by domain, with search. Open it from a checkout |
+| `index.html` | the BANKON reference: BANKON by topic, then everything by domain, then Injective, with search ([live](https://professor-codephreak.github.io/orgmap/)) |
+| `injective/` | the [Injective developer map](https://professor-codephreak.github.io/orgmap/injective/): goals, 418 docs pages, 212 repositories, networks and modules ([README](injective/README.md)) |
 | `ARCHIVE.md` | the concept archive: the domains, and what each organization holds and studies |
 | `map/<name>.md` | one page per account or organization: its concept, every original work described, every research fork with the upstream it studies |
 | `orgmap.json` | the same data as JSON, for scripts and agents |

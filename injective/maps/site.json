@@ -1,0 +1,12 @@
+{
+  "title": "Injective repository maps",
+  "intro": "A map of every public repository of Injective Labs: what it is for, and the project it came from.",
+  "llms_summary": "A complete map of the public repositories of InjectiveLabs on GitHub.",
+  "xml": "injective.xml",
+  "xml_root": "injective",
+  "snapshots": "snapshots",
+  "out": "site",
+  "orgs": [
+    "InjectiveLabs/repomapper.json"
+  ]
+}

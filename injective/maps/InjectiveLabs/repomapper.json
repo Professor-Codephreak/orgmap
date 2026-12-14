@@ -1,0 +1,288 @@
+{
+  "org": "InjectiveLabs",
+  "status": "active",
+  "summary": "Every public repository of Injective Labs: SDKs, trading, AI agents, contracts and tooling, with the forks the chain was built on.",
+  "intro": "Every public repository in <a href=\"https://github.com/InjectiveLabs\">github.com/InjectiveLabs</a>. Tiles are repositories; orange tiles are its own work, the rest are forks. The chain itself, injective-core, is published under <a href=\"https://github.com/InjectiveFoundation/injective-core\">InjectiveFoundation</a> and is not on this map.",
+  "footer": "Source: <a href=\"https://github.com/InjectiveLabs\">github.com/InjectiveLabs</a>, read from the GitHub API. An independent map, not made by Injective Labs.",
+  "notes": [
+    "injective-core is not in this account: see https://github.com/InjectiveFoundation/injective-core, whose master branch no longer contains source"
+  ],
+  "default_category": "Unsorted",
+  "categories": [
+    {
+      "name": "SDKs & client libraries",
+      "repos": [
+        "injective-ts",
+        "sdk-go",
+        "sdk-python",
+        "sdk-python-quants",
+        "injective-rust",
+        "sdk-cpp",
+        "injective-proto",
+        "injective-api-demo",
+        "injective-ts-examples",
+        "injective-ts-example",
+        "injective-ts-webpack-example"
+      ]
+    },
+    {
+      "name": "AI & agents",
+      "repos": [
+        "mcp-server",
+        "agent-skills",
+        "injective-agent-sdk",
+        "iAgent",
+        "iagent-ts",
+        "linear-cli",
+        "design-md-injective"
+      ]
+    },
+    {
+      "name": "Trading, market making & bots",
+      "repos": [
+        "injective-trader",
+        "injective-rfq-toolkit",
+        "injective-liquidator-bot",
+        "hummingbot",
+        "qa-python-injective-trading-bot",
+        "market_monitor",
+        "injective-guilds-service",
+        "injective-guilds-ui",
+        "dexterm",
+        "injective-cli-ts"
+      ]
+    },
+    {
+      "name": "Apps, UI & wallets",
+      "repos": [
+        "injective-helix-demo",
+        "pdaas",
+        "injective-ui",
+        "injective-lite-bridge-widget",
+        "injective-lite-bridge-widget-react",
+        "injective-faucet-old",
+        "keplr-wallet",
+        "metamask-extension",
+        "trezor-firmware",
+        "lenster",
+        "shared-packages",
+        "strapi-cloud-template-blog-e55b87c64b"
+      ]
+    },
+    {
+      "name": "Templates, examples & tutorials",
+      "repos": [
+        "inj-examples",
+        "injective-create-app-template-nuxt-basic-starter",
+        "injective-create-app-template-nuxt-full-starter",
+        "injective-create-app-template-nuxt-sc-counter",
+        "injective-create-app-template-react-basic-starter",
+        "injective-create-app-template-react-full-starter",
+        "injective-create-app-template-react-sc-counter",
+        "injective-create-app-template-vue-turnkey",
+        "injective-simple-sc-counter-ui",
+        "pryntr-bot",
+        "awesome-injective"
+      ]
+    },
+    {
+      "name": "Solidity, EVM & account abstraction",
+      "repos": [
+        "solidity-contracts",
+        "evm-gateway",
+        "foundry",
+        "stablecoin-evm",
+        "dstoken",
+        "injective-token-contract",
+        "etherman",
+        "openzeppelin-contracts",
+        "truffle",
+        "go-ethereum-archived",
+        "go-ethereum-hdwallet",
+        "ethermint",
+        "evmos",
+        "account-abstraction",
+        "bundler-spec-tests",
+        "rundler"
+      ]
+    },
+    {
+      "name": "CosmWasm",
+      "repos": [
+        "cw-injective",
+        "test-tube",
+        "swap-contract",
+        "cw20-adapter",
+        "cw-counter",
+        "CosmWasm101",
+        "injective-hedgefund",
+        "injective-auction-pool-PFC",
+        "cw-multi-test",
+        "cw-plus",
+        "cw-template",
+        "cw-tokens",
+        "wynddao",
+        "skip-go-cosmwasm-contracts",
+        "wasmd-archived",
+        "wasmvm"
+      ]
+    },
+    {
+      "name": "Chain core: Cosmos SDK & consensus",
+      "repos": [
+        "cosmos-sdk-archived",
+        "cometbft-archived",
+        "cometbft-db",
+        "tendermint",
+        "informal-tendermint",
+        "iavl",
+        "block-sdk-archived",
+        "gogoproto",
+        "goleveldb",
+        "btree"
+      ]
+    },
+    {
+      "name": "Bridges, IBC & interoperability",
+      "repos": [
+        "peggo",
+        "cosmos-gravity-bridge",
+        "ibc-go-archived",
+        "ibc-apps-archived",
+        "ibc-rs",
+        "relayer",
+        "cardano-ibc-incubator",
+        "hyperlane-monorepo",
+        "hyperlane-monorepo2",
+        "hyperlane-cosmos",
+        "hyperlane-registry",
+        "cw-hyperlane",
+        "matic-cli"
+      ]
+    },
+    {
+      "name": "Nodes, validators & network config",
+      "repos": [
+        "injective-chain-releases",
+        "injective-core-releases",
+        "mainnet-config",
+        "mainnet-genesis",
+        "mainnet-genesis-dryrun",
+        "testnet",
+        "injective-equinox-rewards",
+        "validator-images",
+        "horcrux",
+        "heighliner",
+        "rosetta",
+        "stitch"
+      ]
+    },
+    {
+      "name": "Indexers, explorers & chain data",
+      "repos": [
+        "injective-indexer-releases",
+        "injective-lists",
+        "injective-token-meta",
+        "graph-node",
+        "graph-cli",
+        "firehose-cosmos",
+        "substreams-example",
+        "blockscout",
+        "injective-evm-explorer",
+        "explorer-core-plugins",
+        "injective-explorer-legacy",
+        "injective-explorer-mintscan-backend",
+        "old-injective-explorer",
+        "DeFi-Pulse-Adapters"
+      ]
+    },
+    {
+      "name": "Oracles & trusted hardware",
+      "repos": [
+        "bandchain",
+        "bandchain-packet",
+        "injective-band-request-parser",
+        "injective-oracle-scaffold",
+        "quex-pack"
+      ]
+    },
+    {
+      "name": "0x & the original protocol",
+      "repos": [
+        "0x-exchange-omnibus",
+        "0x-mesh",
+        "0x-monorepo",
+        "injective-futures-protocol",
+        "injective-protocol-specification",
+        "vdf"
+      ]
+    },
+    {
+      "name": "Testing, benchmarks & chain monitoring",
+      "repos": [
+        "chain-stresser",
+        "injective-starnet",
+        "devnetify-testbed",
+        "interchaintest",
+        "cometbft-load-test",
+        "chainstreamer_latency_test",
+        "injective-testing",
+        "coremon",
+        "cmt-top",
+        "gex",
+        "ephyra"
+      ]
+    },
+    {
+      "name": "Docs, governance & brand",
+      "repos": [
+        "injective-docs",
+        "injective-docs-gitbook",
+        "api-exchange-docs",
+        "trading-docs",
+        "inevm-docs-mintlify",
+        "governance",
+        "Open-Grants-Program",
+        "branding"
+      ]
+    },
+    {
+      "name": "Observability & logging",
+      "repos": [
+        "coretracer",
+        "metrics",
+        "otel",
+        "suplog",
+        "localfana",
+        "signoz",
+        "statsd-http-proxy",
+        "nuxt-bugsnag"
+      ]
+    },
+    {
+      "name": "Go libraries & build tools",
+      "repos": [
+        "injective-cache",
+        "injective-pubsub",
+        "injective-acc-converter",
+        "utils-go",
+        "go-bip39",
+        "b",
+        "closer",
+        "memongo",
+        "jsonc",
+        "websocket",
+        "grpc-web",
+        "go-grpc-http1",
+        "go-cross",
+        "sup",
+        "jira-cli",
+        "ci-actions",
+        "github-fe",
+        "esbuild-plugins",
+        "string-decoder",
+        "serverless-geoip"
+      ]
+    }
+  ]
+}

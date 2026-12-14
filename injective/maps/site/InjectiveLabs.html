@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InjectiveLabs repo map</title>
+<meta name="claude:search" content="A searchable map of every public repository in the InjectiveLabs GitHub account, 190 repos from 2018 to 2026. Tiles grouped by category sit above a filterable catalogue with descriptions, upstream forks, languages and links, like a library catalogue.">
+<meta name="generator" content="repomapper">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<link rel="alternate" type="application/xml" href="injective.xml" title="injective.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styled.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent.replace(/[↑↓]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body id="top" data-org="InjectiveLabs">
+<header class="band hero"><div class="in">
+<nav class="menu" aria-label="Maps, sections and files">
+<a class="home" href="index.html">Injective repository maps</a>
+<div class="links"><a href="index.html">Maps</a><a href="InjectiveLabs.html" aria-current="page">InjectiveLabs</a><a href="#stacks">Stacks</a><a href="#catalogue">Catalogue</a><a href="llms.txt" class="mono">llms.txt</a><a href="injective.xml" class="mono">injective.xml</a><a href="dapp.mjs" class="mono">dapp.mjs</a></div>
+</nav>
+<h1>InjectiveLabs: 190 repositories, mapped</h1>
+<p>Every public repository in <a href="https://github.com/InjectiveLabs">github.com/InjectiveLabs</a>. Tiles are repositories; orange tiles are its own work, the rest are forks. The chain itself, injective-core, is published under <a href="https://github.com/InjectiveFoundation/injective-core">InjectiveFoundation</a> and is not on this map.</p>
+<div class="figs" id="figs"></div>
+</div></header>
+<section class="band" id="stacks"><div class="in">
+<h2>The stacks</h2>
+<div class="key"><span><s class="o"></s>Original</span><span><s></s>Fork, upstream on GitHub</span><span id="key-a"><s class="a"></s>Fork, upstream archived</span><span id="key-g"><s class="g"></s>Fork, upstream deleted or blocked</span><span>Click a category to filter the catalogue below.</span></div>
+<div class="map" id="map"><p class="empty">Loading the repository list…</p></div>
+</div></section>
+<section class="band" id="catalogue" style="padding-top:0"><div class="in">
+<h2>Catalogue</h2>
+<div class="tools">
+<input id="q" type="search" placeholder="Search name, description, upstream or language" aria-label="Search repositories">
+<select id="cat" aria-label="Category"><option value="">All categories</option></select>
+<select id="lang" aria-label="Language"><option value="">All languages</option></select>
+<button id="orig" type="button" aria-pressed="false">Originals only</button>
+<button id="gone" type="button" aria-pressed="false">Upstream deleted</button>
+</div>
+<div id="count"></div>
+<table class="stack"><thead><tr><th data-k="n">Repository</th><th data-k="d">Description</th><th data-k="u">Forked from</th><th data-k="l">Language</th><th data-k="cr" aria-sort="descending">Created</th></tr></thead><tbody id="rows"></tbody></table>
+</div></section>
+<footer class="band"><div class="in"><a class="made" href="https://github.com/cryptoAGI/repomapper"><img src="gfx/repomapper-logo.svg" alt="repomapper" width="210" height="135" loading="lazy"></a>Source: <a href="https://github.com/InjectiveLabs">github.com/InjectiveLabs</a>, read from the GitHub API. An independent map, not made by Injective Labs.<br>Active: the account still grows; this map is a snapshot. Snapshot of the GitHub API taken 2026-12-14. Data: <a href="data/InjectiveLabs.json">data/InjectiveLabs.json</a> · <a href="injective.xml">injective.xml</a> · <a href="llms.txt">llms.txt</a>. Made with repomapper.</div></footer>
+<div id="tip" role="tooltip"></div>
+<script src="data/InjectiveLabs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
