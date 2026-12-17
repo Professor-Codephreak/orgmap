@@ -11,6 +11,22 @@ if not os.path.exists('private-orgs.json'):
 HIDE = {o.lower() for o in json.load(open('private-orgs.json'))}
 for g in d.values():
     for login in [l for l in g if l.lower() in HIDE]: del g[login]
+
+# Private repositories never reach the public map. Their name, description and address go to privatemap/,
+# which stays out of git here and is pushed to the private PrivateMap/privatemap repository; then they are dropped.
+PRIV = {kind: {login: [{'name': r['name'], 'description': r['description'], 'url': r['html_url'], 'pushed_at': r.get('pushed_at')}
+                      for r in v['repos'] if r['private']] for login, v in g.items()} for kind, g in d.items()}
+PRIV = {kind: {l: rs for l, rs in g.items() if rs} for kind, g in PRIV.items()}
+os.makedirs('privatemap', exist_ok=True)
+json.dump(PRIV, open('privatemap/privatemap.json', 'w'), indent=1, ensure_ascii=False)
+P = ['# privatemap', '', 'Private repositories kept off the public orgmap: name, description and address.', '']
+for kind, g in PRIV.items():
+    for login, rs in sorted(g.items(), key=lambda x: x[0].lower()):
+        P += [f'## {login}', '', '| Repository | Description |', '|---|---|']
+        P += [f"| [{r['name']}]({r['url']}) | {(r['description'] or '').replace('|', '\\|').replace(chr(10), ' ')} |" for r in rs] + ['']
+open('privatemap/README.md', 'w').write('\n'.join(P))
+for g in d.values():
+    for v in g.values(): v['repos'] = [r for r in v['repos'] if not r['private']]
 GH = 'https://github.com'
 os.makedirs('map', exist_ok=True)
 
@@ -139,7 +155,7 @@ def page(kind, login, v):
     if kind == 'related': facts.append('**Held outside the Professor-Codephreak account.** Public repositories only.')
     if facts: L += [' · '.join(facts), '']
     n = len(repos); p = sum(r['private'] for r in repos)
-    L += [f"**{n}** repos · **{len(originals)}** original works · **{len(forks)}** research forks · {p} private 🔒", '']
+    L += [f"**{n}** repos · **{len(originals)}** original works · **{len(forks)}** research forks", '']
 
     if oshots(login):
         sh = oshots(login)
@@ -190,7 +206,7 @@ def page(kind, login, v):
             lang = r['language'] or ((u or {}).get('primaryLanguage') or {}).get('name') or '—'
             L.append(f"| [{r['name']}]({r['html_url']}){' 📦' if r['archived'] else ''} | {st} | {brief(about(login, r), 220) or '—'} | {ustars} | {lang} |")
         L.append('')
-    L += ['---', '', '🔒 private: name, brief description and address only, until release · 📦 archived', '']
+    L += ['---', '', 'Public repositories only. 📦 archived', '']
     open(f"map/{slug(login)}.md", 'w').write('\n'.join(L))
     return n, p
 
@@ -260,7 +276,6 @@ R = ['# orgmap', '',
      f'| Repositories | {total:,} |',
      f'| &nbsp;&nbsp;original | {orig:,} |',
      f'| &nbsp;&nbsp;research forks | {forks:,} |',
-     f'| &nbsp;&nbsp;private 🔒 | {priv:,} |',
      f'| Related organizations (held by other accounts) | {len(groups["related"])} |',
      f'| &nbsp;&nbsp;their public repositories | {rel:,} |', '',
      'Forks are research: each one studies the work of its upstream project, and together they form the research library behind the original work.', '',
@@ -284,26 +299,25 @@ R = ['# orgmap', '',
      'On each `map/` page, repositories are sorted with original work first, then by stars. Each public repository links to its **code** on the default branch, its **issues**, its **site** where it has one, and a filter for its **language**.', '',
      ''
      '| Mark | Meaning |', '|---|---|',
-     '| 🔒 | private. Listed by name, brief description and address only, until release |',
      '| 🍴 | research fork: a study of the upstream project\'s work |', '| 📦 | archived |', '',
      '## Sites', '',
      '| Site | What |', '|---|---|']
 R += [f'| [{h}](https://{h}) | {w} |' for h, w in SITES]
 R += ['', '## Accounts', '',
-      '| Account | Repos | Original | Research forks | 🔒 | Map |', '|---|--:|--:|--:|--:|---|']
+      '| Account | Repos | Original | Research forks | Map |', '|---|--:|--:|--:|---|']
 for login in groups['user']:
     x = S['user'][login]
-    R.append(f"| [{login}]({GH}/{login}) | [{x['repos']}]({GH}/{login}?tab=repositories) | {x['originals']} | {x['forks']} | {x['private'] or '—'} | [map](map/{slug(login)}.md){f' · [by category]({REPOMAP[login]})' if login in REPOMAP else ''} |")
+    R.append(f"| [{login}]({GH}/{login}) | [{x['repos']}]({GH}/{login}?tab=repositories) | {x['originals']} | {x['forks']} | [map](map/{slug(login)}.md){f' · [by category]({REPOMAP[login]})' if login in REPOMAP else ''} |")
 
 orgs = sorted(groups['org'], key=str.lower)
 letters = sorted({o[0].upper() for o in orgs})
 R += ['', '## Organizations', '',
       f'{len(orgs)} organizations, A to Z. Jump: ' + ' · '.join(f'[{c}](#{c.lower()})' for c in letters), '']
 for c in letters:
-    R += [f'### {c}', '', '| Organization | Description | Website | Repos | Original | 🔒 | Map |', '|---|---|---|--:|--:|--:|---|']
+    R += [f'### {c}', '', '| Organization | Description | Website | Repos | Original | Map |', '|---|---|---|--:|--:|---|']
     for login in (o for o in orgs if o[0].upper() == c):
         m, x = groups['org'][login]['meta'], S['org'][login]
-        R.append(f"| {logo_img(login)}[{login}]({GH}/{login}) | {esc(m.get('description')) or '—'} | {site_link(m)} | [{x['repos']}]({GH}/orgs/{login}/repositories) | {x['originals']} | {x['private'] or '—'} | [map](map/{slug(login)}.md) |")
+        R.append(f"| {logo_img(login)}[{login}]({GH}/{login}) | {esc(m.get('description')) or '—'} | {site_link(m)} | [{x['repos']}]({GH}/orgs/{login}/repositories) | {x['originals']} | [map](map/{slug(login)}.md) |")
     R.append('')
 
 R += ['## Related organizations', '',
@@ -322,7 +336,7 @@ R += ['', '## For agents', '',
       f'- Start with [`llms.txt`](llms.txt) ([raw]({RAW}/llms.txt)). `llm.txt` is the same file.',
       f'- Load [`orgmap.json`](orgmap.json) ([raw]({RAW}/orgmap.json)) rather than parsing these tables.',
       f'- Every page is at `{RAW}/map/<name>.md`, where `<name>` is the lowercase login.',
-      '- Private repositories carry only `name`, `description` and `url`. Do not infer more about them.', '',
+      '- Only public repositories are listed.', '',
       '## Regenerate', '', '```sh', 'python3 fetch.py          # data.json: orgs and repos; needs an authenticated gh',
       'python3 fetch_detail.py   # detail.json: upstream of each research fork, topics, licences',
       'python3 fetch_add.py <org> …   # or: add only new organizations, without re-reading the account',
@@ -418,12 +432,12 @@ open('orgmap.json', 'w').write(json.dumps(J, ensure_ascii=False, separators=(','
 # llm.txt, following the llms.txt layout: title, summary, then link lists
 T = ['# orgmap', '',
      f'> Map of the {len(groups["org"])} GitHub organizations, {len(groups["user"])} accounts and {total:,} repositories '
-     f'({orig:,} original, {forks:,} research forks, {priv} private) of Professor Codephreak, plus {len(groups["related"])} related '
+     f'({orig:,} original, {forks:,} research forks) of Professor Codephreak, plus {len(groups["related"])} related '
      f'organizations held by other accounts. Generated {now} from the GitHub API. '
      "This is the master archivist's file mapping: each organization is an archive of one concept, "
      'holding original works and research forks of the upstream projects it studies.', '',
      'Rules for reading it:',
-     '- Private repositories are listed by name, brief description and address only, until release. Do not infer more about them.',
+     '- Only public repositories are listed. Private work is not mapped here.',
      '- Related organizations are held outside the Professor-Codephreak account; only their public repositories are listed.',
      '- Forks are research: each one studies the work of its upstream project. In orgmap.json, `fork: false` is original work and `fork: true` is the research library.', '',
      '## Data', '',
